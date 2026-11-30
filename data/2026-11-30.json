@@ -1,0 +1,236 @@
+{
+  "overview": [
+    "阿里发布 Qwen-Audio-3.1-Live 全双工实时语音模型，支持边听、边说、边办事，实时多模态交互能力再升级。",
+    "阶跃星辰 Step5 早期版本以匿名模型 HungerG 现身 Qoder，新一代模型能力提前曝光。",
+    "字节豆包工作接入即梦插件，用户通过对话即可创作视频，AI Agent 与多模态创作加速融合。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 6,
+          "title": "豆包工作接入即梦插件，对话即可创作视频",
+          "summary": "字节跳动豆包工作独家接入即梦插件，用户可通过对话直连专业画布，支持3D导演台、动作捕捉等视频创作能力，电脑和手机端均可用。",
+          "hotness": 95,
+          "link": "https://www.ithome.com/1/034/451.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 5,
+          "title": "韩国2.4GW级AI数据中心动工，Anthropic有意租赁",
+          "summary": "韩国GS集团在江原道东海市启动GW级AI数据中心建设，消息称Anthropic正洽谈租赁/入驻，算力基础设施争夺持续升温。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/034/465.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 19,
+          "title": "台积电公布先进工艺路线图：2nm家族长期服役，A16主打AI芯片",
+          "summary": "台积电在开放创新平台论坛披露工艺路线图，2nm系列将长期存在，A16工艺重点面向高性能AI芯片需求。",
+          "hotness": 76,
+          "link": "https://www.ithome.com/1/034/421.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 28,
+          "title": "中国大模型周调用量突破165万亿，连续31周居首",
+          "summary": "中国大模型周调用量创下165万亿新高，供需两端数据继续印证AI应用规模扩张与产业趋势。",
+          "hotness": 75,
+          "link": "https://www.21jingji.com/article/20261130/herald/1b6c9b98f6c5c226498227854bca3955.html",
+          "source": "21财经"
+        },
+        {
+          "id": 13,
+          "title": "前OpenAI研究员：SK海力士将是强化学习时代的“英伟达”",
+          "summary": "“AI预言家”阿申布伦纳认为，随着强化学习与推理需求增长，高带宽存储关键供应商SK海力士的战略地位将进一步凸显。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/034/434.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 58,
+          "title": "Visa重构AI Agent支付体系：银行卡验身份，稳定币结算",
+          "summary": "Visa调整AI智能体支付架构，由银行卡完成身份验证、稳定币处理结算，探索Agent经济下的支付基础设施。",
+          "hotness": 70,
+          "link": "https://www.techflowpost.com/en-US/article/35787/visa-restructures-ai-agent-payment-system-bank-card-identity-stablecoin-settlement",
+          "source": "深潮TechFlow"
+        },
+        {
+          "id": 4,
+          "title": "华为公开自研第三代音频AI芯片，已用于FreeBuds 7",
+          "summary": "华为在音频创新技术沟通会上披露第三代音频AI芯片情报，并已搭载于FreeBuds 7耳机，强化端侧音频AI能力。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/034/470.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 29,
+          "title": "鸿蒙具身智能系统上新，人形机器人概念走强",
+          "summary": "鸿蒙具身智能系统迎来更新，带动人形机器人板块活跃，具身智能与操作系统生态融合受到市场关注。",
+          "hotness": 68,
+          "link": "https://wap.eastmoney.com/a/202611303942690854.html",
+          "source": "东方财富"
+        },
+        {
+          "id": 11,
+          "title": "IBIDEN投资扩产高性能AI芯片封装基板",
+          "summary": "日本揖斐电宣布投资计划与土地收购，以提升高性能IC封装基板产能，回应AI芯片封装需求增长。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/034/442.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 56,
+          "title": "百度考虑首次现金分红，AI投入回报压力显现",
+          "summary": "报道称百度正权衡首次现金分红，反映中国科技巨头在持续加码AI的同时也面临投资回报与股东压力。",
+          "hotness": 65,
+          "link": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns",
+          "source": "South China Morning Post"
+        },
+        {
+          "id": 37,
+          "title": "北京太空数据中心建设取得阶段进展，“算力上天”时间表浮现",
+          "summary": "北京太空数据中心建设出现阶段性进展，从实验星到GW级太空数据中心的时间表逐渐清晰。",
+          "hotness": 65,
+          "link": "https://m.sohu.com/a/1107721962_163278?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "source": "Sohu"
+        },
+        {
+          "id": 14,
+          "title": "阿里千问办公向电商从业者赠送一个月免费会员",
+          "summary": "阿里千问办公面向淘宝、拼多多、京东、抖音、小红书等平台电商从业者赠送一个月免费会员，加速AI办公工具拉新。",
+          "hotness": 55,
+          "link": "https://www.ithome.com/1/034/433.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 22,
+          "title": "阿里云虚拟数字人停止新购，明年11月底全面停服",
+          "summary": "阿里云因产品策略调整停止虚拟数字人新购服务，已购客户可使用至到期，服务将于明年11月底全面停止。",
+          "hotness": 50,
+          "link": "https://www.ithome.com/1/034/414.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 16,
+          "title": "阿里发布Qwen-Audio-3.1-Live全双工实时语音模型",
+          "summary": "该模型面向实时通话与任务协作，支持边听、边说、边办事，标志着阿里在多模态实时语音交互上的新进展。",
+          "hotness": 98,
+          "link": "https://www.ithome.com/1/034/426.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 17,
+          "title": "阶跃星辰Step5早期版本以匿名模型HungerG现身Qoder",
+          "summary": "匿名模型HungerG被确认来自阶跃星辰，为Step5早期版本，显示其新一代模型能力已进入外部测试/曝光阶段。",
+          "hotness": 94,
+          "link": "https://www.ithome.com/1/034/425.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 3,
+          "title": "DeepMind负责人：近期AI能力跃升主要来自自我改进",
+          "summary": "Google DeepMind高管指出，模型自我改进正成为能力跃迁的关键驱动力，引发对递归式能力提升与安全边界的关注。",
+          "hotness": 85,
+          "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+          "source": "Financial Times"
+        },
+        {
+          "id": 2,
+          "title": "MiniMax评估未发布模型的逆向工程能力",
+          "summary": "报道显示MiniMax正在评估未发布模型的逆向工程能力，反映模型能力评测与安全边界正成为国内大模型厂商关注重点。",
+          "hotness": 78,
+          "link": "https://pandaily.com/minimax-internal-model-reverse-engineering-evaluation",
+          "source": "Pandaily"
+        },
+        {
+          "id": 43,
+          "title": "华为“天才少年”李银川：机器人应先理解空间再推理动作",
+          "summary": "其研究路线不依赖世界模型堆叠动作数据，而是让机器人先理解空间关系再推理动作，为具身智能提供新思路。",
+          "hotness": 72,
+          "link": "https://www.cls.cn/detail/2547356",
+          "source": "财联社"
+        },
+        {
+          "id": 38,
+          "title": "华南师范大学发布体育教育大模型",
+          "summary": "高校推出面向体育教育场景的大模型，探索AI在教学设计、运动分析与教育评估中的应用。",
+          "hotness": 50,
+          "link": "http://www.gd.chinanews.com.cn/2026/2026-11-30/450865.shtml",
+          "source": "广东新闻"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": []
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 49,
+          "title": "微软高管在联合国警告AI辅助战争战术压缩反应窗口",
+          "summary": "微软高管在安理会警告AI辅助战争战术可能缩短决策与响应时间，呼吁保持人类控制并加强国际安全治理。",
+          "hotness": 75,
+          "link": "https://press.un.org/en/2026/sc16518.doc.htm",
+          "source": "UN Meetings Coverage and Press Releases"
+        },
+        {
+          "id": 26,
+          "title": "教育部发布中小学生AI素养框架，并纳入教育质量评估体系",
+          "summary": "教育部发布中小学生人工智能素养框架，并将学生AI素养纳入教育质量评估，同时多部门推进AI赋能技工教育。",
+          "hotness": 72,
+          "link": "https://m.sohu.com/a/1108282565_121443915?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "source": "Sohu"
+        },
+        {
+          "id": 15,
+          "title": "韩国拟将互联网日志保存期限延长至1年，打击AI作弊",
+          "summary": "韩国政府研究修法，将互联网日志保存期限从3个月延长至1年，以调查AI相关作弊与滥用行为。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/034/432.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 8,
+          "title": "年薪40万美元谷歌电气工程师自述：AI时代我们被忽视了",
+          "summary": "谷歌电气工程师讲述AI热潮下硬件与基础设施工程师的处境，引发对AI时代职业价值与组织资源分配的讨论。",
+          "hotness": 60,
+          "link": "https://www.ithome.com/1/034/447.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 33,
+          "title": "新一代人工智能国家科技重大专项2027年度首批项目申报指南发布",
+          "summary": "新一代人工智能国家科技重大专项发布2027年度第一批公开项目申报指南，继续引导国家层面AI科研布局。",
+          "hotness": 55,
+          "link": "https://zhijiao.eol.cn/detail/2026/11/30/1796008425_29476.html",
+          "source": "中国教育在线"
+        },
+        {
+          "id": 52,
+          "title": "AI Agent集群攻击遗留代码库风险引发安全讨论",
+          "summary": "安全讨论聚焦内部勒索与AI Agent集群对遗留代码库的持续利用风险，强调代码安全与Agent权限治理。",
+          "hotness": 55,
+          "link": "https://t.co/0ah7d15VQL",
+          "source": "Howl.Link"
+        },
+        {
+          "id": 24,
+          "title": "苏州发布人工智能产业发展和应用促进条例",
+          "summary": "苏州召开《苏州市人工智能产业发展和应用促进条例》新闻发布会，地方层面推进AI产业促进与应用规范。",
+          "hotness": 50,
+          "link": "https://www.suzhou.gov.cn/szsrmzf/xwfbsl/202611/61fb24005bf64fe2b76b1b85314a16ae.shtml",
+          "source": "苏州市人民政府"
+        }
+      ]
+    }
+  }
+}
