@@ -1,0 +1,157 @@
+{
+  "overview": [
+    "Anthropic发布Claude Opus 5.5，以更低价格提供Fable级性能；同时因安全与“自我改进”风险将下一代Claude预训练推迟至少6周。",
+    "Mistral推出Clipstral 1.24B多模态嵌入模型，DeepSeek开源全套昇腾推理代码，多模态与国产算力开源生态同步提速。",
+    "Anthropic披露可理论破解后量子加密的方法，联合国及业界围绕AI安全、监管与是否盲目追求最先进模型展开讨论。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 1,
+          "title": "Anthropic因安全担忧将下一代Claude模型预训练推迟至少6周",
+          "summary": "综合多家报道，Anthropic以安全、控制及自我改进风险为由，暂停下一代Claude模型预训练至少6周，并呼吁行业放慢前沿开发节奏。",
+          "hotness": 96,
+          "link": "https://www.politico.com/news/2026/11/30/anthropic-amodei-self-improving-ai-01184892",
+          "source": "Politico"
+        },
+        {
+          "id": 26,
+          "title": "英伟达CEO黄仁勋书面否认Megaspeed向中国转运芯片",
+          "summary": "黄仁勋向美国国会提交声明，称英伟达遵守出口管制，并否认新加坡云公司Megaspeed将英伟达芯片转运至中国。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/035/371.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 28,
+          "title": "奔驰与Meta达成战略合作，将AI眼镜体验融入汽车",
+          "summary": "梅赛德斯-奔驰与Meta将把AI眼镜体验整合进车辆数字化交互，探索可穿戴设备与智能座舱联动。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/035/348.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 46,
+          "title": "英伟达GTC前连发15条公告，算力链应声大涨",
+          "summary": "GTC大会前英伟达密集发布15条公告，带动算力产业链上涨，市场关注其新品与生态扩张。",
+          "hotness": 72,
+          "link": "https://www.cls.cn/detail/2549965",
+          "source": "财联社"
+        },
+        {
+          "id": 42,
+          "title": "OceanBase首轮融资预计超40亿元，剑指全球化AI Data Infra",
+          "summary": "OceanBase首轮融资规模预计超过40亿元，有望创国内数据库行业单轮纪录，并定位全球化AI数据基础设施公司。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/035/320.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 5,
+          "title": "Copilot客户转向按使用量计费",
+          "summary": "微软Copilot客户正适应从订阅制向按使用量计费迁移，企业需重新评估AI助手成本与采用节奏。",
+          "hotness": 60,
+          "link": "https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html",
+          "source": "Computerworld"
+        },
+        {
+          "id": 24,
+          "title": "Netomi基于OpenAI前沿智能推出企业级Agentic体验平台",
+          "summary": "Netomi的Agentic Digital Experience Studio借助OpenAI前沿模型，为企业提供可落地的智能体客户体验方案。",
+          "hotness": 65,
+          "link": "https://openai.com/business/customer-stories/netomi-2026",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 44,
+          "title": "豆包工作向全国医护免费发放6个月会员",
+          "summary": "字节跳动豆包工作启动“医护专项计划”，面向全国医生、护士免费提供6个月体验套餐，加速AI办公助手普及。",
+          "hotness": 55,
+          "link": "https://www.ithome.com/1/035/316.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 20,
+          "title": "Anthropic发布Claude Opus 5.5：以更低价格实现Fable级性能",
+          "summary": "MacRumors称Anthropic推出Claude Opus 5.5，主打接近Fable级别的性能与更低定价，继续加码高端模型竞争。",
+          "hotness": 98,
+          "link": "https://www.macrumors.com/2026/09/22/anthropic-claude-opus-5-5/",
+          "source": "MacRumors"
+        },
+        {
+          "id": 15,
+          "title": "Mistral发布Clipstral 1.24B多模态嵌入模型",
+          "summary": "Mistral推出1.24B参数的多模态嵌入模型Clipstral，面向跨模态检索与表示学习，补强其开放模型矩阵。",
+          "hotness": 92,
+          "link": "https://casrai.org/news/mistral-releases-clipstral-open-multimodal-embedding-model-research-2026",
+          "source": "CASRAI"
+        },
+        {
+          "id": 3,
+          "title": "Anthropic提出可理论破解后量子加密的方法",
+          "summary": "Anthropic公布一种理论上可攻破后量子加密的方法，虽暂无即时现实威胁，但引发对数据安全与加密迁移的重新评估。",
+          "hotness": 88,
+          "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": 12,
+          "title": "AI驱动化学发现指向“外星科学”",
+          "summary": "TechCrunch报道一项AI驱动化学发现，展示模型提出非人类直觉实验路径的潜力，或推动“外星科学”式科研范式。",
+          "hotness": 78,
+          "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "source": "TechCrunch"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 57,
+          "title": "DeepSeek开源全套昇腾推理代码，国产算力换挡提速",
+          "summary": "DeepSeek开源全套昇腾推理代码，降低国产AI芯片适配门槛，推动国产算力与大模型推理生态协同。",
+          "hotness": 95,
+          "link": "http://www.eeo.com.cn/2026/1201/1109686.shtml",
+          "source": "经济观察网"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 31,
+          "title": "《纽约时报》要求摄影师不用Photoshop 2027，担忧AI影响新闻真实性",
+          "summary": "NYT提醒旗下摄影师避免使用Photoshop 2027，因生成式AI功能可能削弱新闻照片真实性与可信度。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/035/345.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 48,
+          "title": "AI两巨头同时给大模型“踩刹车”，是避险还是垄断获利？",
+          "summary": "评论指出Anthropic与OpenAI同时放缓前沿模型节奏，既反映安全担忧，也引发以安全为名巩固领先地位的垄断质疑。",
+          "hotness": 68,
+          "link": "https://www.21jingji.com/article/20261201/herald/096e1f4e5d2bd8e4f9bbf2fda05b92a7.html",
+          "source": "21财经"
+        },
+        {
+          "id": 64,
+          "title": "联合国：发展人工智能不必盲目追求最先进模型",
+          "summary": "联合国相关表态认为各国应结合需求发展AI，不必一味追逐最先进模型，强调治理与可及性。",
+          "hotness": 60,
+          "link": "https://www.21jingji.com/article/20261201/herald/f0c2b6eec34767d5407f39609ab7164c.html",
+          "source": "21财经"
+        }
+      ]
+    }
+  }
+}
