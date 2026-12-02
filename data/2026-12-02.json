@@ -1,84 +1,159 @@
 {
   "overview": [
-    "OpenAI 发布 Astra 模型，宣称开启 AGI 新纪元，成为今日最重磅的核心模型事件。",
-    "Anthropic 以安全为由推迟下一代 Claude 并暂停广泛发布，同时披露后量子加密理论弱点，安全与监管争议升温。",
-    "开源与专用小模型密集发布：Mistral 开源 Clipstral 多模态嵌入模型，Google DeepMind 开源 CellGemma，Meta 推出 Muse Ember。"
+    "Mistral 发布首个开源多模态嵌入/检索模型 Clipstral（1.2B），以更小体量对标大模型，开源多模态检索竞争升温。",
+    "Anthropic 因安全担忧推迟下一代 Claude 模型至少六周并暂停广泛发布，还呼吁 OpenAI、Google 跟进安全护栏。",
+    "腾讯混元 Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿，刷新国产大模型规模化调用纪录。"
   ],
   "categories": {
     "industry": {
       "title": "行业巨头 & 产业动态",
       "items": [
         {
-          "id": 45,
-          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量首次突破 100 万亿",
-          "summary": "腾讯混元 Hy4 系列单日 Tokens 调用量首次突破 100 万亿，刷新混元纪录，显示国产大模型调用规模持续攀升。",
-          "hotness": 88,
-          "link": "https://www.ithome.com/1/035/914.htm",
-          "source": "IT之家"
+          "id": [
+            42
+          ],
+          "title": "腾讯混元 Hy4 单日 Tokens 调用量突破 100 万亿",
+          "summary": "腾讯混元宣布 Hy4 系列模型单日 Tokens 调用量首次突破 100T，刷新混元模型单日调用纪录，显示国产大模型规模化调用加速。",
+          "hotness": 92,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 26,
-          "title": "OpenAI 与 AWS 在 re:Invent 扩大合作",
-          "summary": "OpenAI 与 AWS 扩大合作伙伴关系，面向企业强化云上 AI 与安全能力。",
-          "hotness": 82,
-          "link": "https://openai.com/index/openai-aws-reinvent-2026",
-          "source": "OpenAI Blog"
-        },
-        {
-          "id": 30,
+          "id": [
+            27
+          ],
           "title": "SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
-          "summary": "马斯克称 SpaceX Colossus 2 数据中心已接入田纳西河谷管理局电网，新增近 1 吉瓦供电，凸显 AI 算力的电力瓶颈。",
-          "hotness": 78,
+          "summary": "田纳西河谷管理局宣布 SpaceX 旗下 Colossus 2 数据中心正式接入其电力网络，新增近 1 吉瓦供电，凸显 AI 算力基础设施的能源需求。",
+          "hotness": 88,
           "link": "https://www.ithome.com/1/035/982.htm",
           "source": "IT之家"
         },
         {
-          "id": 36,
-          "title": "JetBrains 启动自愿离职计划，缩减团队以适应 AI 时代",
-          "summary": "JetBrains 推出自愿离职与支持计划，称需缩减团队规模并适应 AI 时代变化。",
-          "hotness": 68,
-          "link": "https://www.ithome.com/1/035/957.htm",
-          "source": "IT之家"
+          "id": [
+            23
+          ],
+          "title": "OpenAI 与 AWS 在 re:Invent 上扩大合作，助力企业强化网络安全",
+          "summary": "OpenAI 与 AWS 宣布扩大合作伙伴关系，面向企业提供更强网络安全等能力，继续拓展云端 AI 商业化落地。",
+          "hotness": 85,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 49,
-          "title": "我国将实施“人工智能+城市治理”行动",
-          "summary": "我国将实施“人工智能+城市治理”行动，推动 AI 应用从“建系统”转向“拼运营”。",
+          "id": [
+            48
+          ],
+          "title": "腾讯总裁称美国芯片新规“让中国所有人都倒退了”",
+          "summary": "腾讯总裁公开评论美国新规对芯片与 AI 产业的影响，称转向国产芯片也恐难跟上，引发行业对算力供应链的担忧。",
+          "hotness": 82,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            32,
+            39,
+            40
+          ],
+          "title": "华为强调鸿蒙要走向世界，成为源自中国的全球操作系统生态",
+          "summary": "华为在鸿蒙生态表彰大会上表彰超 6 万名员工与研发 OD，并发布海外宣传片，余承东称鸿蒙要成为全球性操作系统生态。",
+          "hotness": 80,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            49,
+            57,
+            58
+          ],
+          "title": "我国将实施“人工智能+城市治理”行动，推动从“建系统”转向“拼运营”",
+          "summary": "多篇报道显示我国将实施“人工智能+城市治理”行动，行业分析认为 AI 推动城市治理从系统建设转向持续运营。",
+          "hotness": 80,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            54
+          ],
+          "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+          "summary": "最新数据显示我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家，规上制造业企业 AI 技术应用普及率超 30%。",
+          "hotness": 78,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            50
+          ],
+          "title": "北京印发高精尖产业数据行动计划，覆盖具身智能、太空算力、集成电路",
+          "summary": "北京高精尖产业数据行动计划印发，为具身智能、太空算力、集成电路等方向明确数据集清单，推动数据要素与 AI 产业协同。",
           "hotness": 75,
-          "link": "https://www.news.cn/politics/20261202/e37d45ebf8374e18b5ccbf64879da38a/c.html",
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            55,
+            61
+          ],
+          "title": "算力硬件板块活跃，算力金属景气度向好、相关 ETF 获净申购",
+          "summary": "创业板算力指数收涨 4.5%，算力 ETF 获 2.43 亿份净申购；算力金属赛道景气度向好，企业产能扩张动作频频。",
+          "hotness": 75,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            33
+          ],
+          "title": "JetBrains 启动自愿离职计划，缩减团队以适应 AI 时代变化",
+          "summary": "JetBrains CEO 发布公开信宣布推出自愿离职与支持计划，符合条件的员工可接受离职补偿，反映 AI 时代软件工具公司组织调整。",
+          "hotness": 75,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            43
+          ],
+          "title": "微信鸿蒙版邀测升级，朋友圈图片灰度支持“问小微”",
+          "summary": "微信鸿蒙版 App 发布 8.0.24.45 邀测升级，朋友圈图片灰度支持“问小微”等 AI 功能，继续完善鸿蒙生态体验。",
+          "hotness": 72,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            30
+          ],
+          "title": "高通预告将在 MWC 发布采用 HBC 架构的小尺寸芯片",
+          "summary": "高通 CEO 安蒙确认将在 MWC 发布采用 HBC 架构的小尺寸芯片，或面向 AI 终端与新型计算场景。",
+          "hotness": 70,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            47
+          ],
+          "title": "全国首款袋装物料卸车具身智能机器人投产",
+          "summary": "全国首款袋装物料卸车具身智能机器人正式投产，显示具身智能在工业物流场景加速落地。",
+          "hotness": 70,
+          "link": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/tpjj/202612/t20261202_6053863.html",
+          "source": "南京市人民政府"
+        },
+        {
+          "id": [
+            46
+          ],
+          "title": "“人工智能+民航”迈向规模化落地",
+          "summary": "报道显示“人工智能+民航”正从试点走向规模化落地，AI 在民航运营、服务与管理环节的应用持续扩展。",
+          "hotness": 68,
+          "link": "http://www.news.cn/tech/20261009/7920d00f327f4e3991f73adc16b40f24/c.html",
           "source": "新华网"
         },
         {
-          "id": 51,
-          "title": "北京印发高精尖产业数据行动计划，列出具身智能、太空算力、集成电路数据集清单",
-          "summary": "北京高精尖产业数据行动计划印发，为具身智能、太空算力、集成电路等方向明确数据集清单。",
-          "hotness": 70,
-          "link": "https://www.cls.cn/detail/2550790",
-          "source": "财联社"
-        },
-        {
-          "id": 53,
-          "title": "国产算力跨过临界点？低延迟与经济性进入全球第一梯队",
-          "summary": "报道称国产算力在低延迟与经济性上进入全球第一梯队，但生态成熟度仍待验证。",
-          "hotness": 74,
-          "link": "https://www.21jingji.com/article/20261202/herald/4c3750177308bb929fd3019fe7050fef.html",
-          "source": "21财经"
-        },
-        {
-          "id": 56,
-          "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
-          "summary": "我国人工智能核心产业规模超过 1.2 万亿元，企业超 6600 家，规上制造业 AI 技术应用普及率超 30%。",
-          "hotness": 76,
-          "link": "https://www.smartcity.team/news/%E6%88%91%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1/",
-          "source": "智慧城市行业分析"
-        },
-        {
-          "id": 48,
-          "title": "全国首款袋装物料卸车具身智能机器人投产",
-          "summary": "全国首款袋装物料卸车具身智能机器人投产，显示具身智能在工业场景加速落地。",
-          "hotness": 66,
-          "link": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/tpjj/202612/t20261202_6053863.html",
-          "source": "南京市人民政府"
+          "id": [
+            44,
+            45,
+            53,
+            59,
+            60
+          ],
+          "title": "多地推进 AI 产业生态、算力合作与“AI+政务”落地",
+          "summary": "北京朝阳启动算力优化与产业生态合作计划，广州强调产业生态与算力硬件并重，南京举行“人工智能+政务”路演，AI 产业生态大会同步召开。",
+          "hotness": 65,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         }
       ]
     },
@@ -86,44 +161,43 @@
       "title": "前沿研究 & 核心模型",
       "items": [
         {
-          "id": 6,
-          "title": "OpenAI 发布 Astra 模型，宣称开启 AGI 新纪元",
-          "summary": "OpenAI 发布 Astra 模型，并称其开启“人工通用智能”新纪元；具体能力与开放范围仍待更多官方细节验证。",
-          "hotness": 98,
-          "link": "https://www.theguardian.com/technology/2026/sep/03/openai-artificial-general-intelligence-astra-release",
-          "source": "The Guardian"
+          "id": [
+            3,
+            5,
+            9,
+            22
+          ],
+          "title": "Anthropic 公布后量子加密理论弱点，称暂无即时威胁",
+          "summary": "Anthropic 公布一种理论上可暴露后量子加密弱点的方法，但强调目前没有即时现实威胁，仍引发密码学界高度关注。",
+          "hotness": 90,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 17,
-          "title": "Google Gemini 4 Carbon 宣称证明三维 Hadwiger 覆盖猜想",
-          "summary": "Google Gemini 4 Carbon 模型宣称证明三维 Hadwiger 覆盖猜想，被视为 AI 辅助数学研究的重要突破。",
-          "hotness": 91,
-          "link": "https://cryptobriefing.com/gemini-4-carbon-hadwiger-covering-conjecture-3d/",
-          "source": "Crypto Briefing"
+          "id": [
+            10
+          ],
+          "title": "Google AI 模型帮助破解 70 年数学难题“Eight Is Enough”",
+          "summary": "Google AI 模型协助破解长达 70 年的数学问题，展示 AI 在数学发现与复杂推理上的潜力。",
+          "hotness": 90,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 5,
-          "title": "Anthropic 披露可理论上削弱后量子加密的方法",
-          "summary": "Anthropic 公布一种理论上可发现后量子加密弱点的方法，但称暂无即时现实威胁，引发对 AI 辅助密码分析的关注。",
-          "hotness": 88,
-          "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
-          "source": "Al Jazeera"
+          "id": [
+            11
+          ],
+          "title": "Meta 发布最小最高效模型 Muse Ember",
+          "summary": "Meta AI 推出名为 Muse Ember 的最小、最高效模型，主打轻量化部署与效率提升。",
+          "hotness": 90,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 10,
-          "title": "Google DeepMind 开源 CellGemma，预测细胞药物反应",
-          "summary": "Google DeepMind 发布开源模型 CellGemma，用于预测细胞对药物的反应，以加速癌症等研究。",
-          "hotness": 87,
-          "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-          "source": "MarkTechPost"
-        },
-        {
-          "id": 13,
-          "title": "Meta 发布最小、最高效模型 Muse Ember",
-          "summary": "Meta 推出其最小、最高效模型 Muse Ember，主打低成本与高效部署。",
+          "id": [
+            4
+          ],
+          "title": "OpenAI 模型通过英国“最难”网络安全测试",
+          "summary": "OpenAI 模型在英国高难度网络安全测试中取得突破，显示前沿模型在攻防安全评测中的能力继续提升。",
           "hotness": 85,
-          "link": "https://research.meta.ai/blog/muse-ember",
-          "source": "Meta AI"
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         }
       ]
     },
@@ -131,28 +205,33 @@
       "title": "开源生态 & 开发工具",
       "items": [
         {
-          "id": 24,
-          "title": "Mistral 开源 Clipstral 多模态嵌入模型，支持图文视频检索",
-          "summary": "Mistral 发布 1.2B 开源多模态嵌入模型 Clipstral，支持图像、视频与文本检索，小体量性能对标约 6 倍规模系统。",
-          "hotness": 93,
-          "link": "https://mlq.ai/news/mistral-releases-clipstral-a-12b-open-model-for-image-video-and-text-search/",
-          "source": "MLQ.ai"
+          "id": [
+            8,
+            21
+          ],
+          "title": "Mistral 发布首个开源多模态嵌入模型 Clipstral（1.2B）",
+          "summary": "Mistral 推出 1.2B 开源模型 Clipstral，支持图像、视频与文本检索，性能可对标体量约 6 倍的系统，开源多模态检索竞争升温。",
+          "hotness": 92,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 0,
-          "title": "DeepSeek 开源生产级昇腾推理代码，国产算力换挡提速",
-          "summary": "DeepSeek 开源生产级昇腾推理代码，推动国产算力与开源模型栈适配，被解读为国产算力换挡提速。",
-          "hotness": 86,
-          "link": "https://finance.sina.com.cn/7x24/2026-12-01/doc-inkarsvy7446897.shtml",
-          "source": "新浪财经"
+          "id": [
+            7,
+            18
+          ],
+          "title": "Google DeepMind 发布开源模型 CellGemma，预测细胞药物反应",
+          "summary": "Google DeepMind 推出开源模型 CellGemma，用于预测细胞对药物的反应，帮助加速癌症等生物医学研究。",
+          "hotness": 90,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 16,
-          "title": "亚马逊发布开放权重模型 Amazon Ergo",
-          "summary": "亚马逊推出开放权重模型 Ergo，强调快速、低成本，加入开源小模型竞争。",
-          "hotness": 80,
-          "link": "https://www.aboutamazon.com/amazon-ergo",
-          "source": "About Amazon"
+          "id": [
+            14
+          ],
+          "title": "Amazon 发布开放权重模型 Ergo，主打快速与低成本",
+          "summary": "Amazon 推出开放权重模型 Ergo，强调快速、成本高效，进一步丰富开源/开放权重模型生态。",
+          "hotness": 85,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         }
       ]
     },
@@ -160,28 +239,56 @@
       "title": "社会伦理 & 热点讨论",
       "items": [
         {
-          "id": 8,
-          "title": "Anthropic 以安全为由推迟下一代 Claude 并暂停广泛发布",
-          "summary": "Anthropic 将下一代 Claude 推迟至少六周并暂停广泛发布，还提出对前沿模型设置 14 天等待期，呼吁 OpenAI、Google 跟进。",
-          "hotness": 90,
-          "link": "https://mashable.com/tech/anthropic-delaying-claude-plus-more-pressure-on-congress-ai-bill",
-          "source": "Mashable"
+          "id": [
+            0,
+            2,
+            6,
+            12,
+            13,
+            15,
+            17,
+            19
+          ],
+          "title": "Anthropic 因安全担忧推迟下一代 Claude 模型并暂停广泛发布",
+          "summary": "Anthropic 因安全顾虑将下一代 Claude 模型推迟至少六周，暂停新模型广泛发布并设置 14 天等待期，还呼吁 OpenAI、Google 跟进安全护栏。",
+          "hotness": 98,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 1,
-          "title": "Kimi 前工程师唐飞虎因争议言论离职并转投 Anthropic",
-          "summary": "Kimi 前工程师唐飞虎因争议言论离职并转投 Anthropic，引发对 AI 从业者言论与人才流动的讨论。",
-          "hotness": 60,
-          "link": "https://www.zaobao.com.sg/news/china/story20261202-10093809",
-          "source": "联合早报"
+          "id": [
+            1
+          ],
+          "title": "加州总检察长称 Meta 做法是 AI 监管“好模式”",
+          "summary": "Bonta 就 AI 监管路径表态，称 Meta 的处理方式可作为“好模式”，引发董事会自律与法庭诉讼之间的政策讨论。",
+          "hotness": 70,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         },
         {
-          "id": 3,
-          "title": "加州总检察长称 Meta 的 AI 做法是“好模式”",
-          "summary": "加州总检察长 Bonta 称 Meta 的 AI 做法可作为“好模式”，反映监管机构对行业自律与诉讼路径的权衡。",
-          "hotness": 62,
-          "link": "https://www.politico.com/newsletters/the-enforcers-by-politico/2026/12/02/boardroom-or-courtroom-bonta-says-meta-settlement-was-a-good-model-for-ai-01188167",
-          "source": "Politico"
+          "id": [
+            34
+          ],
+          "title": "Take-Two 向 GitHub 发起版权投诉，约 3400 个 GTA6 移植仓库被禁",
+          "summary": "Take-Two 持续打击《GTA 6》第三方 PC 移植项目，约 3400 个 GitHub 仓库因版权投诉被禁，凸显代码托管平台版权争议。",
+          "hotness": 70,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            63
+          ],
+          "title": "专家警告：恐怖分子不会等待 AI 安全机制成熟",
+          "summary": "Lawfare 文章指出恐怖分子不会等待 AI 安全机制跟上，呼吁安全治理与执法能力加速协同。",
+          "hotness": 68,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "id": [
+            64
+          ],
+          "title": "美国州议员就学校使用 AI 举行听证",
+          "summary": "州议员就学校中使用人工智能听取证词，教育场景中的 AI 监管、隐私与公平问题持续升温。",
+          "hotness": 65,
+          "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         }
       ]
     }
