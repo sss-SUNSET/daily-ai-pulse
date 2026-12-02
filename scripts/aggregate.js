@@ -7,6 +7,7 @@ import { decodeGoogleNewsUrl, isGoogleRedirectLink } from './lib/googleNews.js';
 import { gatherAllNews } from './lib/scrapers.js';
 import { summarizeWithAI } from './lib/summarizer.js';
 import { getBeijingDateStr, waitUntilBeijingTime } from './lib/time.js';
+import { getSummaryItemCount, waitForRemoteDailyData } from './lib/remote.js';
 
 dotenv.config();
 
@@ -26,8 +27,7 @@ async function hasValidDailyData(dateStr) {
   try {
     const raw = await fs.readFile(filePath, 'utf-8');
     const parsed = JSON.parse(raw);
-    const categories = parsed && typeof parsed.categories === 'object' ? Object.values(parsed.categories) : [];
-    const itemCount = categories.reduce((sum, cat) => sum + (Array.isArray(cat?.items) ? cat.items.length : 0), 0);
+    const itemCount = getSummaryItemCount(parsed);
     if (itemCount > 0) {
       return { exists: true, filePath, data: parsed, itemCount };
     }
@@ -171,36 +171,49 @@ async function run(options = {}) {
 
   let preparedData = null;
 
-  // Phase 1: Scrape, summarize, decode links, and save daily JSON
-  for (let attempt = 1; attempt <= maxRetries; attempt++) {
-    if (attempt > 1) {
-      await setupProxy();
+  // Phase 0: Optionally reuse cloud-generated daily JSON before falling back to local scraping & LLM
+  if (options.preferRemote) {
+    const remote = await waitForRemoteDailyData(dateStr, {
+      sendAt: options.sendAt,
+      bufferMinutes: 10
+    });
+    if (remote.found) {
+      preparedData = remote.data;
     }
+  }
 
-    const attemptStartTime = new Date().toLocaleTimeString();
-    console.log(`\n=============================================================`);
-    console.log(`🚀 [Task Coordinator] Execution Attempt ${attempt}/${maxRetries} (${attemptStartTime})`);
-    console.log(`=============================================================`);
-
-    const result = await runOnce({ ...options, email: false });
-
-    if (result.success) {
-      preparedData = result.data;
-      console.log(`\n🎉 [Task Coordinator] Daily summary prepared successfully on Attempt ${attempt}/${maxRetries}.`);
-      break;
-    }
-
-    if (attempt < maxRetries) {
-      const nextRunTimestamp = new Date(Date.now() + delayMinutes * 60 * 1000).toLocaleTimeString();
-      console.warn(`\n⚠️ [Task Coordinator] Attempt ${attempt}/${maxRetries} did not succeed (Reason: ${result.error || 'Unknown'}).`);
-      console.warn(`⏳ [Task Coordinator] Waiting ${delayMinutes} minutes before restarting pipeline (Next run scheduled at ${nextRunTimestamp})...\n`);
-      await new Promise(resolve => setTimeout(resolve, delayMinutes * 60 * 1000));
-    } else {
-      console.error(`\n❌ [Task Coordinator] All ${maxRetries} execution attempts failed. Daily task ended.`);
-      if (options.isCron) {
-        process.exitCode = 1;
+  // Phase 1: Scrape, summarize, decode links, and save daily JSON (only if not already obtained from remote)
+  if (!preparedData) {
+    for (let attempt = 1; attempt <= maxRetries; attempt++) {
+      if (attempt > 1) {
+        await setupProxy();
       }
-      return null;
+
+      const attemptStartTime = new Date().toLocaleTimeString();
+      console.log(`\n=============================================================`);
+      console.log(`🚀 [Task Coordinator] Execution Attempt ${attempt}/${maxRetries} (${attemptStartTime})`);
+      console.log(`=============================================================`);
+
+      const result = await runOnce({ ...options, email: false });
+
+      if (result.success) {
+        preparedData = result.data;
+        console.log(`\n🎉 [Task Coordinator] Daily summary prepared successfully on Attempt ${attempt}/${maxRetries}.`);
+        break;
+      }
+
+      if (attempt < maxRetries) {
+        const nextRunTimestamp = new Date(Date.now() + delayMinutes * 60 * 1000).toLocaleTimeString();
+        console.warn(`\n⚠️ [Task Coordinator] Attempt ${attempt}/${maxRetries} did not succeed (Reason: ${result.error || 'Unknown'}).`);
+        console.warn(`⏳ [Task Coordinator] Waiting ${delayMinutes} minutes before restarting pipeline (Next run scheduled at ${nextRunTimestamp})...\n`);
+        await new Promise(resolve => setTimeout(resolve, delayMinutes * 60 * 1000));
+      } else {
+        console.error(`\n❌ [Task Coordinator] All ${maxRetries} execution attempts failed. Daily task ended.`);
+        if (options.isCron) {
+          process.exitCode = 1;
+        }
+        return null;
+      }
     }
   }
 
@@ -232,6 +245,7 @@ if (process.argv[1] && process.argv[1].endsWith('aggregate.js')) {
   const singleRun = process.argv.includes('--once');
   const requireLLM = process.argv.includes('--require-llm');
   const skipIfExists = process.argv.includes('--skip-if-exists');
+  const preferRemote = process.argv.includes('--prefer-remote');
   const sendAtArg = process.argv.find(arg => arg.startsWith('--send-at='));
   const sendAt = sendAtArg ? sendAtArg.slice('--send-at='.length).trim() : null;
   const retries = singleRun ? 1 : 5;
@@ -244,6 +258,7 @@ if (process.argv[1] && process.argv[1].endsWith('aggregate.js')) {
     retryDelayMinutes,
     requireLLM,
     skipIfExists,
+    preferRemote,
     sendAt
   });
 }
