@@ -39,7 +39,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     outputs:
-      should_deploy: ${{ steps.check_existing.outputs.should_deploy }}
+      deploy_action: ${{ steps.check_existing.outputs.deploy_action }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -48,7 +48,7 @@ jobs:
         id: check_existing
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+            echo "deploy_action=deploy" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           TODAY=$(TZ=Asia/Shanghai date +%F)
@@ -57,26 +57,26 @@ jobs:
             ITEM_COUNT=$(jq '[.categories[]?.items[]?] | length' "$FILE" 2>/dev/null || echo 0)
             if [ "$ITEM_COUNT" -gt 0 ]; then
               echo "⏭️ Valid daily summary for ${TODAY} already exists (${ITEM_COUNT} items in ${FILE}). Skipping redundant scheduled run."
-              echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+              echo "deploy_action=skip" >> "$GITHUB_OUTPUT"
               exit 0
             fi
           fi
           echo "📌 No valid daily summary found for ${TODAY}. Proceeding with aggregation and Pages deployment."
-          echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          echo "deploy_action=deploy" >> "$GITHUB_OUTPUT"
 
       - name: Setup Node.js
-        if: steps.check_existing.outputs.should_deploy == 'true'
+        if: steps.check_existing.outputs.deploy_action == 'deploy'
         uses: actions/setup-node@v7
         with:
           node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
-        if: steps.check_existing.outputs.should_deploy == 'true'
+        if: steps.check_existing.outputs.deploy_action == 'deploy'
         run: npm ci
 
       - name: Run daily AI news aggregation (scheduled or manual)
-        if: steps.check_existing.outputs.should_deploy == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_aggregate != 'false'))
+        if: steps.check_existing.outputs.deploy_action == 'deploy' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_aggregate != 'false'))
         env:
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'openai' }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -98,7 +98,7 @@ jobs:
           fi
 
       - name: Commit and push updated daily summary data
-        if: steps.check_existing.outputs.should_deploy == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_aggregate != 'false'))
+        if: steps.check_existing.outputs.deploy_action == 'deploy' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_aggregate != 'false'))
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -111,22 +111,22 @@ jobs:
           fi
 
       - name: Build static site with archived summaries
-        if: steps.check_existing.outputs.should_deploy == 'true'
+        if: steps.check_existing.outputs.deploy_action == 'deploy'
         run: npm run build
 
       - name: Setup Pages
-        if: steps.check_existing.outputs.should_deploy == 'true'
+        if: steps.check_existing.outputs.deploy_action == 'deploy'
         uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
-        if: steps.check_existing.outputs.should_deploy == 'true'
+        if: steps.check_existing.outputs.deploy_action == 'deploy'
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
   deploy:
     needs: build
-    if: needs.build.outputs.should_deploy == 'true'
+    if: needs.build.outputs.deploy_action == 'deploy'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
