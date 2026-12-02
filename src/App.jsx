@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { 
-  Flame, Calendar, Search, RefreshCw, BookOpen, 
+  Calendar, Search, RefreshCw, BookOpen, 
   Terminal, ShieldAlert, ExternalLink, Sparkles, Check, Mail,
   Sun, Moon, Cloud, Database
 } from 'lucide-react';
@@ -318,7 +318,7 @@ export default function App() {
                 <Database size={14} />
                 <span>在线归档库状态:</span>
               </div>
-              <div className="mail-addr">共 {dates.length} 期 · 每日 08:10 自动同步</div>
+              <div className="mail-addr">共 {dates.length} 期 · 每日 07:30 自动同步</div>
             </>
           ) : (
             <>

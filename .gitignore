@@ -3,7 +3,6 @@ dist/
 public/data/
 logs/
 .env
-cloudflared.exe
 PM_RESUME_AND_REVIEW.md
 .agents/
 .gemini/
