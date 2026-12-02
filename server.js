@@ -5,6 +5,7 @@ import fs from 'fs/promises';
 import path from 'path';
 import { run as runAggregator } from './scripts/aggregate.js';
 import { sendSummaryEmail } from './scripts/mailer.js';
+import { getBeijingDateStr } from './scripts/lib/time.js';
 
 dotenv.config();
 
@@ -58,10 +59,6 @@ app.get('/api/summary/:date', async (req, res) => {
     }
   }
 });
-
-function getBeijingDateStr() {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
-}
 
 // API: Manually trigger aggregation
 let isAggregating = false;

@@ -348,12 +348,11 @@ export default function App() {
                 {message.text}
               </div>
             )}
-            <div className="button-group" style={{ display: 'flex', gap: '0.5rem' }}>
+            <div className="button-group">
               <button 
                 onClick={toggleTheme} 
-                className="btn btn-secondary"
+                className="btn btn-secondary btn-theme-toggle"
                 title={theme === 'light' ? '切换到暗黑模式' : '切换到明亮模式'}
-                style={{ padding: '0.75rem', minWidth: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
               >
                 {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
               </button>
