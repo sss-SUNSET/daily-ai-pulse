@@ -1,5 +1,6 @@
 # DailyAI Pulse Scheduler Script
-# This script registers a daily Task Scheduler task in Windows to run at 8:00 AM.
+# This script registers a daily Task Scheduler task in Windows to run at 7:30 AM
+# (prepares the daily AI report at 7:30 AM and sends the email punctually at 8:00 AM).
 
 $ScriptName = "DailyAI-Pulse"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -17,10 +18,10 @@ if (-not (Test-Path $BatchPath)) {
 # We run it via cmd.exe in background
 $Action = New-ScheduledTaskAction -Execute "cmd.exe" -Argument "/c `"$BatchPath`"" -WorkingDirectory $ScriptDir
 
-# Define the trigger: Daily at 8:00 AM
-$Trigger = New-ScheduledTaskTrigger -Daily -At 8:00AM
+# Define the trigger: Daily at 7:30 AM (so report is ready before 8:00 AM email delivery)
+$Trigger = New-ScheduledTaskTrigger -Daily -At 7:30AM
 
-# Define settings: run whether plugged in or on battery, don't stop if it runs long, allow up to 2 hours for retry cycles
+# Define settings: run whether plugged in or on battery, don't stop if it runs long, allow up to 2 hours for retry cycles & 08:00 wait
 $Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2)
 
 # Register the task
@@ -31,12 +32,12 @@ try {
         Unregister-ScheduledTask -TaskName $ScriptName -Confirm:$false
     }
     
-    Register-ScheduledTask -TaskName $ScriptName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Daily AI News Aggregator and Summarizer"
+    Register-ScheduledTask -TaskName $ScriptName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Daily AI News Aggregator (prepares at 7:30 AM, sends email at 8:00 AM)"
     
     Write-Host ""
     Write-Host "==========================================================" -ForegroundColor Green
     Write-Host "SUCCESS: DailyAI-Pulse has been registered in Task Scheduler!" -ForegroundColor Green
-    Write-Host "It is scheduled to run every day at 8:00 AM." -ForegroundColor Green
+    Write-Host "It is scheduled to prepare every day at 7:30 AM and send email at 8:00 AM." -ForegroundColor Green
     Write-Host "==========================================================" -ForegroundColor Green
 }
 catch {

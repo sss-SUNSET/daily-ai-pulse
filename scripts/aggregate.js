@@ -14,6 +14,13 @@ process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 let activeProxyUrl = null;
 let HttpsProxyAgentClass = null;
 
+// Preserve initially configured proxy env vars before fallback cleanup so retries can re-probe them
+const INITIAL_ENV_PROXIES = [];
+if (process.env.HTTPS_PROXY) INITIAL_ENV_PROXIES.push(process.env.HTTPS_PROXY);
+if (process.env.HTTP_PROXY && !INITIAL_ENV_PROXIES.includes(process.env.HTTP_PROXY)) {
+  INITIAL_ENV_PROXIES.push(process.env.HTTP_PROXY);
+}
+
 function createProxyAgent(proxyUrl) {
   if (!HttpsProxyAgentClass || !proxyUrl) return null;
   return new HttpsProxyAgentClass(proxyUrl, {
@@ -32,12 +39,25 @@ function refreshGlobalProxyAgent() {
 
 // Configure local proxy with smart detection and graceful fallback
 async function setupProxy() {
-  const candidateProxies = [];
-  if (process.env.HTTPS_PROXY) candidateProxies.push(process.env.HTTPS_PROXY);
-  if (process.env.HTTP_PROXY && !candidateProxies.includes(process.env.HTTP_PROXY)) candidateProxies.push(process.env.HTTP_PROXY);
+  // On GitHub Actions without explicit proxy env, use direct connection immediately
+  if (process.env.GITHUB_ACTIONS === 'true' && INITIAL_ENV_PROXIES.length === 0) {
+    activeProxyUrl = null;
+    axios.defaults.httpsAgent = undefined;
+    axios.defaults.proxy = false;
+    console.log('[Proxy] GitHub Actions environment detected. Using direct connection.');
+    return;
+  }
+
+  const candidateProxies = [...INITIAL_ENV_PROXIES];
   
-  // Common local proxy ports (Clash Verge 7897, Clash 7890, v2rayN 10809, etc.)
-  const defaultProxies = ['http://127.0.0.1:7897', 'http://127.0.0.1:7890', 'http://127.0.0.1:10809', 'http://127.0.0.1:10808'];
+  // Common local proxy ports (Clash Verge 7900 / 7897, Clash 7890, v2rayN 10809, etc.)
+  const defaultProxies = [
+    'http://127.0.0.1:7900',
+    'http://127.0.0.1:7897',
+    'http://127.0.0.1:7890',
+    'http://127.0.0.1:10809',
+    'http://127.0.0.1:10808'
+  ];
   for (const p of defaultProxies) {
     if (!candidateProxies.includes(p)) candidateProxies.push(p);
   }
@@ -76,6 +96,8 @@ async function setupProxy() {
     console.log(`[Proxy] Global HTTPS proxy verified and enabled (keepAlive): ${workingProxy}`);
   } else {
     // Explicitly delete all proxy env variables and set axios proxy to false
+    activeProxyUrl = null;
+    axios.defaults.httpsAgent = undefined;
     delete process.env.HTTPS_PROXY;
     delete process.env.https_proxy;
     delete process.env.HTTP_PROXY;
@@ -1062,29 +1084,128 @@ async function runOnce(options = {}) {
 }
 
 /**
- * Main function with configurable delayed retry strategy
+ * Check if a valid non-empty daily summary JSON already exists for dateStr (YYYY-MM-DD)
+ */
+async function hasValidDailyData(dateStr) {
+  const filePath = path.join(DATA_DIR, `${dateStr}.json`);
+  try {
+    const raw = await fs.readFile(filePath, 'utf-8');
+    const parsed = JSON.parse(raw);
+    const categories = parsed && typeof parsed.categories === 'object' ? Object.values(parsed.categories) : [];
+    const itemCount = categories.reduce((sum, cat) => sum + (Array.isArray(cat?.items) ? cat.items.length : 0), 0);
+    if (itemCount > 0) {
+      return { exists: true, filePath, data: parsed, itemCount };
+    }
+  } catch {
+    // File does not exist or invalid JSON
+  }
+  return { exists: false, filePath, data: null, itemCount: 0 };
+}
+
+/**
+ * Wait until a target HH:MM time in Asia/Shanghai (UTC+08:00) for the given dateStr.
+ * If the current time is already at or past the target time, returns immediately.
+ */
+async function waitUntilBeijingTime(dateStr, sendAt) {
+  const match = /^(\d{1,2}):(\d{2})$/.exec(String(sendAt || '').trim());
+  if (!match) {
+    console.warn(`[Scheduler] Invalid --send-at value "${sendAt}". Expected HH:MM (e.g. 08:00). Sending immediately.`);
+    return;
+  }
+  const hour = parseInt(match[1], 10);
+  const minute = parseInt(match[2], 10);
+  if (hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+    console.warn(`[Scheduler] Out-of-range --send-at value "${sendAt}". Sending immediately.`);
+    return;
+  }
+
+  const hh = String(hour).padStart(2, '0');
+  const mm = String(minute).padStart(2, '0');
+  const targetMs = new Date(`${dateStr}T${hh}:${mm}:00+08:00`).getTime();
+  const initialWaitMs = targetMs - Date.now();
+
+  if (initialWaitMs <= 0) {
+    console.log(`⏰ [Scheduler] Target send time ${dateStr} ${hh}:${mm} (Asia/Shanghai) has already arrived. Sending email immediately.`);
+    return;
+  }
+
+  const waitMins = Math.floor(initialWaitMs / 60000);
+  const waitSecs = Math.ceil((initialWaitMs % 60000) / 1000);
+  console.log(`⏰ [Scheduler] Daily report is ready! Waiting ${waitMins}m ${waitSecs}s until ${dateStr} ${hh}:${mm}:00 (Asia/Shanghai) to send email...`);
+
+  // Sleep in short chunks (<= 30s) so wake-up stays accurate even across brief system delays
+  while (true) {
+    const remaining = targetMs - Date.now();
+    if (remaining <= 0) break;
+    await new Promise(resolve => setTimeout(resolve, Math.min(remaining, 30000)));
+  }
+
+  console.log(`⏰ [Scheduler] Reached ${hh}:${mm} (Asia/Shanghai). Dispatching daily email now!`);
+}
+
+/**
+ * Send email with dedicated retry loop without re-running scraping or LLM summarization
+ */
+async function deliverEmailWithRetries(summaryData, dateStr, { maxRounds = 3, delayMinutes = 2 } = {}) {
+  for (let round = 1; round <= maxRounds; round++) {
+    const emailSent = await sendSummaryEmail(summaryData, dateStr);
+    if (emailSent) {
+      return true;
+    }
+    if (round < maxRounds) {
+      console.warn(`⚠️ [Mailer] Email delivery round ${round}/${maxRounds} failed. Retrying in ${delayMinutes} minutes...`);
+      await new Promise(resolve => setTimeout(resolve, delayMinutes * 60 * 1000));
+    }
+  }
+  console.error(`❌ [Mailer] Email delivery failed after ${maxRounds} rounds.`);
+  return false;
+}
+
+/**
+ * Main function with configurable delayed retry strategy, optional skip-if-exists, and scheduled email dispatch
  */
 async function run(options = {}) {
-  const maxRetries = options.retries ?? (options.isCron ? 3 : 1);
-  const delayMinutes = options.retryDelayMinutes ?? 5;
+  const dateStr = getBeijingDateStr();
 
+  if (options.skipIfExists) {
+    const existing = await hasValidDailyData(dateStr);
+    if (existing.exists) {
+      console.log(`⏭️ [Skip] Valid daily summary already exists for ${dateStr} (${existing.itemCount} items at ${existing.filePath}). Skipping aggregation.`);
+      return existing.data;
+    }
+  }
+
+  const maxRetries = options.retries ?? (options.isCron ? 5 : 1);
+  const delayMinutes = options.retryDelayMinutes ?? 5;
+  const shouldSendEmail = options.email !== false;
+
+  let preparedData = null;
+
+  // Phase 1: Scrape, summarize, decode links, and save daily JSON (with retries)
   for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    if (attempt > 1) {
+      // Re-probe local proxy in case Clash/network recovered between attempts
+      await setupProxy();
+    }
+
     const attemptStartTime = new Date().toLocaleTimeString();
     console.log(`\n=============================================================`);
     console.log(`🚀 [Task Coordinator] Execution Attempt ${attempt}/${maxRetries} (${attemptStartTime})`);
     console.log(`=============================================================`);
 
-    const result = await runOnce(options);
+    // Always decouple email delivery into Phase 2 so SMTP hiccups never force re-scraping/re-calling LLM
+    const result = await runOnce({ ...options, email: false });
 
     if (result.success) {
-      console.log(`\n🎉 [Task Coordinator] Pipeline successfully completed on Attempt ${attempt}/${maxRetries}.`);
-      return result.data;
+      preparedData = result.data;
+      console.log(`\n🎉 [Task Coordinator] Daily summary prepared successfully on Attempt ${attempt}/${maxRetries}.`);
+      break;
     }
 
     if (attempt < maxRetries) {
       const nextRunTimestamp = new Date(Date.now() + delayMinutes * 60 * 1000).toLocaleTimeString();
       console.warn(`\n⚠️ [Task Coordinator] Attempt ${attempt}/${maxRetries} did not succeed (Reason: ${result.error || 'Unknown'}).`);
-      console.warn(`⏳ [Task Coordinator] Waiting ${delayMinutes} minutes before restarting complete pipeline (Next run scheduled at ${nextRunTimestamp})...\n`);
+      console.warn(`⏳ [Task Coordinator] Waiting ${delayMinutes} minutes before restarting pipeline (Next run scheduled at ${nextRunTimestamp})...\n`);
       await new Promise(resolve => setTimeout(resolve, delayMinutes * 60 * 1000));
     } else {
       console.error(`\n❌ [Task Coordinator] All ${maxRetries} execution attempts failed. Daily task ended.`);
@@ -1094,6 +1215,27 @@ async function run(options = {}) {
       return null;
     }
   }
+
+  // Phase 2: Optional timed wait (e.g. --send-at=08:00) and email delivery
+  if (shouldSendEmail && preparedData) {
+    if (options.sendAt) {
+      await waitUntilBeijingTime(dateStr, options.sendAt);
+    }
+
+    const emailOk = await deliverEmailWithRetries(preparedData, dateStr, {
+      maxRounds: options.isCron ? 3 : 1,
+      delayMinutes: 2
+    });
+
+    if (!emailOk) {
+      if (options.isCron) {
+        process.exitCode = 1;
+      }
+      return null;
+    }
+  }
+
+  return preparedData;
 }
 
 // Check if run directly from CLI
@@ -1101,9 +1243,20 @@ if (process.argv[1] && process.argv[1].endsWith('aggregate.js')) {
   const skipEmail = process.argv.includes('--no-email');
   const singleRun = process.argv.includes('--once');
   const requireLLM = process.argv.includes('--require-llm');
-  const retries = singleRun ? 1 : 3;
+  const skipIfExists = process.argv.includes('--skip-if-exists');
+  const sendAtArg = process.argv.find(arg => arg.startsWith('--send-at='));
+  const sendAt = sendAtArg ? sendAtArg.slice('--send-at='.length).trim() : null;
+  const retries = singleRun ? 1 : 5;
   const retryDelayMinutes = 5;
-  run({ email: !skipEmail, isCron: true, retries, retryDelayMinutes, requireLLM });
+  run({
+    email: !skipEmail,
+    isCron: true,
+    retries,
+    retryDelayMinutes,
+    requireLLM,
+    skipIfExists,
+    sendAt
+  });
 }
 
-export { run, runOnce, decodeGoogleNewsUrl };
+export { run, runOnce, decodeGoogleNewsUrl, hasValidDailyData, waitUntilBeijingTime };
