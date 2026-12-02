@@ -16,8 +16,8 @@
   - [1. 多源数据采集与反垃圾机制](#1-多源数据采集与反垃圾机制)
   - [2. 大模型提炼与成本优化 (Prefix Caching & Pruning)](#2-大模型提炼与成本优化-prefix-caching--pruning)
   - [3. 邮件排版与自适应投递系统](#3-邮件排版与自适应投递系统)
-  - [4. 现代化 React 看板与 API 端点](#4-现代化-react-看板与-api-端点)
-  - [5. Windows 定时自动化调度](#5-windows-定时自动化调度)
+  - [4. 现代化 React 双模式看板与 API 端点](#4-现代化-react-双模式看板与-api-端点)
+  - [5. 云端 GitHub Actions 与本地 Windows 双轨协同调度](#5-云端-github-actions-与本地-windows-双轨协同调度)
 - [八、后端 API 规范](#八后端-api-规范)
 - [九、常见问题与排查指南 (FAQ)](#九常见问题与排查指南-faq)
 
@@ -38,11 +38,12 @@
 3. **高效成本与 Prompt 缓存优化**
    - **上下文剪枝（Pruning）**：去除原始网页多余冗余参数与 HTML 标签，降低 70%+ 的 Token 输入成本；
    - **前缀缓存（Prefix Cache）**：设计高确定性的静态 System Prompt，完美契合 DeepSeek、SiliconFlow 等服务的前缀缓存机制，大幅降低调用费用并加快响应速度。
-4. **高可用容错与网络韧性**
-   - **自适应本地代理探测**：自动嗅探本地 Clash/v2ray 常见端口（7897、7890、10809 等），可连通则启用代理，遇阻自动无缝切换直连；
-   - **多阶重试机制**：LLM 阶梯式延时重试，清晨自动化任务支持网络抖动延时 5 分钟后全流程重试（最多重试 3 次）。
+4. **高可用容错与云地协同**
+   - **自适应本地代理探测**：自动嗅探本地 Clash Verge / Clash / v2ray 常见端口（`7900`、`7897`、`7890`、`10809`、`10808`），可连通则启用代理，遇阻无缝切换直连，且每次重试前自动重新探测；
+   - **云端双定时 + 防重跳过**：GitHub Actions 设定每天 **07:30** 主定时与 **09:37** 兜底定时，自动避开 `00:xx UTC` 零点排队高峰，并通过 `--skip-if-exists` 避免重复运行；
+   - **本地优先复用与 08:00 准点投递**：本地任务 07:30 启动后优先复用云端当日 JSON（`--prefer-remote`，07:50 仍未就绪则自动回退本地抓取兜底），并在 **08:00 准时**发出早报邮件；邮件重试与抓取/AI 总结解耦，不重复消耗大模型额度。
 5. **双端高质量呈现**
-   - **交互式 Web 看板**：支持日历按日归档、亮/暗色模式、实时全文搜索、四大板块分类筛选及手动一键更新；
+   - **双模式交互式 Web 看板**：同时支持 **GitHub Pages 静态托管**（云端每日自动同步，随时随地访问）与本地 Express 动态模式；支持日历按日归档、亮/暗色模式、实时全文搜索与四大板块分类筛选；
    - **精美早报邮件**：响应式 HTML 邮件模板，涵盖今日 3 大速览（Core Takeaways）、分类彩色标签与火焰热度指数。
 
 ---
@@ -51,34 +52,29 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
-│                        1. 多源数据采集 (Scrapers)                      │
+│                    1. 多源数据采集 (scripts/lib/scrapers.js)           │
 │   • Google News (重点实验室定向)       • OpenAI Blog RSS (官方发布)     │
 │   • Google News (通用 AI 产业趋势)    • IT之家 (国内科技要闻)          │
 │   • Hacker News (Algolia API 24h)     • GitHub Trending (AI Stars 榜) │
 └───────────────────────────────────┬────────────────────────────────────┘
-                                    │ 严格按 36 小时时效过滤、反查视频新闻文字版
+                                    │ 严格 36 小时时效过滤、视频新闻转文字源
                                     ▼
 ┌────────────────────────────────────────────────────────────────────────┐
-│                      2. 数据清洗与字段剪枝 (Pruning)                   │
-│   • 提取 ID、标题、来源、前80字摘要，去除冗余长 URL / HTML 标记 (省 Token) │
-└───────────────────────────────────┬────────────────────────────────────┘
-                                    │
-                                    ▼
-┌────────────────────────────────────────────────────────────────────────┐
-│                   3. 大模型分析提炼 (LLM Engine)                       │
-│   • 静态确定性 Prompt 触发 Prefix Caching                              │
+│           2. 数据清洗、剪枝与大模型提炼 (scripts/lib/summarizer.js)     │
+│   • 裁剪字段省 70%+ Token，静态 System Prompt 命中 Prefix Caching      │
 │   • 支持 OpenAI 兼容接口 (DeepSeek/SiliconFlow/Zhipu) & Gemini         │
-│   • 思考模式 (Thinking Mode) 深度提炼、热度评估 (1-100) 与去重归类    │
-│   • 强一致性约束 (Core Takeaways 必须在分类列表中具备实体卡片)          │
+│   • 思考模式 (Thinking Mode) 深度提炼、热度评估 (1-100) 与强一致校验   │
+│   • 仅对最终入选条目解码 Google News 真实原链 (googleNews.js)          │
 └───────────────────────────────────┬────────────────────────────────────┘
-                                    │ 结构化 JSON 落盘至 data/YYYY-MM-DD.json
+                                    │ 结构化 JSON 归档至 data/YYYY-MM-DD.json
                   ┌─────────────────┴─────────────────┐
                   ▼                                   ▼
 ┌───────────────────────────────────┐ ┌───────────────────────────────────┐
-│     4. 响应式早报邮件 (Mailer)    │ │    5. Web 交互式看板 (React 18)   │
-│ • 智能自适应 SMTP 端口 (587/465)   │ │ • Vite + React 单页仪表盘         │
-│ • DNS 解析容错，多层重试投递       │ │ • 往期归档、多主题、搜索与分类     │
-│ • 定时 8:00 AM 自动直达邮箱       │ │ • 手动触发同步与补发邮件          │
+│  3. 云端 Pages (GitHub Actions)   │ │  4. 本地早报邮件 (Windows + SMTP) │
+│ • 07:30 主定时 + 09:37 兜底定时    │ │ • 07:30 启动，优先复用云端 JSON    │
+│ • 当日已生成则自动跳过不重跑       │ │ • 07:50 未拉到则本地自动兜底抓取   │
+│ • sync-static-data -> Vite Build  │ │ • 08:00 准点投递，SMTP 独立重试    │
+│ • 自动发布静态站至 GitHub Pages    │ │ • cron.log 超 1MB 自动轮转         │
 └───────────────────────────────────┘ └───────────────────────────────────┘
 ```
 
@@ -88,13 +84,13 @@
 
 | 领域 | 技术栈 / 依赖 | 说明 |
 | :--- | :--- | :--- |
-| **运行时** | Node.js (>= 18.0.0, ES Modules) | 采用纯原生 ESM 规范 (`"type": "module"`) |
-| **后端服务** | Express 4, CORS, dotenv | 轻量级 RESTful API 服务与前端静态资产托管 |
-| **数据采集** | Axios, xml2js, https-proxy-agent | HTTP 请求与代理适配、RSS/XML 快速解析 |
-| **大语言模型** | OpenAI-compatible API / @google/generative-ai | 支持 DeepSeek-V3/R1、SiliconFlow、Gemini 等 |
-| **邮件推送** | Nodemailer | SMTP 邮件组装与 HTML 模板渲染 |
-| **前端应用** | React 18, Vite 5, Lucide React | 现代极客风仪表盘、响应式排版、深浅主题 |
-| **自动化调度**| Windows Task Scheduler, PowerShell, Bat | 每天清晨自动唤醒执行 |
+| **运行时** | Node.js (>= 18.0.0, CI 使用 v22) | 纯原生 ES Modules (`"type": "module"`) |
+| **后端服务** | Express 4, CORS, dotenv | 本地 RESTful API 服务与前端静态资产托管 |
+| **数据采集** | Axios, xml2js, https-proxy-agent | HTTP 请求、多端口代理探测、RSS/XML 解析与 Google 原链解码 |
+| **大语言模型** | OpenAI-compatible API / @google/generative-ai | 支持 DeepSeek、SiliconFlow、Zhipu、Gemini 等 |
+| **邮件推送** | Nodemailer | 响应式 HTML 邮件渲染与 587/465 自适应 SMTP 投递 |
+| **前端应用** | React 18, Vite 5, Lucide React | 动态 API / 静态 JSON 双模式自适应仪表盘、深浅主题 |
+| **自动化与托管**| GitHub Actions, GitHub Pages, Windows Task Scheduler | 云端每日静态构建部署 + 本地准点邮件分发 |
 
 ---
 
@@ -102,25 +98,37 @@
 
 ```text
 periodic/
-├── data/                       # 历史每日简报 JSON 存储库 (格式: YYYY-MM-DD.json)
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml    # GitHub Actions 每日双定时抓取 + Pages 构建部署
+├── data/                       # 历史每日简报 JSON 归档库 (格式: YYYY-MM-DD.json)
 ├── design-system/              # 界面设计规范与 UI Token 定义
-├── dist/                       # Vite 前端打包输出产物 (由 Express 统一托管)
-├── logs/                       # 自动化脚本执行日志 (如 cron.log)
+├── dist/                       # Vite 前端打包输出产物 (已 gitignore)
+├── logs/                       # 本地定时任务日志 (cron.log，超 1MB 自动轮转)
+├── public/data/                # 构建前自动同步的静态归档副本 (已 gitignore)
 ├── scripts/
-│   ├── aggregate.js            # 核心数据采集、剪枝、LLM 提炼与持久化管道
-│   └── mailer.js               # 邮件模板生成与 SMTP 自适应发送引擎
+│   ├── aggregate.js            # 流水线主编排入口与 CLI 参数解析
+│   ├── mailer.js               # 邮件模板生成与 SMTP 自适应发送引擎
+│   ├── sync-static-data.js     # 构建前同步 data/*.json 至 public/data/index.json
+│   └── lib/
+│       ├── proxy.js            # 本地代理端口探测 (7900/7897/7890/...) 与连接刷新
+│       ├── googleNews.js       # Google News 离线/在线原链解码与视频新闻替换
+│       ├── scrapers.js         # 6 大渠道爬虫、36 小时过滤与聚合重试
+│       ├── summarizer.js       # LLM Prompt、OpenAI/Gemini 调用与链接回填
+│       ├── remote.js           # 云端当日 JSON 拉取与截止前轮询复用
+│       └── time.js             # Asia/Shanghai 日期计算与 --send-at 准点等待
 ├── src/
-│   ├── App.jsx                 # 前端核心看板组件 (日历侧栏、分类 Tab、热度卡片)
-│   ├── App.css                 # 看板样式与深浅主题 CSS Variables
-│   ├── index.css               # 全局重置样式与字体导入
+│   ├── App.jsx                 # 前端核心看板组件 (双模式加载、日历侧栏、搜索筛选)
+│   ├── App.css                 # 看板样式与响应式布局
+│   ├── index.css               # 设计变量、深浅主题与全局基础样式
 │   └── main.jsx                # React 挂载入口
 ├── .env.example                # 环境变量范例文件
 ├── index.html                  # 前端 HTML 入口模板
 ├── package.json                # 项目依赖与运行脚本
-├── run-daily.bat               # 定时任务批处理入口
-├── schedule-task.ps1           # Windows 计划任务一键注册 PowerShell 脚本
-├── server.js                   # Express 生产服务入口
-└── vite.config.js              # Vite 打包配置
+├── run-daily.bat               # 本地定时任务入口 (含日志轮转、--prefer-remote --send-at=08:00)
+├── schedule-task.ps1           # Windows 计划任务一键注册脚本 (每日 07:30)
+├── server.js                   # Express 本地服务入口
+└── vite.config.js              # Vite 打包配置 (支持相对路径静态托管)
 ```
 
 ---
@@ -159,13 +167,19 @@ cp .env.example .env
   npm start
   ```
 
-- **手动运行一次数据抓取与邮件推送**：
+- **手动运行数据抓取与邮件推送（常用 CLI 参数）**：
   ```bash
-  # 完整管道：抓取 -> AI 提炼 -> 落盘 -> 发送邮件
+  # 完整管道：本地抓取 -> AI 提炼 -> 落盘 -> 发送邮件
   npm run aggregate
 
   # 仅抓取并保存 JSON，跳过邮件发送：
   node scripts/aggregate.js --no-email --once
+
+  # 定时防重（当日有效 JSON 已存在则直接跳过）：
+  node scripts/aggregate.js --no-email --once --require-llm --skip-if-exists
+
+  # 云端优先 + 准点发邮件（优先拉取云端当日 JSON，未命中则 07:50 本地兜底，08:00 准时发出）：
+  node scripts/aggregate.js --prefer-remote --send-at=08:00
   ```
 
 ---
@@ -211,8 +225,9 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
 ```
 
 > **注意**：
-> - 若使用 Outlook，请确保使用微软账户生成的**应用专用密码 (App Password)**。
-> - 系统已内置本地代理端口嗅探逻辑，如果本地运行了 Clash/v2ray（端口 7897/7890/10809），系统会自动优先走代理加速海外新闻抓取；若无可用代理会自动回退到直连模式。
+> - 若使用 Outlook / QQ 邮箱，请确保使用邮箱安全中心生成的**应用专用密码 / 授权码**。
+> - 系统已内置本地代理端口嗅探逻辑（`7900 / 7897 / 7890 / 10809 / 10808`），也支持在 `.env` 中通过 `HTTPS_PROXY` 指定端口；若无可用代理会自动回退到直连模式。
+> - 可选配置 `REMOTE_DATA_BASE_URL` 覆盖 `--prefer-remote` 拉取云端 JSON 的默认源地址（默认依次尝试 GitHub Raw 与 GitHub Pages）。
 
 ---
 
@@ -239,32 +254,42 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
 - **强一致性校验**：Prompt 严格约束 `overview`（今日速览 Top 3）中提及的核心事件，必须在下方的分类卡片中有相对应的项目，避免模型出现幻觉。
 
 ### 3. 邮件排版与自适应投递系统
-- 位于 [scripts/mailer.js](file:///d:/Antigravity/Projects/periodic/scripts/mailer.js)。
+- 位于 [scripts/mailer.js](scripts/mailer.js)。
 - **现代美观模板**：采用卡片化布局，为四大分类赋予定制色彩，为每条新闻打上火焰热度徽章（85+ 分为红色高热，60-85 分为黄色中热）。
 - **投递容错能力**：
   - 发送前通过 OS DNS 解析优先解析 IP，避免特定内网环境下 DNS 响应超时；
   - 内置 587 (STARTTLS) 与 465 (SSL) 端口自适应轮换与阶梯重试机制。
 
-### 4. 现代化 React 看板与 API 端点
-- 位于 [src/App.jsx](file:///d:/Antigravity/Projects/periodic/src/App.jsx)。
-- **日历归档**：读取 `data/` 目录中的全部历史数据，按时间降序展示，支持自由回溯。
-- **交互功能**：支持全文关键词检索、分类 Tab 过滤、深色模式（Dark Mode）与浅色模式切换。
-- **交互式手动更新**：页面右上角提供“仅更新数据”、“仅发送邮件”、“更新 & 发送邮件”三个快捷按钮，并在前端建立 3 秒轮询机制，实时反馈后台聚合进度。
+### 4. 现代化 React 双模式看板与 API 端点
+- 位于 [src/App.jsx](src/App.jsx)。
+- **动态 / 静态双模式自适应**：优先尝试连接本地 Express API（`./api/summaries`）；部署在 **GitHub Pages** 等纯静态环境时，自动无缝回退至构建期由 [scripts/sync-static-data.js](scripts/sync-static-data.js) 生成的 `./data/index.json` 与按日 JSON 归档。
+- **日历归档与交互**：按时间降序展示全部历史数据，支持全文关键词检索、分类 Tab 过滤、深色/浅色主题切换；本地动态模式下右上角提供“仅更新数据”、“仅发送邮件”、“更新 & 发送邮件”快捷按钮。
 
-### 5. Windows 定时自动化调度
-- **启动批处理**：[run-daily.bat](file:///d:/Antigravity/Projects/periodic/run-daily.bat) 将执行日志输出至 `logs/cron.log`。
-- **一键注册计划任务**：以管理员身份运行 PowerShell 脚本 [schedule-task.ps1](file:///d:/Antigravity/Projects/periodic/schedule-task.ps1)：
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File .\schedule-task.ps1
-  ```
-  该脚本将在 Windows 任务计划程序中注册名为 `DailyAI-Pulse` 的计划任务，设定为**每天早晨 8:00 自动执行**。
-- **开机网络容错**：脚本内置 5 分钟延时管道级重试（最多重试 3 次），避免早上电脑刚开机、网络尚未连通时执行失败。
+### 5. 云端 GitHub Actions 与本地 Windows 双轨协同调度
+- **云端自动更新与发布（GitHub Pages）**：
+  - 工作流位于 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)，配置两条定时：
+    - 主定时：`30 23 * * *`（北京时间 **07:30**，避开 `00:xx UTC` 排队高峰）；
+    - 兜底定时：`37 1 * * *`（北京时间 **09:37**）。
+  - 定时触发时先检测当日 `data/YYYY-MM-DD.json` 是否已存在有效条目，已存在则秒级跳过不重复抓取和部署；同时也支持在 GitHub Actions 页面手动 `workflow_dispatch` 强制重跑。
+- **本地准点早报邮件（Windows 计划任务）**：
+  - 启动脚本 [run-daily.bat](run-daily.bat) 会在运行前自动检查 `logs/cron.log`，超过 **1 MB** 时自动轮转为 `cron.log.bak`，然后执行：
+    ```bat
+    node scripts/aggregate.js --prefer-remote --send-at=08:00
+    ```
+  - 一键注册计划任务（以管理员身份运行 [schedule-task.ps1](schedule-task.ps1)）：
+    ```powershell
+    powershell -ExecutionPolicy Bypass -File .\schedule-task.ps1
+    ```
+    该脚本会注册名为 `DailyAI-Pulse` 的计划任务，**每天 07:30 启动**：
+    1. `07:30–07:50` 期间每 2 分钟尝试复用云端刚生成的当日 JSON（命中后跳过本地抓取与大模型调用，不产生本地未跟踪冲突文件）；
+    2. 若至 `07:50` 云端仍未就绪，自动切回本地全量抓取与 AI 总结（最多 5 轮 × 5 分钟重试，每轮重探本地代理）；
+    3. 准备完成后等待至 **08:00 准时**投递早报邮件（若开机晚于 08:00 则准备好后立即发出），且 SMTP 失败只重试发信，不重复调用大模型。
 
 ---
 
 ## 八、后端 API 规范
 
-服务端由 [server.js](file:///d:/Antigravity/Projects/periodic/server.js) 提供，主要接口如下：
+服务端由 [server.js](server.js) 提供，主要接口如下：
 
 ### 1. 获取所有归档日期
 - **URL**：`GET /api/summaries`
@@ -333,20 +358,18 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
 3. 检查本地防火墙或代理软件是否拦截了 `587` / `465` 端口流量。
 
 ### Q2: 抓取 Google News 时提示网络超时或无法访问？
-- 系统会自动检测 Clash/v2ray 等常见代理端口（如 `http://127.0.0.1:7897`）。
-- 请确认本机代理客户端处于开启状态且开放了 LAN 或本地 HTTP 代理。
+- 系统会自动探测本机常见代理端口（`7900 / 7897 / 7890 / 10809 / 10808`），也可在 `.env` 中通过 `HTTPS_PROXY=http://127.0.0.1:7900` 显式指定。
+- 请确认本机代理客户端处于开启状态且处于可联网环境（若处于需要认证的校园网/企业网，请确认早晨时段未掉线）。
 
 ### Q3: LLM 提炼报错或提示超时？
-- 默认单次请求超时设定为 180 秒，并配有 4 次阶梯延时重试；
+- 默认单次请求超时设定为 180 秒，并配有 4 次阶梯延时重试（支持直连/代理交替路由）；
 - 若使用 SiliconFlow 或 DeepSeek，请检查 `OPENAI_API_KEY` 是否有效、账户余额是否充足；
 - 若出现特定格式报错，可在 `.env` 中调低 `THINKING_EFFORT` 或将 `ENABLE_THINKING` 设置为 `false`。
 
-### Q4: 如何修改每天早上的推送时间？
-打开 [schedule-task.ps1](file:///d:/Antigravity/Projects/periodic/schedule-task.ps1) 第 21 行：
-```powershell
-$Trigger = New-ScheduledTaskTrigger -Daily -At 8:00AM
-```
-修改为你需要的时间（如 `9:00AM`），然后以管理员身份重新运行该 PowerShell 脚本即可覆盖注册。
+### Q4: 如何修改每天早上的运行与发信时间？
+- **本地启动时间**：修改 [schedule-task.ps1](schedule-task.ps1#L22) 中的 `$Trigger = New-ScheduledTaskTrigger -Daily -At 7:30AM`，并以管理员身份重新运行脚本覆盖注册。
+- **准点发信时间**：修改 [run-daily.bat](run-daily.bat) 中的 `--send-at=08:00`（如改为 `--send-at=08:30`）。
+- **云端定时时间**：修改 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml#L12-L16) 中的 `cron` 表达式（注意 GitHub Actions 使用 UTC 时间）。
 
 ---
 
