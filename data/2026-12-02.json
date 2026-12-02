@@ -1,0 +1,189 @@
+{
+  "overview": [
+    "OpenAI 发布 Astra 模型，宣称开启 AGI 新纪元，成为今日最重磅的核心模型事件。",
+    "Anthropic 以安全为由推迟下一代 Claude 并暂停广泛发布，同时披露后量子加密理论弱点，安全与监管争议升温。",
+    "开源与专用小模型密集发布：Mistral 开源 Clipstral 多模态嵌入模型，Google DeepMind 开源 CellGemma，Meta 推出 Muse Ember。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 45,
+          "title": "腾讯混元 Hy4 系列单日 Tokens 调用量首次突破 100 万亿",
+          "summary": "腾讯混元 Hy4 系列单日 Tokens 调用量首次突破 100 万亿，刷新混元纪录，显示国产大模型调用规模持续攀升。",
+          "hotness": 88,
+          "link": "https://www.ithome.com/1/035/914.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 26,
+          "title": "OpenAI 与 AWS 在 re:Invent 扩大合作",
+          "summary": "OpenAI 与 AWS 扩大合作伙伴关系，面向企业强化云上 AI 与安全能力。",
+          "hotness": 82,
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 30,
+          "title": "SpaceX Colossus 2 数据中心接入美国最大公共电网，新增近 1 吉瓦供电",
+          "summary": "马斯克称 SpaceX Colossus 2 数据中心已接入田纳西河谷管理局电网，新增近 1 吉瓦供电，凸显 AI 算力的电力瓶颈。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/035/982.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 36,
+          "title": "JetBrains 启动自愿离职计划，缩减团队以适应 AI 时代",
+          "summary": "JetBrains 推出自愿离职与支持计划，称需缩减团队规模并适应 AI 时代变化。",
+          "hotness": 68,
+          "link": "https://www.ithome.com/1/035/957.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 49,
+          "title": "我国将实施“人工智能+城市治理”行动",
+          "summary": "我国将实施“人工智能+城市治理”行动，推动 AI 应用从“建系统”转向“拼运营”。",
+          "hotness": 75,
+          "link": "https://www.news.cn/politics/20261202/e37d45ebf8374e18b5ccbf64879da38a/c.html",
+          "source": "新华网"
+        },
+        {
+          "id": 51,
+          "title": "北京印发高精尖产业数据行动计划，列出具身智能、太空算力、集成电路数据集清单",
+          "summary": "北京高精尖产业数据行动计划印发，为具身智能、太空算力、集成电路等方向明确数据集清单。",
+          "hotness": 70,
+          "link": "https://www.cls.cn/detail/2550790",
+          "source": "财联社"
+        },
+        {
+          "id": 53,
+          "title": "国产算力跨过临界点？低延迟与经济性进入全球第一梯队",
+          "summary": "报道称国产算力在低延迟与经济性上进入全球第一梯队，但生态成熟度仍待验证。",
+          "hotness": 74,
+          "link": "https://www.21jingji.com/article/20261202/herald/4c3750177308bb929fd3019fe7050fef.html",
+          "source": "21财经"
+        },
+        {
+          "id": 56,
+          "title": "我国 AI 核心产业规模超 1.2 万亿元，企业数量超 6600 家",
+          "summary": "我国人工智能核心产业规模超过 1.2 万亿元，企业超 6600 家，规上制造业 AI 技术应用普及率超 30%。",
+          "hotness": 76,
+          "link": "https://www.smartcity.team/news/%E6%88%91%E5%9B%BD%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A0%B8%E5%BF%83%E4%BA%A7%E4%B8%9A%E8%A7%84%E6%A8%A1/",
+          "source": "智慧城市行业分析"
+        },
+        {
+          "id": 48,
+          "title": "全国首款袋装物料卸车具身智能机器人投产",
+          "summary": "全国首款袋装物料卸车具身智能机器人投产，显示具身智能在工业场景加速落地。",
+          "hotness": 66,
+          "link": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/tpjj/202612/t20261202_6053863.html",
+          "source": "南京市人民政府"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 6,
+          "title": "OpenAI 发布 Astra 模型，宣称开启 AGI 新纪元",
+          "summary": "OpenAI 发布 Astra 模型，并称其开启“人工通用智能”新纪元；具体能力与开放范围仍待更多官方细节验证。",
+          "hotness": 98,
+          "link": "https://www.theguardian.com/technology/2026/sep/03/openai-artificial-general-intelligence-astra-release",
+          "source": "The Guardian"
+        },
+        {
+          "id": 17,
+          "title": "Google Gemini 4 Carbon 宣称证明三维 Hadwiger 覆盖猜想",
+          "summary": "Google Gemini 4 Carbon 模型宣称证明三维 Hadwiger 覆盖猜想，被视为 AI 辅助数学研究的重要突破。",
+          "hotness": 91,
+          "link": "https://cryptobriefing.com/gemini-4-carbon-hadwiger-covering-conjecture-3d/",
+          "source": "Crypto Briefing"
+        },
+        {
+          "id": 5,
+          "title": "Anthropic 披露可理论上削弱后量子加密的方法",
+          "summary": "Anthropic 公布一种理论上可发现后量子加密弱点的方法，但称暂无即时现实威胁，引发对 AI 辅助密码分析的关注。",
+          "hotness": 88,
+          "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+          "source": "Al Jazeera"
+        },
+        {
+          "id": 10,
+          "title": "Google DeepMind 开源 CellGemma，预测细胞药物反应",
+          "summary": "Google DeepMind 发布开源模型 CellGemma，用于预测细胞对药物的反应，以加速癌症等研究。",
+          "hotness": 87,
+          "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+          "source": "MarkTechPost"
+        },
+        {
+          "id": 13,
+          "title": "Meta 发布最小、最高效模型 Muse Ember",
+          "summary": "Meta 推出其最小、最高效模型 Muse Ember，主打低成本与高效部署。",
+          "hotness": 85,
+          "link": "https://research.meta.ai/blog/muse-ember",
+          "source": "Meta AI"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 24,
+          "title": "Mistral 开源 Clipstral 多模态嵌入模型，支持图文视频检索",
+          "summary": "Mistral 发布 1.2B 开源多模态嵌入模型 Clipstral，支持图像、视频与文本检索，小体量性能对标约 6 倍规模系统。",
+          "hotness": 93,
+          "link": "https://mlq.ai/news/mistral-releases-clipstral-a-12b-open-model-for-image-video-and-text-search/",
+          "source": "MLQ.ai"
+        },
+        {
+          "id": 0,
+          "title": "DeepSeek 开源生产级昇腾推理代码，国产算力换挡提速",
+          "summary": "DeepSeek 开源生产级昇腾推理代码，推动国产算力与开源模型栈适配，被解读为国产算力换挡提速。",
+          "hotness": 86,
+          "link": "https://finance.sina.com.cn/7x24/2026-12-01/doc-inkarsvy7446897.shtml",
+          "source": "新浪财经"
+        },
+        {
+          "id": 16,
+          "title": "亚马逊发布开放权重模型 Amazon Ergo",
+          "summary": "亚马逊推出开放权重模型 Ergo，强调快速、低成本，加入开源小模型竞争。",
+          "hotness": 80,
+          "link": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "About Amazon"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 8,
+          "title": "Anthropic 以安全为由推迟下一代 Claude 并暂停广泛发布",
+          "summary": "Anthropic 将下一代 Claude 推迟至少六周并暂停广泛发布，还提出对前沿模型设置 14 天等待期，呼吁 OpenAI、Google 跟进。",
+          "hotness": 90,
+          "link": "https://mashable.com/tech/anthropic-delaying-claude-plus-more-pressure-on-congress-ai-bill",
+          "source": "Mashable"
+        },
+        {
+          "id": 1,
+          "title": "Kimi 前工程师唐飞虎因争议言论离职并转投 Anthropic",
+          "summary": "Kimi 前工程师唐飞虎因争议言论离职并转投 Anthropic，引发对 AI 从业者言论与人才流动的讨论。",
+          "hotness": 60,
+          "link": "https://www.zaobao.com.sg/news/china/story20261202-10093809",
+          "source": "联合早报"
+        },
+        {
+          "id": 3,
+          "title": "加州总检察长称 Meta 的 AI 做法是“好模式”",
+          "summary": "加州总检察长 Bonta 称 Meta 的 AI 做法可作为“好模式”，反映监管机构对行业自律与诉讼路径的权衡。",
+          "hotness": 62,
+          "link": "https://www.politico.com/newsletters/the-enforcers-by-politico/2026/12/02/boardroom-or-courtroom-bonta-says-meta-settlement-was-a-good-model-for-ai-01188167",
+          "source": "Politico"
+        }
+      ]
+    }
+  }
+}
