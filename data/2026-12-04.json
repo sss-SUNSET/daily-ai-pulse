@@ -1,0 +1,197 @@
+{
+  "overview": [
+    "MiniMax 发布 M4 原生多模态大模型，2.74 万亿参数、长程编码提升，并适配华为 950DT、平头哥真武 M890 等国产芯片，API/付费计划同步上线。",
+    "Google 发布 MedGemma 2，面向健康 AI 开发者的最强开源模型，进一步扩大医疗 AI 生态。",
+    "DeepSeek 发布 AI 系统性风险管理政策，设置三道防线，并称可能因网络攻击限制最强模型能力，或为未来更强模型开源设门槛。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 12,
+          "title": "Meta 推出 299 美元 Muse Charm AI 随身设备，并上线 Agentic AI 工具 Muse",
+          "summary": "Meta 正式发售 Muse Charm AI 设备，仅在美国上市；同时推进 Agentic AI 工具 Muse，强化 AI 基础设施投资叙事。",
+          "hotness": 88,
+          "link": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+          "source": "Reuters"
+        },
+        {
+          "id": 0,
+          "title": "Anthropic 计划 2027 年初在印度设立前沿 AI 应用实验室",
+          "summary": "Anthropic 将扩大与印度政府、研究机构合作，在前沿 AI 应用落地与政策协作上提前布局。",
+          "hotness": 78,
+          "link": "https://www.reuters.com/world/india/anthropic-launch-applied-frontier-ai-lab-india-early-2027-2026-12-03/",
+          "source": "Reuters"
+        },
+        {
+          "id": 49,
+          "title": "DeepSeek 跑上昇腾，国产算力替代进入闯关期",
+          "summary": "DeepSeek 在昇腾上运行引发国产算力替代讨论，生态适配、性能与成本仍是关键关卡。",
+          "hotness": 84,
+          "link": "https://www.cls.cn/detail/2552377",
+          "source": "财联社"
+        },
+        {
+          "id": 24,
+          "title": "Intuit 与 OpenAI 合作打造 NightFalcon，保障复杂工作流安全",
+          "summary": "NightFalcon 结合 Intuit 业务上下文与 OpenAI 网络安全能力，用于复杂工作流的安全防护。",
+          "hotness": 70,
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 39,
+          "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，或 12 月 10 日发布",
+          "summary": "爆料称小米 AI 眼镜二代定名 Pro，新增眼动识别，有望于 12 月 10 日发布。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/036/621.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 41,
+          "title": "国星宇航联合中国电信完成首次智传网调用太空算力",
+          "summary": "双方将词元流上传至卫星，完成智传网调用太空算力验证，探索天基算力与 AI 网络融合。",
+          "hotness": 68,
+          "link": "https://www.ithome.com/1/036/617.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 20,
+          "title": "ChatGPT 四周年：OpenAI 面临发布以来最艰难一年",
+          "summary": "36氪称 ChatGPT 四周年之际，OpenAI 正面临竞争加剧与商业化压力，外界关注其下一阶段走向。",
+          "hotness": 74,
+          "link": "https://eu.36kr.com/en/p/4095825654759937",
+          "source": "36氪"
+        },
+        {
+          "id": 26,
+          "title": "OpenAI 经济研究：企业使用前沿推理模型的需求上升",
+          "summary": "OpenAI 经济研究分析企业如何采用前沿推理模型，显示高价值场景对前沿智能的需求持续增长。",
+          "hotness": 71,
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 6,
+          "title": "MiniMax 发布 M4 原生多模态大模型：2.74 万亿参数，长程编码提升并适配国产芯片",
+          "summary": "MiniMax 正式发布 M4，称长程编码性能明显提升，适配华为 950DT、平头哥真武 M890 等国产芯片，并同步上线 API、付费计划与 MiniMax Code。",
+          "hotness": 99,
+          "link": "https://mlq.ai/news/minimax-releases-m4-a-274-trillion-parameter-model-built-to-lean-less-on-hbm/",
+          "source": "MLQ.ai"
+        },
+        {
+          "id": 3,
+          "title": "Mistral 推出面向汽车碰撞物理模拟的专用 AI 模型",
+          "summary": "Mistral 将语言模型架构应用于车辆碰撞物理，瞄准汽车行业仿真与安全预测场景。",
+          "hotness": 91,
+          "link": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
+          "source": "WSJ"
+        },
+        {
+          "id": 13,
+          "title": "OpenAI 模型通过英国“最难”网络安全测试",
+          "summary": "OpenAI 模型在 UK 网络安全测试中表现突破，显示前沿模型攻防能力持续提升。",
+          "hotness": 86,
+          "link": "https://uk.finance.yahoo.com/news/openai-models-crack-hardest-uk-131954323.html",
+          "source": "Yahoo Finance UK"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 5,
+          "title": "Google 发布 MedGemma 2：面向健康 AI 开发者的最强开源模型",
+          "summary": "Google Research 推出 MedGemma 2，面向医疗健康开发者开放，强调能力与可及性，扩大医疗 AI 开源生态。",
+          "hotness": 93,
+          "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "source": "Google Research"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 1,
+          "title": "DeepSeek 发布 AI 系统性风险管理政策，拟限制最强模型并设开源门槛",
+          "summary": "DeepSeek 发布风险管理政策摘要，设置三道防线，并称可能因网络攻击限制最强模型能力，或为未来更强模型开源设门槛。",
+          "hotness": 96,
+          "link": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756",
+          "source": "WSJ"
+        },
+        {
+          "id": 15,
+          "title": "报道称中国 AI 实验室转向 Google Gemini 进行模型蒸馏",
+          "summary": "中国 AI 实验室被指使用 Gemini 蒸馏模型，引发对模型依赖、技术合规与竞争边界的讨论。",
+          "hotness": 82,
+          "link": "https://dataconomy.com/2026/12/03/chinese-ai-labs-turn-to-google-gemini-for-model-distillation/",
+          "source": "Dataconomy"
+        },
+        {
+          "id": 29,
+          "title": "欧盟指控 Meta 打击诈骗广告不力，涉嫌违反《数字服务法》",
+          "summary": "欧盟称 Facebook、Instagram 等平台诈骗广告风险突出，Meta 未能有效治理，可能面临 DSA 处罚。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/036/648.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 43,
+          "title": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
+          "summary": "上海一中院二审宣判国内首起 AI 服务提供者涉黄获刑案，罪名微调但刑期不变，明确 AI 开发者法律责任边界。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/036/607.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 22,
+          "title": "澄清：Anthropic 的 AI 并未破解互联网加密",
+          "summary": "针对“AI 破解加密”传言，报道澄清 Anthropic 模型并未攻破互联网加密，提醒警惕夸大 AI 安全能力。",
+          "hotness": 70,
+          "link": "https://www.spiceworks.com/security/no-anthropics-ai-didnt-break-the-internets-encryption/",
+          "source": "Spiceworks"
+        },
+        {
+          "id": 10,
+          "title": "微软 AI 行为准则与 OpenAI、Anthropic 的对比引发讨论",
+          "summary": "围绕微软 AI Code of Conduct 与 OpenAI、Anthropic 治理方式的比较，讨论前沿实验室责任边界与行业规范。",
+          "hotness": 65,
+          "link": "https://shattered.io/microsoft-ai-code-of-conduct-vs-rivals-2026/",
+          "source": "shattered.io"
+        },
+        {
+          "id": 31,
+          "title": "马克龙：欧洲必须参与 AI 竞争，不能只做中美技术消费者",
+          "summary": "马克龙在巴黎 Adopt AI 峰会强调欧洲需打造本土 AI 能力，避免在技术竞争中沦为中美技术的消费者。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/036/638.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 48,
+          "title": "央行：稳妥推进 AI 金融应用，完善 AI 企业融资支持体系",
+          "summary": "央行表态将稳妥推进人工智能在金融领域应用，并进一步完善 AI 企业融资支持体系。",
+          "hotness": 62,
+          "link": "https://www.bbtnews.com.cn/2026/1204/613095.shtml",
+          "source": "北京商报"
+        },
+        {
+          "id": 23,
+          "title": "OpenAI 介绍如何衡量对齐：静态评估、训练与部署监控",
+          "summary": "OpenAI 称通过对齐静态评估、训练中监测与部署后监控来衡量模型对齐表现，提升安全治理透明度。",
+          "hotness": 76,
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI Blog"
+        }
+      ]
+    }
+  }
+}
