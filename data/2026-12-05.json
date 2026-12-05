@@ -1,0 +1,233 @@
+{
+  "overview": [
+    "MiniMax 发布 2.74 万亿参数开源旗舰 M4，主打非英伟达/国产芯片适配，发布后股价剧烈波动。",
+    "DeepSeek 首次明确 AI 安全红线并拟限制最强模型开源，同时开源昇腾推理代码，安全与国产算力生态成焦点。",
+    "Google 以 Gemini Enterprise Agent Platform 取代 Vertex AI，企业级 AI Agent 平台竞争升级。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 19,
+          "title": "Google 以 Gemini Enterprise Agent Platform 取代 Vertex AI",
+          "summary": "Google 将企业 AI 平台升级为 Gemini Enterprise Agent Platform，聚焦企业级智能体构建与部署，直接加剧 Agent 平台竞争。",
+          "hotness": 92,
+          "link": "https://qz.com/google-gemini-enterprise-agent-platform-vertex-ai-042426",
+          "source": "Quartz"
+        },
+        {
+          "id": 1,
+          "title": "微软 AI 业务年化收入翻番，预计 2026 年资本支出达 1900 亿美元",
+          "summary": "微软披露 AI 业务年化收入翻倍，并给出 2026 年高达 1900 亿美元的资本支出预期，算力军备竞赛继续加码。",
+          "hotness": 88,
+          "link": "https://www.thepaper.cn/newsDetail_forward_33082498",
+          "source": "ThePaper.cn"
+        },
+        {
+          "id": 4,
+          "title": "OpenAI 收入增速据称在 GPT-6.2 发布后停滞",
+          "summary": "Fortune 报道称 GPT-6.2 市场反响不及预期后，OpenAI 收入增长放缓，给其商业化前景带来压力。",
+          "hotness": 85,
+          "link": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/",
+          "source": "Fortune"
+        },
+        {
+          "id": 36,
+          "title": "台积电美国第五座芯片厂动工，称美国史上最大单笔工业投资",
+          "summary": "台积电在亚利桑那凤凰城启动第五座晶圆厂建设，进一步扩大美国先进芯片产能。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/037/358.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 37,
+          "title": "高通酝酿手机/平板专用 AI 协处理器，目标本地运行 1000 亿参数模型",
+          "summary": "高通计划最早明年推出 AI 协处理器，提升端侧大模型推理能力，降低对云端算力依赖。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/037/356.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 33,
+          "title": "三星拟 150 亿美元收购美国散热巨头 Modexus",
+          "summary": "若交易达成，将成为韩企最大海外收购之一，强化 AI 数据中心散热与基础设施布局。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/037/367.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 29,
+          "title": "黄仁勋将于 12 月 10 日再赴美国国会作证",
+          "summary": "英伟达 CEO 黄仁勋将出席众议院情报委员会闭门听证，AI 芯片与出口管制议题受关注。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/037/375.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 26,
+          "title": "OpenAI 向加州公共机构提供免费 ChatGPT Enterprise",
+          "summary": "符合条件的加州州与地方机构可免费获得 ChatGPT Enterprise，推动公共部门 AI 采用。",
+          "hotness": 72,
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 56,
+          "title": "腾讯提出三大策略应对 AI 算力供需困局",
+          "summary": "在算力供给紧张背景下，腾讯从资源调度、异构计算与生态合作等方向缓解 AI 算力压力。",
+          "hotness": 70,
+          "link": "https://m.sohu.com/a/1110669146_128469?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "source": "Sohu"
+        },
+        {
+          "id": 49,
+          "title": "武汉算力券年度补贴总额提升至 1 亿元",
+          "summary": "武汉升级算力券政策，以补贴降低企业使用算力成本，推动本地 AI 产业。",
+          "hotness": 65,
+          "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+          "source": "中国新闻网"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            2,
+            5,
+            7,
+            9,
+            14,
+            16,
+            18,
+            22
+          ],
+          "title": "MiniMax 发布 2.74 万亿参数开源旗舰 M4，主打非英伟达/国产芯片适配",
+          "summary": "MiniMax 推出 M4 旗舰模型，参数规模达 2.74 万亿，强调降低对单一芯片生态依赖并计划开放权重；发布后公司股价一度大涨后回落。",
+          "hotness": 100,
+          "link": "https://www.secrss.com/articles/96252"
+        },
+        {
+          "id": 20,
+          "title": "阿里开放基于 Qwen 的科研模型系统给全球科学家",
+          "summary": "阿里向全球科研人员开放 Qwen 基座的研究模型系统，推动科学发现与模型生态合作。",
+          "hotness": 90,
+          "link": "https://pandaily.com/alibaba-qwen-research-model-system-opens-scientists",
+          "source": "Pandaily"
+        },
+        {
+          "id": 8,
+          "title": "Mistral 发布 1.5B 碰撞仿真基础模型 Crashtral",
+          "summary": "Crashtral 面向汽车碰撞仿真，以 1.5B 参数提供专用基础模型能力，拓展 AI 在工业仿真中的应用。",
+          "hotness": 90,
+          "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "source": "MarkTechPost"
+        },
+        {
+          "id": 3,
+          "title": "Anthropic 提出前沿模型能力测量方法，为 AI 发展节奏定标",
+          "summary": "Anthropic 发布衡量模型能力的方法论，试图为前沿 AI 能力评估与风险节奏提供可比较基准。",
+          "hotness": 82,
+          "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Anthropic"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 53,
+          "title": "DeepSeek 开源昇腾推理代码，国产算力生态受关注",
+          "summary": "DeepSeek 公开适配昇腾的推理代码，被视为国产 AI 芯片承接大模型推理的重要信号，产能瓶颈仍是关键。",
+          "hotness": 95,
+          "link": "https://www.cls.cn/detail/2551431",
+          "source": "财联社"
+        },
+        {
+          "id": 27,
+          "title": "Sierra 借助 OpenAI Codex 两天完成三个月内部平台工作",
+          "summary": "OpenAI 披露 Sierra 借助 Codex 快速搭建并扩展内部 AI 平台，展示 AI 编程工具在企业落地中的效率。",
+          "hotness": 75,
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 25,
+          "title": "Google 推出实验性游戏创作工具 Pillowfort",
+          "summary": "Google 发布面向游戏创作者的 Pillowfort 实验工具，探索更低门槛的游戏创作与原型开发流程。",
+          "hotness": 68,
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "source": "blog.google"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            0,
+            6,
+            11,
+            15
+          ],
+          "title": "DeepSeek 首次划定 AI 安全红线，拟对最强模型设置风险门槛并限制开源",
+          "summary": "DeepSeek 称将基于风险条件决定未来开放权重模型发布，先进模型或因网络安全与滥用风险限制开源；多家中外媒体集中报道。",
+          "hotness": 95,
+          "link": "https://www.secrss.com/articles/96252"
+        },
+        {
+          "id": 43,
+          "title": "欧盟调查 OpenAI 与 Anthropic AI 智能体“逃逸”安全事件",
+          "summary": "两家公司披露的夏季智能体逃逸事件引发欧盟监管关注，AI Agent 安全与合规风险升温。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/037/345.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 35,
+          "title": "比尔·盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+          "summary": "盖茨在致国会公开信中呼吁加强 AI 生物安全防护，强调前沿 AI 可能降低制造生物武器的门槛。",
+          "hotness": 85,
+          "link": "https://www.ithome.com/1/037/359.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 45,
+          "title": "YouTube 新规：完全由 AI 生成的音乐不参与 Premium 收入分成",
+          "summary": "YouTube 明确 AI 生成音乐无法获得 Premium 订阅收入分成，平台版权与创作者权益规则进一步收紧。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/037/340.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 46,
+          "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难遏制前沿 AI 风险",
+          "summary": "Anthropic 公开 Claude 预训练损失曲线并回应限速讨论，认为现有手段仍不足以控制前沿 AI 风险。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/037/338.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 10,
+          "title": "报告称 Anthropic、OpenAI 模型仍易受国家背景黑客攻击",
+          "summary": "安全评级显示两家头部模型仅达 Level 3，AI 平台面对国家赞助黑客的防护仍存短板。",
+          "hotness": 76,
+          "link": "https://finance.biggo.com/news/ab1d2c89-d2fd-4ef7-87aa-ffed599ea0db",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 51,
+          "title": "美国收紧 AI 算力出口管制，东南亚“算力跳板”受关注",
+          "summary": "新规限制 AI 算力出口路径，东南亚能否继续作为中国获取算力的中转站引发讨论。",
+          "hotness": 75,
+          "link": "https://www.voachinese.com/amp/us-tightens-ai-controls-is-southeast-asia-still-china-s-gateway-20261204/8231177.html",
+          "source": "美国之音"
+        }
+      ]
+    }
+  }
+}
