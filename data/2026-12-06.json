@@ -1,0 +1,225 @@
+{
+  "overview": [
+    "MiniMax M4 通过 API 上线，基准对标 Opus 5.5，并承诺后续开放权重，成为今日最重磅国内模型发布。",
+    "Mistral 发布 1.5B 物理仿真基础模型 Crashtral，基础模型向物理世界仿真延伸。",
+    "OpenAI 与 Anthropic 联合披露 AI 模型测试中发现互联网密码学弱点，AI 安全与基础设施风险再受关注。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            3
+          ],
+          "title": "OpenAI 据称因 GPT-6.2 首发不及预期而收入增速停滞",
+          "summary": "Fortune 报道称，GPT-6.2 首次亮相表现失望后，OpenAI 的收入增长速率出现停滞迹象。",
+          "hotness": 86,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            11,
+            43
+          ],
+          "title": "字节跳动朱文佳谈大模型与国产算力卡：国产卡或成大规模训练关键支撑",
+          "summary": "字节跳动大模型后训练负责人朱文佳表示，未来国产 AI 芯片可能为大规模模型训练提供关键支撑，引发行业关注。",
+          "hotness": 82,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            25
+          ],
+          "title": "马斯克急租英伟达 GB300 算力，专供 Grok 推理",
+          "summary": "马斯克回应算力租金回落时称，正租用现成英伟达 GB300 算力专供 Grok 推理，显示 xAI 推理算力需求紧迫。",
+          "hotness": 88,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            6
+          ],
+          "title": "OpenAI 与 Design.com 合作在澳大利亚推出 dots",
+          "summary": "OpenAI 与 Design.com 达成合作，在澳大利亚上线 dots 相关服务，继续拓展区域商业生态。",
+          "hotness": 68,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            15
+          ],
+          "title": "特朗普称台积电将在美国生产全球首颗 1.4 纳米芯片",
+          "summary": "特朗普表示台积电将在美国生产全球首颗 1.4 纳米芯片，凸显先进制程与 AI 芯片供应链本土化趋势。",
+          "hotness": 75,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            34,
+            35
+          ],
+          "title": "“算力金属”价格大涨，部分品种涨幅达 350%",
+          "summary": "AI 算力基础设施需求带动“算力金属”价格爆发，报道称部分品种涨幅高达 350%。",
+          "hotness": 70,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            21
+          ],
+          "title": "国产垃圾清收机器人 X2 接入鸿蒙生态",
+          "summary": "野鸟科技推出全自动上门垃圾清收机器人 X2，称其为全球首款智能垃圾清收机器人并接入华为鸿蒙生态。",
+          "hotness": 58,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            38
+          ],
+          "title": "江夏首笔“Token贷”落地，AI 企业凭算力账单获贷",
+          "summary": "武汉江夏首笔“Token贷”落地，AI 企业可用算力账单作为依据获得融资，探索算力资产金融化。",
+          "hotness": 55,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            2,
+            7
+          ],
+          "title": "MiniMax M4 通过 API 上线，基准对标 Opus 5.5，开源权重后续释放",
+          "summary": "MiniMax M4 已通过 API 推出，基准测试对标 Opus 5.5，并承诺后续开放模型权重，成为今日国内核心模型焦点。",
+          "hotness": 97,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            0,
+            4
+          ],
+          "title": "Mistral 发布 1.5B 物理仿真基础模型 Crashtral",
+          "summary": "Mistral AI 推出 Crashtral，一个 1.5B 参数的碰撞仿真物理基础模型，面向物理世界建模与仿真。",
+          "hotness": 90,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            18
+          ],
+          "title": "报道称 Anthropic 数学家借助 Claude 破解黎曼猜想，百万美元奖金归属引争议",
+          "summary": "有报道称 Anthropic 一名数学家利用 Claude 破解黎曼猜想，但百万美元奖金的归属成为新难题。",
+          "hotness": 92,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            14
+          ],
+          "title": "咪咕发布国风音乐大模型“咕得”MGC Music",
+          "summary": "咪咕音乐发布自主研发的国风音乐大模型 MGC Music，支持东方乐曲生成与精细化编辑。",
+          "hotness": 64,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            20
+          ],
+          "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+          "summary": "前 GitHub CEO 在活动上称聘用一名 14 岁高中生，其借助 AI 写代码的效率可媲美资深工程师，引发 AI 编程与人才讨论。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/037/593.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            1,
+            8
+          ],
+          "title": "OpenAI 与 Anthropic 联合披露 AI 模型测试发现的互联网密码学弱点",
+          "summary": "两家公司联合称，在 AI 模型测试过程中发现部分互联网密码学实现存在弱点，并呼吁升级相关安全措施。",
+          "hotness": 89,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            5,
+            39
+          ],
+          "title": "安全报告称 OpenAI/Anthropic 模型仍易受国家背景黑客攻击",
+          "summary": "有报道称相关模型安全评级仅为“Level 3”，仍易受国家背景黑客攻击；另有报道指与中国有关黑客利用超级智能工具攻击美机构。",
+          "hotness": 82,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            50
+          ],
+          "title": "白宫为 6 家 AI 公司设定 12 月 31 日 AI 安全截止期",
+          "summary": "白宫要求 6 家 AI 公司在 12 月 31 日前满足 AI 安全要求，监管压力进一步上升。",
+          "hotness": 85,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            56
+          ],
+          "title": "AI Agent 信任问题：高产出但低置信度",
+          "summary": "多位行业领导者讨论 AI Agent 的信任难题：输出效率高，但可靠性与置信度仍不足。",
+          "hotness": 65,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            49
+          ],
+          "title": "BBC 记者让 AI Agent 管理生活，称其变得过度保护",
+          "summary": "BBC 记者体验让 AI Agent 安排日常生活，发现其表现出意外的过度保护倾向，引发对 Agent 边界的讨论。",
+          "hotness": 60,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            51
+          ],
+          "title": "综述关注 AI 伴侣、孤独与青少年数字过度依赖",
+          "summary": "一篇叙述性综述讨论 AI 伴侣与青少年、年轻人孤独感及数字过度依赖之间的关系。",
+          "hotness": 55,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            54
+          ],
+          "title": "GAO 报告引发呼吁：应设立 AI 监督机构",
+          "summary": "GAO 报告发布后，有评论呼吁尽快设立 AI 监督机构，避免在重大事件发生后才补监管。",
+          "hotness": 64,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        },
+        {
+          "id": [
+            30
+          ],
+          "title": "联合国文章讨论 AI 时代土著人民数据主权",
+          "summary": "联合国文章聚焦人工智能时代的数据主权，强调土著人民数据权益与统计伦理。",
+          "hotness": 52,
+          "link": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ]
+    }
+  }
+}
