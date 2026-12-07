@@ -1,0 +1,205 @@
+{
+  "overview": [
+    "OpenAI模型据称完成一项可能终结数学界百年难题的证明，Google DeepMind同步开源Formal Papers用AI审查五百年数学文献，AI数学推理能力成为今日焦点。",
+    "OpenAI与Anthropic确认在模型测试中发现互联网加密弱点，FBI警告AI网络攻击加速蔓延，AI安全与自动化攻防风险升温。",
+    "Apple被曝筹划AI Agent应用商店并推动Siri智能体化，阿里云AgentLoop记忆/经验库开启收费，AI Agent生态与商业化竞争提速。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 18,
+          "title": "OpenAI营收增速放缓，软银信用风险升至2009年以来最高",
+          "summary": "彭博社称OpenAI营收增长放缓，令软银集团信用风险飙升至2009年以来最高水平，市场担忧AI投资回报与融资链风险。",
+          "hotness": 85,
+          "link": "https://www.ithome.com/1/037/865.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 4,
+          "title": "马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者",
+          "summary": "马斯克在采访中表示，特斯拉将允许优步司机拥有并运营自动驾驶车队，推动Robotaxi商业模式向司机群体开放。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/037/923.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 46,
+          "title": "英伟达股价大跌，美股因AI担忧走弱",
+          "summary": "BBC报道英伟达股价下挫并拖累美股，市场持续担忧AI估值过高、资本开支回报与产业周期。",
+          "hotness": 85,
+          "link": "https://www.bbc.com/news/articles/cqgm340l8x41o",
+          "source": "BBC"
+        },
+        {
+          "id": 47,
+          "title": "亚马逊re:Invent扩展生成式AI能力",
+          "summary": "亚马逊在re:Invent大会上扩展生成式AI产品与能力，继续加码企业级AI云服务竞争。",
+          "hotness": 80,
+          "link": "https://www.scworld.com/brief/amazon-expands-generative-ai-capabilities-at-reinvent-conference",
+          "source": "SC Media"
+        },
+        {
+          "id": 59,
+          "title": "苹果被曝筹划AI Agent应用商店，Siri走向智能体化",
+          "summary": "多家报道称苹果正评估推出专用AI Agent应用商店，并以“Siri Hub”防御平台主导权，标志其智能体战略提速。",
+          "hotness": 88,
+          "link": "https://finance.biggo.com/news/b7283bc3-e807-48bd-aeb4-201109d733d1",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 13,
+          "title": "阿里云AgentLoop记忆库、经验库及优化任务开启收费",
+          "summary": "阿里云AgentLoop对记忆库、经验库与优化任务按AI Credits实际消耗计费，AI Agent工具链进入商业化收费阶段。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/037/873.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 52,
+          "title": "Google为何自研“英伟达替代”AI芯片",
+          "summary": "报道分析Google自研AI芯片战略，旨在降低对英伟达GPU依赖并掌控算力基础设施成本与供应链。",
+          "hotness": 85,
+          "link": "https://english.cw.com.tw/article/article.action?id=4987",
+          "source": "天下雜誌"
+        },
+        {
+          "id": 24,
+          "title": "50亿元AI基金落地深圳光明科学城",
+          "summary": "光明科学城论坛宣布50亿元AI基金落地并揭牌两大创新平台，地方AI产业与资本支持继续加码。",
+          "hotness": 70,
+          "link": "https://sz.cnr.cn/wqyq/20261204/t20261204_527892840.shtml",
+          "source": "央广网"
+        },
+        {
+          "id": 36,
+          "title": "腾冲科学家论坛：算力基础设施下一站是自进化",
+          "summary": "论坛专家与无问芯穹等企业聚焦算力基础设施“自进化”，多项算力创新成果落地云南。",
+          "hotness": 65,
+          "link": "https://www.yzwb.net/news/ch/202612/t20261207_419885.html",
+          "source": "紫牛新闻"
+        },
+        {
+          "id": 6,
+          "title": "地瓜机器人芯片累计出货破1000万，明年推三款旭日7",
+          "summary": "地瓜机器人CEO王丛披露芯片累计出货破1000万，并计划明年发布三款“旭日7”系列芯片，瞄准机器人算力。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/037/903.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 34,
+          "title": "中国电信推动大模型到智能体落地",
+          "summary": "中国电信展示从大模型到智能体的应用路径，推动AI进入家庭与行业场景。",
+          "hotness": 60,
+          "link": "https://www.cww.net.cn/article?id=618280",
+          "source": "通信世界网"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 0,
+          "title": "OpenAI模型据称有望终结数学界百年难题",
+          "summary": "The Decoder报道，OpenAI模型提出一项可能跨越百年的数学证明；若成立，将显示大模型在高阶数学推理上的突破。",
+          "hotness": 96,
+          "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "source": "The Decoder"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 7,
+          "title": "Google DeepMind开源Formal Papers，用AI审查五百年数学论文",
+          "summary": "谷歌将1500年至2026年约2.4万篇数学与计算机论文机器化并开源Formal Papers，供AI自动挑错与形式化研究。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/037/898.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 3,
+          "title": "Thinking Machines发布开源权重Inkling模型",
+          "summary": "Thinking Machines推出开放权重Inkling模型，为开源模型生态再添新选择。",
+          "hotness": 82,
+          "link": "https://www.testingcatalog.com/thinking-machines-debuts-open-weight-inkling-ai-model/",
+          "source": "TestingCatalog AI News"
+        },
+        {
+          "id": 58,
+          "title": "StudioX AI引入OpenID AuthZEN，让企业策略治理AI Agent",
+          "summary": "StudioX AI集成OpenID AuthZEN授权标准，使企业安全策略可直接约束AI Agent行为，补强智能体治理工具链。",
+          "hotness": 65,
+          "link": "https://natlawreview.com/press-releases/studiox-ai-adds-openid-authzen-so-company-policy-governs-ai-agents",
+          "source": "The National Law Review"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 1,
+          "title": "OpenAI与Anthropic确认AI模型测试发现互联网加密弱点",
+          "summary": "两家公司确认在AI模型测试中发现互联网加密相关弱点，引发对AI辅助漏洞挖掘与基础设施安全的担忧。",
+          "hotness": 88,
+          "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "source": "The Hacker News"
+        },
+        {
+          "id": 14,
+          "title": "FBI警告AI网络攻击加速蔓延，敦促机构自动化响应",
+          "summary": "FBI称越来越多网络攻击借助AI实现流程自动化，敦促各类机构采用自动化事件响应以应对提速的攻防对抗。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/037/872.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 49,
+          "title": "EY调查：99%组织报告AI Agent事故或险情",
+          "summary": "安永调查显示几乎全部受访组织遭遇过AI Agent事故或险情，企业智能体部署的可靠性与治理缺口凸显。",
+          "hotness": 75,
+          "link": "https://www.cdomagazine.tech/aiml/ey-survey-99-of-organizations-report-ai-agent-incidents-or-near-misses",
+          "source": "CDO Magazine"
+        },
+        {
+          "id": 55,
+          "title": "韩国政府AI Agent订票交易引发公平性担忧",
+          "summary": "韩国KTX订票与政府AI Agent合作引发公平竞争争议，公共AI服务与平台中立性受关注。",
+          "hotness": 65,
+          "link": "https://www.chosun.com/english/industry-en/2026/12/07/DZYMTXW4MZHC3ILT3RK7ZGWXNM/",
+          "source": "조선일보"
+        },
+        {
+          "id": 57,
+          "title": "梵蒂冈AI委员会处于AI指南制定早期阶段",
+          "summary": "梵蒂冈AI委员会正在早期阶段制定AI伦理指南，宗教机构参与全球AI治理讨论。",
+          "hotness": 60,
+          "link": "https://www.romereports.com/en/2026/12/06/vatican-commission-on-artificial-intelligence-in-early-stages-of-ai-guidelines/",
+          "source": "Rome Reports"
+        },
+        {
+          "id": 54,
+          "title": "特朗普“超级智能”叙事能否重塑AI政策？",
+          "summary": "BBC分析特朗普试图以“超级智能”重新包装AI议题，政策话语与监管方向仍存不确定性。",
+          "hotness": 65,
+          "link": "https://www.bbc.com/news/articles/cqy4z9pv4w0po",
+          "source": "BBC"
+        },
+        {
+          "id": 44,
+          "title": "UNESCO：大学准备好迎接人工智能时代了吗？",
+          "summary": "UNESCO关注高校在AI时代的教育转型与能力建设，提出大学课程、伦理与治理需同步调整。",
+          "hotness": 55,
+          "link": "https://www.unesco.org/en/articles/are-universities-ready-age-artificial-intelligence-regional-dialogue-artificial-intelligence-higher",
+          "source": "UNESCO"
+        }
+      ]
+    }
+  }
+}
