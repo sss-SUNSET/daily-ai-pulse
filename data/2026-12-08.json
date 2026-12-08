@@ -1,0 +1,237 @@
+{
+  "overview": [
+    "阿里发布视频大模型 HappyWan，国内多模态与视频生成竞争进一步升温。",
+    "Kimi Code 桌面版内置浏览器上线，AI Agent 执行过程可视化并支持随时接管。",
+    "OpenAI 首款 AI 硬件曝光，围绕 ChatGPT Dots 打造，AI 硬件入口争夺升温。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 19,
+          "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
+          "summary": "彭博社称 OpenAI 明年将推出首款 AI 硬件，产品围绕 ChatGPT Dots 构建，造型类似甜甜圈。",
+          "hotness": 93,
+          "link": "https://www.ithome.com/1/038/609.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 3,
+          "title": "Meta 将 Muse AI Agent 扩展至欧盟并登陆 CarPlay、拓展旅行合作",
+          "summary": "Meta 的 Muse AI Agent 面向欧盟多数 18 岁以上用户免费开放，并扩展 CarPlay 与旅行场景合作，带动股价上涨。",
+          "hotness": 90,
+          "link": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+          "source": "9to5Mac"
+        },
+        {
+          "id": 59,
+          "title": "OpenAI、微软、英伟达发起 AI Agent 互操作倡议",
+          "summary": "三方推动 AI Agent 跨平台互操作标准，瞄准智能体生态的互联互通与规模化落地。",
+          "hotness": 90,
+          "link": "https://www.techzine.eu/news/applications/146373/openai-microsoft-and-nvidia-initiative-for-ai-agent-interoperability/",
+          "source": "Techzine Global"
+        },
+        {
+          "id": 12,
+          "title": "阶跃终端 STEPX Neo 支持微信 A2A，个人智能体 Amoo 可一句话发消息、打电话",
+          "summary": "STEPX Neo 手机接入微信 A2A 能力，经授权后个人智能体阶跃 Amoo 可直接完成发消息、打电话等操作。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/038/695.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 28,
+          "title": "英伟达 20 年来首次推迟提交季报，股价收盘跌 5.72%",
+          "summary": "英伟达罕见推迟季报提交，叠加市场对 AI 交易承压的担忧，股价明显走弱。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/038/543.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 37,
+          "title": "DeepSeek 再投一家机器人公司，大模型厂商集体加码具身智能",
+          "summary": "DeepSeek 继续押注机器人赛道，显示大模型厂商正加速向具身智能与物理 AI 延伸。",
+          "hotness": 86,
+          "link": "https://www.cls.cn/detail/2555847",
+          "source": "财联社"
+        },
+        {
+          "id": 49,
+          "title": "DeepSeek 跑上昇腾，国产算力替代仍需闯关",
+          "summary": "DeepSeek 模型适配昇腾引发关注，国产 AI 算力替代的软件生态与工程效率仍是关键挑战。",
+          "hotness": 82,
+          "link": "https://www.cls.cn/detail/2552377",
+          "source": "财联社"
+        },
+        {
+          "id": 27,
+          "title": "蚂蚁整合灵光、阿宝，加码个人智能体",
+          "summary": "蚂蚁集团进一步聚焦 Personal Agent，整合灵光与阿宝产研资源，推进个人智能体产品探索。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/038/545.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 1,
+          "title": "Google 将 Gemini 4 Carbon 与 Argon API 价格翻倍，发布折扣结束",
+          "summary": "Gemini 4 Carbon 和 Argon 的 API 结束上线折扣后价格翻倍，开发者成本预期上升。",
+          "hotness": 76,
+          "link": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
+          "source": "The Next Web"
+        },
+        {
+          "id": 2,
+          "title": "Gemini 两周内抢走 Claude 14% 编程调用，200 美元月费方案性价比受关注",
+          "summary": "报道称 Gemini 在编程场景快速分流 Claude 调用量，200 美元月费方案被认为更具性价比。",
+          "hotness": 68,
+          "link": "https://finance.biggo.com/news/48303bdf-d173-46f8-969f-07743daa27a1",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 20,
+          "title": "台积电、三星暂停部分中国客户先进制程车规芯片项目",
+          "summary": "多家汽车供应链人士称，台积电与三星近期暂停部分中国客户先进制程车规芯片项目。",
+          "hotness": 64,
+          "link": "https://www.ithome.com/1/038/595.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 10,
+          "title": "OpenAI 将在韩国开设首家快闪店",
+          "summary": "OpenAI 选址韩国开设首家快闪店，继续扩大 ChatGPT 品牌在线下市场的触达。",
+          "hotness": 58,
+          "link": "https://breakingthenews.net/Article/OpenAI-to-launch-first-pop-up-store-in-South-Korea/67709741",
+          "source": "Breakingthenews.net"
+        },
+        {
+          "id": 33,
+          "title": "AI 算力需求持续释放，服务器产业链景气上行",
+          "summary": "AI 算力需求带动服务器产业链景气度提升，上游硬件与供应链持续受益。",
+          "hotness": 58,
+          "link": "https://www.news.cn/tech/20261208/12dd91db441747009eed341484cd8e5c/c.html",
+          "source": "新华网"
+        },
+        {
+          "id": 47,
+          "title": "芝商所拟推出 AI 算力期货合约，算力金融化提速",
+          "summary": "芝商所计划推出两项 AI 算力相关期货合约，算力资源正尝试进入金融化定价时代。",
+          "hotness": 62,
+          "link": "https://www.cls.cn/detail/2451730",
+          "source": "财联社"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 45,
+          "title": "阿里发布视频大模型 HappyWan",
+          "summary": "阿里推出视频大模型 HappyWan，进一步加入国内视频生成与多模态核心模型竞争。",
+          "hotness": 97,
+          "link": "http://www.cb.com.cn/index/show/gs1/cv/cv12550411131",
+          "source": "中国经营网"
+        },
+        {
+          "id": 6,
+          "title": "Agentaus 1 DeepSeek 模型信息梳理：哪些已确认",
+          "summary": "报道梳理 Agentaus 1 与 DeepSeek 模型相关的已确认信息，具体能力与发布节奏仍待官方进一步披露。",
+          "hotness": 86,
+          "link": "https://www.neoteo.com/en/agentaus-1-deepseek-model-tokenizer-reuse-is-confirmed-the-weights-remain-unidentified",
+          "source": "NeoTeo"
+        },
+        {
+          "id": 35,
+          "title": "全球首个工业物理大模型 IIINNOW 发布",
+          "summary": "IIINNOW 面向工业物理场景发布，尝试将大模型能力引入工业仿真与物理规律建模。",
+          "hotness": 72,
+          "link": "https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202612/t20261208_268155.html",
+          "source": "国际科技创新中心"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 24,
+          "title": "Kimi Code 桌面版内置浏览器：可观察智能体操作并随时接管",
+          "summary": "Kimi Code 桌面版把任务网页嵌入会话栏右侧，用户能实时看到智能体在做什么并随时接管。",
+          "hotness": 95,
+          "link": "https://www.ithome.com/1/038/563.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 0,
+          "title": "MiniMax 因加密风险延迟发布模型权重并限制访问",
+          "summary": "MiniMax 以加密与安全风险为由推迟模型权重发布、限制部分访问，开源权重发布节奏受到影响。",
+          "hotness": 92,
+          "link": "https://www.digitimes.com/news/a20261208VL212/minimax-anthropic-foundation-models-security.html",
+          "source": "digitimes"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 51,
+          "title": "加州推进 AI 安全护栏法案，拟为 AI 设定“限速”",
+          "summary": "加州总检察长与州参议员推动新法案，强化 AI 安全审查与执法，并引入类似“限速”的监管思路。",
+          "hotness": 68,
+          "link": "https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/",
+          "source": "CBS News"
+        },
+        {
+          "id": 52,
+          "title": "研究称多数高风险 AI Agent 行为无需外部攻击者即可出现",
+          "summary": "分析指出 AI Agent 的风险行为很多时候并非遭攻击才发生，智能体自主执行本身就需要更强约束。",
+          "hotness": 62,
+          "link": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
+          "source": "Help Net Security"
+        },
+        {
+          "id": 41,
+          "title": "美国高校停招博士背后：AI 正在平替科研",
+          "summary": "美国高校博士招生收缩引发讨论，AI 在科研流程中的替代与增效作用成为争议焦点。",
+          "hotness": 66,
+          "link": "https://opinion.caixin.com/2026-12-08/102513095.html",
+          "source": "财新"
+        },
+        {
+          "id": 23,
+          "title": "Suno：AI 音乐盈利模式应奖励人类艺术才华与创造力",
+          "summary": "Suno 就流媒体平台限制纯 AI 音乐发声，主张盈利模式应更好奖励人类艺术才华与创造力。",
+          "hotness": 60,
+          "link": "https://www.ithome.com/1/038/579.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 11,
+          "title": "《雷曼：传奇再叙》藏彩蛋，暗讽游戏公司大量使用 AI",
+          "summary": "玩家发现育碧新作内含语音彩蛋，讽刺部分游戏公司过度依赖 AI，引发社区讨论。",
+          "hotness": 55,
+          "link": "https://www.ithome.com/1/038/701.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 46,
+          "title": "外交部：人工智能发展和治理需要践行真正的多边主义",
+          "summary": "外交部就 AI 治理表态，强调应在真正的多边主义框架下推进全球人工智能发展与治理。",
+          "hotness": 52,
+          "link": "https://app.dahecube.com/article.html?artid=295190?recid=1",
+          "source": "大河财立方"
+        },
+        {
+          "id": 21,
+          "title": "人社部等 16 部门：扩大智能编程等领域用工需求",
+          "summary": "多部门发文提出扩大软件和信息服务就业，明确扩大智能编程等领域用工需求。",
+          "hotness": 55,
+          "link": "https://www.ithome.com/1/038/591.htm",
+          "source": "IT之家"
+        }
+      ]
+    }
+  }
+}
