@@ -1,0 +1,282 @@
+{
+  "overview": [
+    "Google 发布 Nano Banana 3 图像模型，主打高精度分层编辑，直接对标 Photoshop。",
+    "Meta 更新小尺寸专有模型 Muse Ember 1.1，API 降价并强化 Agent 基准表现。",
+    "腾讯混元发布 Hy3D PolyGen 3.0 智能拓扑模型，可一键生成美术级低模。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            1
+          ],
+          "title": "Google Cloud 展示 Gemini 4 Hydrogen/Neon 企业级智能体工作流",
+          "summary": "Google Cloud 说明企业如何用 Gemini 4 Hydrogen 与 Neon 扩展 Agent 工作流，强调云上模型选择与落地。",
+          "hotness": 88,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            19,
+            7
+          ],
+          "title": "Meta Muse AI Agent 登陆欧盟，英国银行业警惕风险",
+          "summary": "Meta 的 Muse AI Agent 向欧盟多数成年用户免费开放；英国银行界同时就 AI Agent 带来的业务与安全冲击表态。",
+          "hotness": 87,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            9
+          ],
+          "title": "特斯拉假日更新推送 FSD v15，并加入 Grok 短信",
+          "summary": "特斯拉假日 OTA 将 FSD v15 纳入更新包，同时集成 xAI Grok 的短信功能。",
+          "hotness": 82,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            25
+          ],
+          "title": "Perplexity 基于 OpenAI Codex 与 GPT-6 Astra/Sol 构建 AI 搜索",
+          "summary": "OpenAI 披露 Perplexity 使用 Codex 和 GPT-6 Astra/Sol 完成复杂任务并强化 AI 搜索安全。",
+          "hotness": 86,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            26
+          ],
+          "title": "Millennium 扩大接入 OpenAI 模型与 Codex",
+          "summary": "Millennium 与 OpenAI 签署多年协议，扩大 ChatGPT 和 Codex 的企业级使用。",
+          "hotness": 80,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            3
+          ],
+          "title": "AWS 主打模型选择，Anthropic/OpenAI 仍缺席中国",
+          "summary": "AWS 在市场推广中强调多模型选择，而 Anthropic 与 OpenAI 继续不在中国提供服务。",
+          "hotness": 78,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            22
+          ],
+          "title": "Google 与 Samsung AI 智能眼镜本周发布",
+          "summary": "Google 和 Samsung 的新款 AI 智能眼镜本周上市，面向南非等市场披露信息。",
+          "hotness": 78,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            14,
+            23
+          ],
+          "title": "Google 与 Kaggle 推出免费 5 天 AI 评估集训",
+          "summary": "Google 和 Kaggle 上线 AI Evaluation Intensive，聚焦 Agent 测试与模型评估。",
+          "hotness": 68,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            15,
+            21
+          ],
+          "title": "SEBI 与 WhatsApp 合作推出诈骗警报",
+          "summary": "印度 SEBI 与 Meta/WhatsApp 合作上线诈骗警报功能，保护投资者。",
+          "hotness": 66,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            40
+          ],
+          "title": "中国科大“词元计划”Token 消耗突破 10 万亿",
+          "summary": "中国科大全校师生免费用 AI，Token 消耗总量突破 10 万亿，居国内高校第一。",
+          "hotness": 76,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            36
+          ],
+          "title": "亚马逊有望获英国最大数据中心建设权，设计容量 3.2GW",
+          "summary": "亚马逊在英国提赛德旧钢铁厂地块推进大型数据中心，总设计容量可达 3.2GW。",
+          "hotness": 75,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            47
+          ],
+          "title": "AI 算力需求持续释放，服务器产业链景气上行",
+          "summary": "AI 算力需求带动服务器产业链景气度上行，国产算力与基础设施受关注。",
+          "hotness": 70,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            2,
+            6,
+            10,
+            11,
+            16
+          ],
+          "title": "Google 发布 Nano Banana 3 图像模型，主打精准分层编辑",
+          "summary": "Google 推出 Nano Banana 3，支持分层与高精度图像编辑，号称迄今最精确，直接对标 Photoshop。",
+          "hotness": 97,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            4,
+            5,
+            8
+          ],
+          "title": "Meta 发布 Muse Ember 1.1，API 降价并强化 Agent 基准",
+          "summary": "Meta 更新小尺寸专有模型 Muse Ember 1.1，API 价格下调约 30%、单任务成本减半，并在 Agent 基准上领先。",
+          "hotness": 94,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            32
+          ],
+          "title": "腾讯混元发布 Hy3D PolyGen 3.0 智能拓扑模型",
+          "summary": "腾讯混元 3D 发布 Hy3D PolyGen 3.0，旗舰版与快速版可一键生成美术级低模。",
+          "hotness": 92,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            0
+          ],
+          "title": "OpenAI 披露内部模型“更新感知推理”研究",
+          "summary": "OpenAI 展示内部模型的更新感知推理能力，聚焦模型对知识更新的推理处理。",
+          "hotness": 90,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            18
+          ],
+          "title": "Agentaus 1 DeepSeek 模型确认信息梳理",
+          "summary": "围绕 Agentaus 1 DeepSeek 模型的已确认信息被梳理，涉及 DeepSeek 新模型动向。",
+          "hotness": 84,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            46
+          ],
+          "title": "Manus 2.0 在 AI PPT 盲测中拿下四项全球第一",
+          "summary": "DesignArena 最新 AI PPT 榜单显示，Manus 2.0 四项全球第一，力压 Claude Opus 5.5。",
+          "hotness": 84,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            13
+          ],
+          "title": "MiniMax 因加密风险推迟发布模型权重",
+          "summary": "MiniMax 因加密与安全风险推迟开放模型权重，引发开源权重与安全平衡讨论。",
+          "hotness": 88,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            51
+          ],
+          "title": "睦灵科技开源机器人操控智能体 Neso",
+          "summary": "睦灵科技开源 Neso 机器人操控智能体，大模型约用千 GPU 小时学会操控机器人。",
+          "hotness": 84,
+          "link": "https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261209_268425.html",
+          "source": "国际科技创新中心"
+        },
+        {
+          "id": [
+            55
+          ],
+          "title": "SailPoint 基于 Amazon Bedrock AgentCore 实现 Agent 身份安全治理",
+          "summary": "SailPoint 利用 Amazon Bedrock AgentCore 构建 AI Agent 的身份安全治理方案。",
+          "hotness": 74,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            37
+          ],
+          "title": "微软史密斯警告下一代 AI 模型正滑向失控深渊",
+          "summary": "微软总裁布拉德·史密斯警告下一代 AI 模型正滑向人类无法控制的深渊，呼吁加强治理。",
+          "hotness": 90,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            24
+          ],
+          "title": "OpenAI 用 Codex 协调关键漏洞响应",
+          "summary": "OpenAI 披露使用 Codex 协调漏洞响应、评估风险并组织安全修复。",
+          "hotness": 78,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            39
+          ],
+          "title": "澳大利亚青少年社媒禁令一周年仍可被假生日绕过",
+          "summary": "全球首个 16 岁以下社媒禁令实施一年，仍可被虚假生日信息绕过。",
+          "hotness": 74,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            44
+          ],
+          "title": "AI 逼近加密防线，比特币陷入史上最长下跌",
+          "summary": "AI 对加密安全构成压力，比特币过去 425 天已下跌 68%，市场关注安全与监管风险。",
+          "hotness": 76,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            62
+          ],
+          "title": "广州通过人工智能发展促进条例，2027 年施行",
+          "summary": "《广州市人工智能发展促进条例》将 AI 发展实践经验上升为地方性法规，2027 年起施行。",
+          "hotness": 70,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        },
+        {
+          "id": [
+            63
+          ],
+          "title": "江苏省公告生成式人工智能服务备案信息",
+          "summary": "江苏网信办发布生成式 AI 服务已备案信息公告，涉及当地大模型服务合规进展。",
+          "hotness": 62,
+          "link": "https://openai.com/safety-alignment/update-aware-reasoning/"
+        }
+      ]
+    }
+  }
+}
