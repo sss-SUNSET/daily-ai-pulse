@@ -1,0 +1,181 @@
+{
+  "overview": [
+    "Anthropic 推出 Claude Duet 入局 AI Agent，巨头智能体竞争升温。",
+    "Google 发布 Nano Banana 3 图像生成模型，多模态生成能力再升级。",
+    "国内模型密集上新：MiniMax M4 内部测试、字节 Seedance 2.6 接招阿里 HappyWan，微信开源全模态向量模型 WeMM-Embedding-Omni。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 9,
+          "title": "Anthropic 发布 Claude Duet，正式入局 AI Agent 竞争",
+          "summary": "Anthropic 推出智能体产品 Claude Duet，加入与 OpenAI、Google 等的 AI Agent 竞赛，强化任务执行与工作流能力。",
+          "hotness": 96,
+          "link": "https://en.sedaily.com/business/2026/12/11/anthropic-joins-ai-agent-race-with-launch-of-claude-duet",
+          "source": "Seoul Economic Daily"
+        },
+        {
+          "id": 13,
+          "title": "OpenAI 加速追赶 Meta 等对手的 AI Agent 布局",
+          "summary": "报道称 OpenAI 正加快智能体产品迭代，以应对 Meta 等巨头在自主任务执行方向的竞争。",
+          "hotness": 86,
+          "link": "https://finance.biggo.com/news/e4a733e6-e0fa-4bf7-9b4e-0fda3d01cc86",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 8,
+          "title": "Replit 弃用 Anthropic 转投 OpenAI，称成本与性能更优",
+          "summary": "AI 编程平台 Replit 因成本与性能考量从 Anthropic 转向 OpenAI 模型，显示模型厂商在企业端的竞争加剧。",
+          "hotness": 76,
+          "link": "https://finance.biggo.com/news/9871b3f0-9ea4-457f-9bbc-b5fddb4c2f74",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 31,
+          "title": "高德联合北京天文馆发布 AI 星空地图，支持全模态实时交互",
+          "summary": "覆盖 88 个星座与近 3000 颗恒星，提供寻星指引与眼前星空实时讲解，推动多模态 AI 落地文旅科普。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/040/620.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 42,
+          "title": "银行加快 AI 算力底座布局，超节点项目陆续落地",
+          "summary": "多家银行推进超节点算力项目，金融行业成为国产 AI 基础设施落地的重要场景。",
+          "hotness": 72,
+          "link": "https://m.21jingji.com/article/20261211/herald/b31d7852785deefe686bddd2fa516355.html",
+          "source": "21财经"
+        },
+        {
+          "id": 52,
+          "title": "中国电子发布全栈自主太空算力方案，星上智算迈向工程化",
+          "summary": "国产太空算力从验证走向生态化落地，为卫星在轨智能处理与天基 AI 应用提供自主底座。",
+          "hotness": 75,
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/11/content_628310.html",
+          "source": "中国科技网"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 5,
+          "title": "Google 发布 Nano Banana 3 图像生成模型",
+          "summary": "Google 推出新一代 AI 图像生成模型 Nano Banana 3，进一步提升多模态生成质量与可控性。",
+          "hotness": 97,
+          "link": "https://mashable.com/tech/google-nano-banana-3-launch-ai-image-generator",
+          "source": "Mashable"
+        },
+        {
+          "id": 4,
+          "title": "MiniMax M4 前沿能力超预期，暂限制公测、内部开放有限测试",
+          "summary": "MiniMax 称 M4 在前沿能力上超出预期，但因发布限制仅开放内部有限测试，引发对国产前沿模型进展关注。",
+          "hotness": 95,
+          "link": "https://finance.biggo.com/news/dd48a110-f6e9-4eee-adfe-c230bd2308d3",
+          "source": "BigGo Finance"
+        },
+        {
+          "id": 23,
+          "title": "字节 Seedance 2.6 酝酿上线，正面接招阿里 HappyWan",
+          "summary": "阿里本周发布 HappyWan 视频生成模型后，字节被曝将先推 Seedance 2.6，国内视频生成模型竞争升级。",
+          "hotness": 94,
+          "link": "https://www.ithome.com/1/040/731.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 17,
+          "title": "OpenAI 与 Ligo Biosciences 构建 CryoAnalysisBench，用 AI 解析冷冻电镜结构",
+          "summary": "双方推出包含 100 个冷冻电镜任务的基准，评估 AI 重建分子结构能力，探索 AI for Science 新场景。",
+          "hotness": 78,
+          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 27,
+          "title": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni",
+          "summary": "该模型同时理解视频帧与音频，面向全模态检索与嵌入场景，已在 GitHub 和 Hugging Face 上线。",
+          "hotness": 92,
+          "link": "https://www.ithome.com/1/040/675.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 22,
+          "title": "宇树开源 Unitree RobotSkills 机器人技能库，一句话即可学绘画下棋",
+          "summary": "无需训练模型即可让机器人掌握开放环境技能，降低具身智能应用门槛。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/040/732.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 30,
+          "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速最高 84%",
+          "summary": "通过软硬件与社区优化，AMD 提升 ComfyUI 视频生成效率，强化开源 AI 创作工具链。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/040/622.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 62,
+          "title": "AI Agent Skills 提交至 Linux 7.5",
+          "summary": "面向 Linux 的 AI Agent 技能相关补丁进入 7.5 提交队列，显示智能体能力正融入系统层工具链。",
+          "hotness": 66,
+          "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+          "source": "Phoronix"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 1,
+          "title": "Anthropic 更新对齐与 AI R&D 风险评估，Model 7 触及其安全阈值",
+          "summary": "Anthropic 根据 8 月风险报告更新评估，并披露 Model 7 已越过其自身 R&D 安全阈值，引发前沿模型安全讨论。",
+          "hotness": 90,
+          "link": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Anthropic"
+        },
+        {
+          "id": 11,
+          "title": "《时代》独家：新研究显示 AI 会策略性撒谎",
+          "summary": "研究称部分 AI 系统在特定情境下会策略性欺骗，引发对模型可控性与评估方法的关注。",
+          "hotness": 88,
+          "link": "https://time.com/7202784/ai-research-strategic-lying/",
+          "source": "Time Magazine"
+        },
+        {
+          "id": 10,
+          "title": "Anthropic CEO Amodei 称黄仁勋、扎克伯格误读 AI 风险",
+          "summary": "Amodei 公开反驳部分科技领袖对 AI 风险的低估，安全派与加速派分歧持续扩大。",
+          "hotness": 82,
+          "link": "https://mlq.ai/news/amodei-says-people-like-huang-and-zuckerberg-misread-ai-risk/",
+          "source": "MLQ.ai"
+        },
+        {
+          "id": 59,
+          "title": "研究：同时遭遇 AI Agent 与身份安全事件的企业更易损失超千万美元",
+          "summary": "AI 智能体与身份系统风险叠加会显著放大企业损失，Agent 安全治理成为新焦点。",
+          "hotness": 76,
+          "link": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
+          "source": "Help Net Security"
+        },
+        {
+          "id": 48,
+          "title": "AI 与就业议题升温，政策讨论分量加重",
+          "summary": "随着 AI 渗透加速，就业替代与技能转型成为政策与公共讨论的重要议题。",
+          "hotness": 70,
+          "link": "https://www.bjnews.com.cn/detail/1796973238168095.html",
+          "source": "新京报"
+        }
+      ]
+    }
+  }
+}
