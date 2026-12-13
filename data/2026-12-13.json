@@ -1,0 +1,101 @@
+{
+  "overview": [
+    "OpenAI 发布 GPT-6.3 Astra 新旗舰模型，主打更聪明、更快速与协作能力，编程和视觉设计增强，已有开发者称可大幅加速游戏原型开发。",
+    "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，官方称相较 M4 单独运行可节省约 72%–77% 的消耗。",
+    "软通动力联合华为发布首个基于 MindAgent 的智能体一体机，昇腾生态加速企业级 AI Agent 落地。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 3,
+          "title": "MiniMax M Plan 订阅上线 DeepSeek Flash 模型，较 M4 单独运行节省约 72-77%",
+          "summary": "MiniMax 宣布 M Plan 订阅接入 DeepSeek Flash 模型，官方称可显著降低 M4 单独运行的消耗，节省约 72%–77%。",
+          "hotness": 96,
+          "link": "https://www.ithome.com/1/041/188.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 8,
+          "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元",
+          "summary": "三星电子正评估对 Rebellions 的约 3000 亿韩元投资，合作有望从业务延伸至股权，强化韩国 AI 芯片生态。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/041/175.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 6,
+          "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，称存储芯片需求将保持强劲",
+          "summary": "崔泰源公开反驳 AI 泡沫论，并预测 AI 带动存储芯片需求持续强劲，为半导体景气提供乐观信号。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/041/182.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 2,
+          "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先落地真实场景",
+          "summary": "仙工智能联合创始人提出具身智能应优先进入真实场景部署，以场景数据与工程化推动机器人规模化落地。",
+          "hotness": 66,
+          "link": "https://www.ithome.com/1/041/190.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 12,
+          "title": "OpenAI 发布 GPT-6.3 Astra 新旗舰模型，傅盛称已全面切换",
+          "summary": "OpenAI 推出 GPT-6.3 Astra，官方称其更聪明、更快速并更善协作，编程和视觉设计能力增强；猎豹移动傅盛称已全面切换，并用其 20 分钟生成《王者荣耀》基础战斗系统。",
+          "hotness": 99,
+          "link": "https://www.ithome.com/1/041/165.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 13,
+          "title": "多项脑机接口诊疗首台（套）设备在天津发布，覆盖意识障碍与重症脑损伤",
+          "summary": "全国首届神经重症脑机接口大会发布多项诊疗设备，涉及意识障碍、重症脑损伤等场景，推动脑机接口临床转化。",
+          "hotness": 62,
+          "link": "https://www.ithome.com/1/041/163.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 9,
+          "title": "软通动力联合华为发布首个基于 MindAgent 的智能体一体机",
+          "summary": "在 2026 昇腾开源软件大会上，软通动力与华为推出基于 MindAgent 的智能体一体机，面向企业 AI Agent 落地。",
+          "hotness": 94,
+          "link": "https://www.ithome.com/1/041/172.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 10,
+          "title": "华为昇腾：“国芯训国模”是必经之路，头部大模型全链路适配提速",
+          "summary": "昇腾开源软件大会释放信号：国产芯片训练国产大模型是必经路径，头部大模型全链路适配正在提速。",
+          "hotness": 91,
+          "link": "https://www.ithome.com/1/041/169.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 11,
+          "title": "全日空遭疑似网络攻击暂停网上会员服务，航班运营未受影响",
+          "summary": "全日空检测到非法入侵尝试后暂停网上会员服务，航班运营暂未受影响，事件凸显航空与数据系统安全风险。",
+          "hotness": 54,
+          "link": "https://www.ithome.com/1/041/167.htm",
+          "source": "IT之家"
+        }
+      ]
+    }
+  }
+}
