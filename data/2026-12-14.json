@@ -1,0 +1,220 @@
+{
+  "overview": [
+    "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 达 67.3% 且价格不变，前沿模型竞争再升温。",
+    "字节跳动豆包工作上线 Seed 2.2 Preview，新增音频输入并增强多模态理解，国产多模态模型加速迭代。",
+    "AI Agent 竞赛升温：字节、腾讯加速布局个人 AI Agent，韩国推出面向全民的全国性 Agentic AI 服务。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 0,
+          "title": "豆包手机助手宣布今日22时下线系统级智能体服务",
+          "summary": "豆包手机助手团队宣布今日22时下线系统级智能体服务，相关手机功能正式关闭，引发对系统级AI助手落地路径的关注。",
+          "hotness": 86,
+          "link": "https://www.thepaper.cn/newsDetail_forward_34694303",
+          "source": "ThePaper.cn"
+        },
+        {
+          "id": 61,
+          "title": "字节、腾讯加速布局个人 AI Agent，Meta Muse 成功引发跟进",
+          "summary": "在 Meta 的 Muse 取得市场成功后，字节跳动与腾讯正加速推出个人 AI Agent 产品，国内智能体竞赛升温。",
+          "hotness": 88,
+          "link": "https://www.caixinglobal.com/2026-10-12/bytedance-tencent-rush-to-launch-personal-ai-agents-after-metas-muse-success-102492455.html",
+          "source": "Caixin Global"
+        },
+        {
+          "id": 52,
+          "title": "韩国面向全民推出全国性 Agentic AI 服务",
+          "summary": "韩国推出覆盖公民的全国性智能体 AI 服务，推动 Agent 从企业工具走向公共服务。",
+          "hotness": 82,
+          "link": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+          "source": "Analytics India Magazine"
+        },
+        {
+          "id": 2,
+          "title": "Anthropic 股价因锁定期担忧及 OpenAI 新模型发布承压",
+          "summary": "受股份锁定期担忧与 OpenAI 新模型发布影响，Anthropic 股价走低，市场关注前沿模型竞争对估值的影响。",
+          "hotness": 80,
+          "link": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+          "source": "Bloomberg.com"
+        },
+        {
+          "id": 17,
+          "title": "谷歌 Gemini 4 缓存写入明年1月12日起涨价，按基础输入1.25倍计价",
+          "summary": "谷歌 Gemini API 文档显示，Gemini 4 全系模型缓存写入价格将上调至基础输入的1.25倍，2027年1月12日生效。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/041/645.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 30,
+          "title": "阿里云百炼将调整 DeepSeek 模型闲时策略，对齐原厂",
+          "summary": "阿里云百炼宣布自12月18日起调整 DeepSeek 模型闲时策略，以对齐 DeepSeek 原厂定价与调度。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/041/573.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 12,
+          "title": "戴盟机器人完成数亿元战略轮融资，半年累计融资10亿元",
+          "summary": "戴盟机器人获全球光模块龙头、鲲鹏资本等战略投资，半年累计融资达10亿元，加速具身智能布局。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/041/684.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 13,
+          "title": "内存涨价冲击成本：韩企 HyperAccel 拟将 AI 加速器定价上调50%",
+          "summary": "受内存价格飙升影响，韩国 AI ASIC 企业 HyperAccel 计划将加速器预期定价上调50%，反映算力硬件成本压力。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/041/679.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 19,
+          "title": "海光信息预告 HAIC 2026 将发布芯片新品",
+          "summary": "海光信息宣布将在明日光合组织 HAIC 2026 大会上发布芯片新品，配图显示新品面向AI算力。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/041/643.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 23,
+          "title": "三星电子计划明年3月全球首次量产 HBM4E",
+          "summary": "三星将于明年3月率先量产第七代 HBM4E 高带宽内存，进一步抢占 AI 存储市场。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/041/635.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 46,
+          "title": "中国严格限制稀土出口，威胁全球 AI 产业",
+          "summary": "纽约时报中文网称，中国收紧稀土出口可能冲击 AI 硬件供应链，引发产业对关键材料安全的担忧。",
+          "hotness": 85,
+          "link": "https://cn.nytimes.com/business/20261214/china-us-rare-earths/",
+          "source": "纽约时报中文网"
+        },
+        {
+          "id": 8,
+          "title": "澳大利亚总理会见 Anthropic、OpenAI CEO，推动前沿模型访问",
+          "summary": "澳总理阿尔巴尼斯与 Anthropic、OpenAI CEO 会面，寻求确保澳大利亚获得前沿模型访问权。",
+          "hotness": 75,
+          "link": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "id": 36,
+          "title": "算力、模型环节分化显现，AI产业进入“达尔文时刻”",
+          "summary": "财联社称，算力与模型环节分化加剧，AI产业竞争进入淘汰与整合期。",
+          "hotness": 70,
+          "link": "https://www.cls.cn/detail/2559772",
+          "source": "财联社"
+        },
+        {
+          "id": 55,
+          "title": "Bitwise 与 Janus Henderson 推出 AI 基础设施信贷 ETF",
+          "summary": "两家机构联合推出 JBAI ETF，聚焦 AI 基础设施信贷资产，为算力投资提供新融资工具。",
+          "hotness": 65,
+          "link": "https://www.prnewswire.com/news-releases/bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf-jbai-302964605.html",
+          "source": "PR Newswire"
+        },
+        {
+          "id": 16,
+          "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+          "summary": "松延动力推出 X-Head 1 全身版及IP形象“默渊”，主打多模态仿生交互，进军人形机器人交互场景。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/041/665.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 27,
+          "title": "2027北京亦庄人形机器人半马明年4月开跑：竞速组取消遥控",
+          "summary": "北京亦庄宣布2027年4月举办人形机器人半程马拉松，竞速组取消遥控操作和备用机器人，强调自主能力。",
+          "hotness": 60,
+          "link": "https://www.ithome.com/1/041/611.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 15,
+          "title": "CounterPoint：2027年超5000万部手机将采用翻新回收内存",
+          "summary": "受内存涨价与AI服务器挤占产能影响，预计2027年超5000万部智能手机采用翻新DRAM，成本可降40%-60%。",
+          "hotness": 60,
+          "link": "https://www.ithome.com/1/041/672.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 10,
+          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 达 67.3%，价格不变",
+          "summary": "OpenAI 推出 GPT-6.3 Astra，在 Terminal-Bench 4.1 取得 67.3% 成绩，并维持原价；市场此前关注前代模型失利后的表现。",
+          "hotness": 100,
+          "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+          "source": "MarkTechPost"
+        },
+        {
+          "id": 14,
+          "title": "豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解增强",
+          "summary": "豆包工作上线全新 Seed 2.2 Preview，相较上一代增加音频输入，多模态理解能力进一步增强。",
+          "hotness": 96,
+          "link": "https://www.ithome.com/1/041/678.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 28,
+          "title": "Arena 第50周大模型榜：GPT-6.3 Astra 前端登顶，MiniMax M4 首秀第13",
+          "summary": "Arena 周榜显示 GPT-6.3 Astra 在前端榜登顶；MiniMax M4 首次上榜即位列第13名，显示国产模型竞争升温。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/041/580.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": []
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 11,
+          "title": "Anthropic/Claude安全议题升温：用户最关注AI安全，风险辩论被指误解",
+          "summary": "TechCrunch称Claude用户最大请求是AI安全；Anthropic高管警告AI风险辩论被软件与芯片领袖误解，Amodei相关言论亦遭事实核查。",
+          "hotness": 82,
+          "link": "https://tradersunion.com/news/companies/show/4659490-anthropic-ai-risk-debate/",
+          "source": "Traders Union"
+        },
+        {
+          "id": 29,
+          "title": "华为、小米、字节、腾讯等签署自律公约：用户可关闭个性化推荐",
+          "summary": "中国信通院组织多家终端与互联网企业签署匿名标识符自律公约，用户可关闭个性化推荐，强化个人信息保护。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/041/599.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 9,
+          "title": "微软呼吁：AI安全不能等，需立即采取大胆行动保护公众",
+          "summary": "微软官方博客发文强调AI安全监管不能拖延，呼吁行业与监管者立即采取行动。",
+          "hotness": 78,
+          "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "The Official Microsoft Blog"
+        },
+        {
+          "id": 24,
+          "title": "微软承认 XBOX AI 审核工具误判《GTA6》玩家并封号，已修复解封",
+          "summary": "微软确认其AI审核工具误封部分解锁《GTA6》第二章成就的玩家，已修复并解封，凸显AI内容审核可靠性问题。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/041/634.htm",
+          "source": "IT之家"
+        }
+      ]
+    }
+  }
+}
