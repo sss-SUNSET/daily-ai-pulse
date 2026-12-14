@@ -1,0 +1,221 @@
+{
+  "overview": [
+    "DeepSeek发布V4.1 Flash-1214，Agent与长程复杂任务能力全面提升，且被曝采用英伟达与华为芯片训练。",
+    "字节Seed3D 3.0与快手可灵Kling 4.5 Preview同日发布，3D与视频多模态生成能力再升级。",
+    "OpenAI Astra 6.3开局强劲，Anthropic因锁定期解禁与竞争压力股价下跌，头部模型竞争加剧。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 0,
+          "title": "字节豆包手机助手宣布今晚22时下线系统级智能体服务",
+          "summary": "豆包手机助手团队公告，系统级智能体服务将于今日22时关闭，相关手机功能正式下线。（合并自 id 0、1）",
+          "hotness": 85,
+          "link": "https://www.thepaper.cn/newsDetail_forward_34694303",
+          "source": "ThePaper.cn"
+        },
+        {
+          "id": 2,
+          "title": "Anthropic股价下跌约4%：锁定期解禁担忧叠加OpenAI新模型竞争",
+          "summary": "在锁定期解禁担忧和OpenAI新模型竞争加剧背景下，Anthropic股价下跌约4%。（合并自 id 2、7、13）",
+          "hotness": 80,
+          "link": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "id": 4,
+          "title": "华为预计Ascend芯片出货五年增长10倍，中国AI模型2027年达10万亿参数",
+          "summary": "华为看好Ascend芯片出货五年增长10倍，并预计中国AI模型2027年可达10万亿参数。",
+          "hotness": 72,
+          "link": "https://www.trendforce.com/news/2026/12/14/news-huawei-sees-ascend-shipments-growing-10x-in-five-years-chinas-ai-models-reaching-10t-parameters-in-2027/",
+          "source": "TrendForce"
+        },
+        {
+          "id": 5,
+          "title": "SK海力士旗下Solidigm放弃纽约450亿美元芯片厂项目",
+          "summary": "SK海力士旗下Solidigm已放弃投资450亿美元的纽约芯片厂项目。",
+          "hotness": 60,
+          "link": "https://qz.com/solidigm-sk-hynix-drops-new-york-chip-factory-120426",
+          "source": "qz.com"
+        },
+        {
+          "id": 12,
+          "title": "澳大利亚总理会见Anthropic与OpenAI CEO，推动前沿模型获取",
+          "summary": "澳总理Albanese会见Anthropic与OpenAI CEO，推动澳大利亚获取前沿AI模型。",
+          "hotness": 70,
+          "link": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "id": 25,
+          "title": "SpaceX宣布Starbase超算园区场地清理完成，投资超240亿美元",
+          "summary": "SpaceX称Starbase超算园区完成场地清理，投资超240亿美元，将自建燃气发电、不依赖公共电网。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/041/798.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 26,
+          "title": "华为云：中国TOP30车企中95%选择华为云，承载联网车辆超7000万",
+          "summary": "华为云称中国TOP30车企中已有95%选择华为云，承载联网车辆数超过7000万。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/041/784.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 27,
+          "title": "OpenAI计划在得克萨斯州新建数据中心，已租下土地",
+          "summary": "OpenAI计划在得州新建数据中心项目，所用土地已租下，继续扩张AI算力。",
+          "hotness": 85,
+          "link": "https://www.ithome.com/1/041/779.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 30,
+          "title": "苹果CEO特努斯称每天多次使用Siri AI，否认苹果AI被动",
+          "summary": "苹果CEO特努斯表示每天多次使用Siri AI，并否认苹果在AI领域处于被动。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/041/773.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 38,
+          "title": "Token单价下跌47%抵消用量激增89%，大模型厂商增收承压",
+          "summary": "城堡证券指出，Token单价下跌47%抵消用量激增89%，大模型厂商增收承压。",
+          "hotness": 75,
+          "link": "https://www.cls.cn/detail/2561734",
+          "source": "财联社"
+        },
+        {
+          "id": 39,
+          "title": "中国工业互联网研究院启动国芯国模检验检测行动",
+          "summary": "该行动为国产芯片和大模型建立统一“体检表”，推动国芯国模检测标准化。",
+          "hotness": 65,
+          "link": "https://www.china-aii.com/jgdt/7141976.jhtml",
+          "source": "中国工业互联网研究院"
+        },
+        {
+          "id": 54,
+          "title": "算力、模型环节分化显现，AI产业进入“达尔文时刻”",
+          "summary": "财联社称算力与模型环节分化显现，AI产业竞争进入“达尔文时刻”。",
+          "hotness": 70,
+          "link": "https://www.cls.cn/detail/2559772",
+          "source": "财联社"
+        },
+        {
+          "id": 57,
+          "title": "摩根大通警告AI基础设施支出明年可能见顶",
+          "summary": "摩根大通并购负责人称，AI基础设施支出可能在下一年触及天花板。",
+          "hotness": 75,
+          "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+          "source": "CNBC"
+        },
+        {
+          "id": 62,
+          "title": "英伟达向印度L&T的AI基础设施部门投资2400万美元",
+          "summary": "英伟达投资2400万美元入股印度L&T的AI基础设施业务部门。",
+          "hotness": 70,
+          "link": "https://www.reuters.com/world/india/nvidia-invests-219-bln-rupees-indias-lt-unit-ltn-compute-2026-12-14/",
+          "source": "Reuters"
+        },
+        {
+          "id": 63,
+          "title": "韩国全国上线面向公民的Agentic AI服务",
+          "summary": "韩国推出全国性Agentic AI服务，面向公民提供智能体式AI能力。",
+          "hotness": 75,
+          "link": "https://analyticsindiamag.com/ai-news/south-korea-rolls-out-nationwide-agentic-ai-service-for-citizens",
+          "source": "Analytics India Magazine"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 3,
+          "title": "DeepSeek发布V4.1 Flash-1214：Agent能力全面提升，训练使用英伟达与华为芯片",
+          "summary": "DeepSeek推出V4.1 Flash-1214更新，强化长程复杂任务执行与Agent能力；报道称训练使用英伟达和华为芯片。（合并自 id 3、35）",
+          "hotness": 98,
+          "link": "https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips",
+          "source": "Bloomberg"
+        },
+        {
+          "id": 19,
+          "title": "快手可灵Kling 4.5 Preview发布：45秒直出、新增样片模式",
+          "summary": "可灵视频模型4.5 Preview面向会员开放体验，支持45秒直出与样片模式，并向部分企业客户和开发者开放API。",
+          "hotness": 96,
+          "link": "https://www.ithome.com/1/041/808.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 33,
+          "title": "字节发布3D生成大模型Seed3D 3.0：最高4K几何、8K纹理分辨率",
+          "summary": "字节新一代3D生成模型Seed3D 3.0在几何与纹理材质上更精细，支持最高4K几何分辨率和8K纹理分辨率。",
+          "hotness": 95,
+          "link": "https://www.ithome.com/1/041/766.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 10,
+          "title": "OpenAI Astra 6.3开局强劲，前代模型失利后重获动能",
+          "summary": "OpenAI新模型Astra 6.3发布后表现强劲，扭转前代模型失误带来的颓势。",
+          "hotness": 95,
+          "link": "https://www.bloomberg.com/news/articles/2026-12-14/openai-astra-6-3-off-to-strong-start-after-prior-model-s-stumble",
+          "source": "Bloomberg"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 17,
+          "title": "Stack Overflow CEO否认平台消亡，称已为AI打造专属编程社区",
+          "summary": "面对AI编程工具冲击，Stack Overflow CEO称平台并未消亡，并已推出面向AI的专属编程社区。",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/041/811.htm",
+          "source": "IT之家"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 9,
+          "title": "Anthropic CEO称当前无AI模型危险到不可发布，公司警告风险辩论被误解",
+          "summary": "Anthropic CEO Amodei表示当前没有模型危险到不能发布，公司同时警告软件与芯片领袖误解了AI风险辩论。（合并自 id 9、11、16）",
+          "hotness": 75,
+          "link": "https://qz.com/anthropic-amodei-no-model-too-dangerous-release-121426",
+          "source": "Quartz"
+        },
+        {
+          "id": 22,
+          "title": "欧盟放行法国未成年人社交媒体禁令，15岁以下用户将受限",
+          "summary": "欧盟委员会放行法国禁止15岁以下未成年人使用社交媒体的立法计划。",
+          "hotness": 60,
+          "link": "https://www.ithome.com/1/041/802.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 52,
+          "title": "人民日报：以文明交流互鉴推动人工智能全球治理",
+          "summary": "人民日报刊文呼吁通过文明交流互鉴推动人工智能全球治理。",
+          "hotness": 65,
+          "link": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196128.html",
+          "source": "人民日报"
+        },
+        {
+          "id": 61,
+          "title": "UNESCO探讨AI Agent作为“队友”的伦理设计",
+          "summary": "联合国教科文组织讨论AI智能体在职场中作为队友的伦理设计。",
+          "hotness": 60,
+          "link": "https://www.unesco.org/ethics-ai/en/articles/can-ai-agent-be-teammate-ethical-design-ai-enabled-workplaces",
+          "source": "UNESCO"
+        }
+      ]
+    }
+  }
+}
