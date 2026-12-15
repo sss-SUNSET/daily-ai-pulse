@@ -41,7 +41,7 @@
 4. **高可用容错与云地协同**
    - **自适应本地代理探测**：自动嗅探本地 Clash Verge / Clash / v2ray 常见端口（`7900`、`7897`、`7890`、`10809`、`10808`），可连通则启用代理，遇阻无缝切换直连，且每次重试前自动重新探测；
    - **云端双定时 + 防重跳过**：GitHub Actions 设定每天 **07:30** 主定时与 **09:37** 兜底定时，自动避开 `00:xx UTC` 零点排队高峰，并通过 `--skip-if-exists` 避免重复运行；
-   - **本地优先复用与 08:00 准点投递**：本地任务 07:30 启动后优先复用云端当日 JSON（`--prefer-remote`，07:50 仍未就绪则自动回退本地抓取兜底），并在 **08:00 准时**发出早报邮件；邮件重试与抓取/AI 总结解耦，不重复消耗大模型额度。
+   - **本地优先复用与 08:00:10 准点投递**：本地任务 07:30 启动后优先复用云端当日 JSON（`--prefer-remote`，07:50 仍未就绪则自动回退本地抓取兜底），并在 **08:00:10 准时**发出早报邮件；邮件重试与抓取/AI 总结解耦，不重复消耗大模型额度。
 5. **双端高质量呈现**
    - **双模式交互式 Web 看板**：同时支持 **GitHub Pages 静态托管**（云端每日自动同步，随时随地访问）与本地 Express 动态模式；支持日历按日归档、亮/暗色模式、实时全文搜索与四大板块分类筛选；
    - **精美早报邮件**：响应式 HTML 邮件模板，涵盖今日 3 大速览（Core Takeaways）、分类彩色标签与火焰热度指数。
@@ -73,7 +73,7 @@
 │  3. 云端 Pages (GitHub Actions)   │ │  4. 本地早报邮件 (Windows + SMTP) │
 │ • 07:30 主定时 + 09:37 兜底定时    │ │ • 07:30 启动，优先复用云端 JSON    │
 │ • 当日已生成则自动跳过不重跑       │ │ • 07:50 未拉到则本地自动兜底抓取   │
-│ • sync-static-data -> Vite Build  │ │ • 08:00 准点投递，SMTP 独立重试    │
+│ • sync-static-data -> Vite Build  │ │ • 08:00:10 准点投递，SMTP 独立重试 │
 │ • 自动发布静态站至 GitHub Pages    │ │ • cron.log 超 1MB 自动轮转         │
 └───────────────────────────────────┘ └───────────────────────────────────┘
 ```
@@ -125,7 +125,7 @@ periodic/
 ├── .env.example                # 环境变量范例文件
 ├── index.html                  # 前端 HTML 入口模板
 ├── package.json                # 项目依赖与运行脚本
-├── run-daily.bat               # 本地定时任务入口 (含日志轮转、--prefer-remote --send-at=08:00)
+├── run-daily.bat               # 本地定时任务入口 (含日志轮转、--prefer-remote --send-at=08:00:10)
 ├── schedule-task.ps1           # Windows 计划任务一键注册脚本 (每日 07:30)
 ├── server.js                   # Express 本地服务入口
 └── vite.config.js              # Vite 打包配置 (支持相对路径静态托管)
@@ -178,8 +178,8 @@ cp .env.example .env
   # 定时防重（当日有效 JSON 已存在则直接跳过）：
   node scripts/aggregate.js --no-email --once --require-llm --skip-if-exists
 
-  # 云端优先 + 准点发邮件（优先拉取云端当日 JSON，未命中则 07:50 本地兜底，08:00 准时发出）：
-  node scripts/aggregate.js --prefer-remote --send-at=08:00
+  # 云端优先 + 准点发邮件（优先拉取云端当日 JSON，未命中则 07:50 本地兜底，08:00:10 准时发出）：
+  node scripts/aggregate.js --prefer-remote --send-at=08:00:10
   ```
 
 ---
@@ -274,7 +274,7 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
 - **本地准点早报邮件（Windows 计划任务）**：
   - 启动脚本 [run-daily.bat](run-daily.bat) 会在运行前自动检查 `logs/cron.log`，超过 **1 MB** 时自动轮转为 `cron.log.bak`，然后执行：
     ```bat
-    node scripts/aggregate.js --prefer-remote --send-at=08:00
+    node scripts/aggregate.js --prefer-remote --send-at=08:00:10
     ```
   - 一键注册计划任务（以管理员身份运行 [schedule-task.ps1](schedule-task.ps1)）：
     ```powershell
@@ -283,7 +283,7 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
     该脚本会注册名为 `DailyAI-Pulse` 的计划任务，**每天 07:30 启动**：
     1. `07:30–07:50` 期间每 2 分钟尝试复用云端刚生成的当日 JSON（命中后跳过本地抓取与大模型调用，不产生本地未跟踪冲突文件）；
     2. 若至 `07:50` 云端仍未就绪，自动切回本地全量抓取与 AI 总结（最多 5 轮 × 5 分钟重试，每轮重探本地代理）；
-    3. 准备完成后等待至 **08:00 准时**投递早报邮件（若开机晚于 08:00 则准备好后立即发出），且 SMTP 失败只重试发信，不重复调用大模型。
+    3. 准备完成后等待至 **08:00:10 准时**投递早报邮件（若开机晚于 08:00:10 则准备好后立即发出），且 SMTP 失败只重试发信，不重复调用大模型。
 
 ---
 
@@ -368,7 +368,7 @@ RECEIVER_EMAIL=your_receive_email@outlook.com
 
 ### Q4: 如何修改每天早上的运行与发信时间？
 - **本地启动时间**：修改 [schedule-task.ps1](schedule-task.ps1#L22) 中的 `$Trigger = New-ScheduledTaskTrigger -Daily -At 7:30AM`，并以管理员身份重新运行脚本覆盖注册。
-- **准点发信时间**：修改 [run-daily.bat](run-daily.bat) 中的 `--send-at=08:00`（如改为 `--send-at=08:30`）。
+- **准点发信时间**：修改 [run-daily.bat](run-daily.bat) 中的 `--send-at=08:00:10`（支持 `HH:MM` 或 `HH:MM:SS`，如改为 `--send-at=08:30`）。
 - **云端定时时间**：修改 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml#L12-L16) 中的 `cron` 表达式（注意 GitHub Actions 使用 UTC 时间）。
 
 ---

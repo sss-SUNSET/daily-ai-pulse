@@ -1,6 +1,6 @@
 # DailyAI Pulse Scheduler Script
 # This script registers a daily Task Scheduler task in Windows to run at 7:30 AM
-# (prepares the daily AI report at 7:30 AM and sends the email punctually at 8:00 AM).
+# (prepares the daily AI report at 7:30 AM and sends the email punctually at 8:00:10 AM).
 
 $ScriptName = "DailyAI-Pulse"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -32,12 +32,12 @@ try {
         Unregister-ScheduledTask -TaskName $ScriptName -Confirm:$false
     }
     
-    Register-ScheduledTask -TaskName $ScriptName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Daily AI News Aggregator (prepares at 7:30 AM, sends email at 8:00 AM)"
+    Register-ScheduledTask -TaskName $ScriptName -Action $Action -Trigger $Trigger -Settings $Settings -Description "Daily AI News Aggregator (prepares at 7:30 AM, sends email at 8:00:10 AM)"
     
     Write-Host ""
     Write-Host "==========================================================" -ForegroundColor Green
     Write-Host "SUCCESS: DailyAI-Pulse has been registered in Task Scheduler!" -ForegroundColor Green
-    Write-Host "It is scheduled to prepare every day at 7:30 AM and send email at 8:00 AM." -ForegroundColor Green
+    Write-Host "It is scheduled to prepare every day at 7:30 AM and send email at 8:00:10 AM." -ForegroundColor Green
     Write-Host "==========================================================" -ForegroundColor Green
 }
 catch {

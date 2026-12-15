@@ -1,0 +1,205 @@
+{
+  "overview": [
+    "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate，延迟大幅降低并新增 2000+ 预设语音，多模态实时交互能力升级。",
+    "阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型，支持智能体执行任务时持续对话，语音 Agent 交互再进一步。",
+    "Anthropic 以安全为由推迟下一代 Claude 前沿模型至明年 1 月，并暂停广泛发布，引发对前沿模型发布节奏与安全审查的关注。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 26,
+          "title": "OpenAI 向全球更多用户开放 Dots 智能体，并联合英国零售商上线",
+          "summary": "Dots 现已面向全球 ChatGPT Plus 开放，并扩展至企业版与欧洲用户，ChatGPT 移动端将新增入口；英国上线还与 Tesco、John Lewis 等零售伙伴合作。",
+          "hotness": 95,
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 25,
+          "title": "OpenAI 与 Salesforce 扩大合作，将销售营销工作流接入 ChatGPT 与 Dots",
+          "summary": "双方扩大合作，把 Salesforce 的销售、营销和客服工作流带入 ChatGPT 及 Dots，推动企业级 AI 助手深入业务系统。",
+          "hotness": 88,
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 27,
+          "title": "OpenAI 与 AWS 扩大合作，强化企业级 AI 与网络安全能力",
+          "summary": "双方在 re:Invent 期间宣布扩大合作，帮助企业在 AWS 环境中更安全地部署 OpenAI 能力与相关服务。",
+          "hotness": 86,
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 32,
+          "title": "谷歌拟斥资 170 亿美元在佐治亚州新建数据中心园区",
+          "summary": "Alphabet 旗下谷歌宣布计划投资 170 亿美元加码 AI 算力基建，进一步扩张数据中心与云基础设施版图。",
+          "hotness": 85,
+          "link": "https://www.ithome.com/1/036/062.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 28,
+          "title": "谷歌酝酿重塑搜索业务，定位升级为“个人知识 AI 管家”",
+          "summary": "内部路线图显示谷歌拟将搜索升级为更懂用户、可代办事务的个人知识 AI 管家，强化个性化与 Agent 能力。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/036/070.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 1,
+          "title": "Meta 推出 Agentic AI 工具 Muse，验证其重注 AI 基础设施",
+          "summary": "Meta 发布智能体式 AI 工具 Muse，被视为其大规模 AI 基础设施投入开始转化为产品能力的重要信号。",
+          "hotness": 78,
+          "link": "https://finance.yahoo.com/technology/ai/articles/launch-agentic-ai-tool-muse-153720300.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "id": 57,
+          "title": "受美国新规影响，中国三大科技巨头拟重塑 2027 年算力预算",
+          "summary": "路透称中国三大科技巨头正调整 2027 年算力预算，以应对美国新规带来的芯片与算力供应链不确定性。",
+          "hotness": 80,
+          "link": "https://www.voachinese.com/a/tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-20261202/8230407.html",
+          "source": "美国之音"
+        },
+        {
+          "id": 55,
+          "title": "英伟达算力芯片长期合约面临价格回落压力",
+          "summary": "市场关注英伟达算力芯片长期合约价格可能回落，反映 AI 算力供需与定价预期正在发生变化。",
+          "hotness": 70,
+          "link": "https://www.stcn.com/article/detail/4362458.html",
+          "source": "证券时报网"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 6,
+          "title": "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate",
+          "summary": "两款新模型大幅降低延迟，并新增 2000+ 预设语音，强化实时多模态对话与翻译体验。",
+          "hotness": 99,
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "source": "blog.google"
+        },
+        {
+          "id": 4,
+          "title": "阿里 Qwen 发布 Qwen-Audio-3.1-Live 全双工语音模型",
+          "summary": "该模型支持在智能体执行任务时持续对话，面向实时语音交互与语音 Agent 场景，全双工能力成为亮点。",
+          "hotness": 97,
+          "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+          "source": "MarkTechPost"
+        },
+        {
+          "id": 7,
+          "title": "Anthropic 以安全为由推迟下一代 Claude 前沿模型",
+          "summary": "Anthropic 将新一代 Claude 前沿模型发布推迟至明年 1 月，并暂停广泛发布，强调安全评估优先于发布节奏。",
+          "hotness": 96,
+          "link": "https://wng.org/sift/anthropic-pauses-release-of-new-advanced-ai-models-ceo-says-1796155176",
+          "source": "WORLD News Group"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 54,
+          "title": "DeepSeek 开源昇腾推理代码，国产算力生态再获催化",
+          "summary": "DeepSeek 开源昇腾推理代码，配合超节点集采持续落地，推动国产算力与大模型推理生态加速适配。",
+          "hotness": 92,
+          "link": "https://www.cls.cn/detail/2550739",
+          "source": "财联社"
+        },
+        {
+          "id": 46,
+          "title": "Anthropic 与亚马逊推出 Claude Managed Agents",
+          "summary": "Amazon Bedrock 联合 Anthropic 推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/036/008.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 11,
+          "title": "Mistral 发布首个开源多模态嵌入模型",
+          "summary": "该开源多模态嵌入模型性能可对标参数量约六倍的系统，为多模态检索与 Agent 工具链提供新基座。",
+          "hotness": 88,
+          "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+          "source": "The Decoder"
+        },
+        {
+          "id": 19,
+          "title": "亚马逊发布开源权重模型 Amazon Ergo",
+          "summary": "Amazon Ergo 主打快速、低成本与开放权重，被视为亚马逊加码开源模型生态、应对 OpenAI 与中国模型竞争的动作。",
+          "hotness": 86,
+          "link": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "About Amazon"
+        },
+        {
+          "id": 10,
+          "title": "Google DeepMind 发布开源模型 CellGemma",
+          "summary": "CellGemma 用于预测细胞对药物的反应，面向癌症研究等生物医学场景，体现开源模型在科学发现中的应用。",
+          "hotness": 84,
+          "link": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+          "source": "MarkTechPost"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 39,
+          "title": "欧盟 AI 脱衣禁令正式生效，违规最高罚款 3500 万欧元或年营业额 7%",
+          "summary": "欧盟《人工智能法案》针对 AI 脱衣应用的禁令开始施行，显示监管对深度伪造与人格侵害类应用持续收紧。",
+          "hotness": 90,
+          "link": "https://www.ithome.com/1/036/046.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 42,
+          "title": "我国拟制定人形机器人伦理设计要求国家标准",
+          "summary": "工信部公示相关标准计划，拟要求开机持续提示机器人身份、限制过度情感陪伴等，规范人形机器人与人类互动边界。",
+          "hotness": 86,
+          "link": "https://www.ithome.com/1/036/037.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 8,
+          "title": "AI 网络安全能力引关注：OpenAI 模型通过英国最严测试，Anthropic 模型暴露加密弱点",
+          "summary": "OpenAI 模型通过英国高难度网络安全测试，Anthropic 模型则被发现可暴露加密弱点，AI 攻防双刃剑效应引发讨论。",
+          "hotness": 82,
+          "link": "https://uk.finance.yahoo.com/news/openai-models-crack-hardest-uk-131954323.html",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "id": 36,
+          "title": "Perplexity 成功抵御 AI 驱动的网络攻击并披露攻击细节",
+          "summary": "Perplexity 复盘称抵御了一场持续性的 AI 加持网络攻击，并摸清攻击者运作细节，凸显 AI 产品面临的新型安全威胁。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/036/056.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 38,
+          "title": "男子与 Claude 聊天时扬言炸毁 Anthropic 总部，FBI 通知韩国警方出动",
+          "summary": "韩国警方因一名男子在与 Claude 对话中发出炸弹威胁而出动，事件引发对 AI 对话内容预警与跨國执法协作的讨论。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/036/048.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 0,
+          "title": "Kimi 前工程师唐飞虎因争议言论离职并转投 Anthropic",
+          "summary": "唐飞虎因争议言论从 Kimi 离职并加入 Anthropic，引发社区对 AI 从业者公开表达与职业伦理的讨论。",
+          "hotness": 58,
+          "link": "https://www.zaobao.com.sg/news/china/story20261202-10093809",
+          "source": "联合早报"
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { getActiveProxyUrl, setupProxy } from './proxy.js';
+import { parseBeijingTargetTime } from './time.js';
 
 const DEFAULT_REMOTE_BASES = [
   'https://raw.githubusercontent.com/sss-SUNSET/daily-ai-pulse/master/data',
@@ -66,16 +67,9 @@ export async function fetchRemoteDailyData(dateStr) {
  * Compute deadline timestamp (sendAt - bufferMinutes in Asia/Shanghai) for waiting on cloud JSON
  */
 function getRemoteCutoffMs(dateStr, sendAt, bufferMinutes) {
-  const match = /^(\d{1,2}):(\d{2})$/.exec(String(sendAt || '').trim());
-  if (!match) return 0;
-  const hour = parseInt(match[1], 10);
-  const minute = parseInt(match[2], 10);
-  if (hour < 0 || hour > 23 || minute < 0 || minute > 59) return 0;
-
-  const hh = String(hour).padStart(2, '0');
-  const mm = String(minute).padStart(2, '0');
-  const sendTargetMs = new Date(`${dateStr}T${hh}:${mm}:00+08:00`).getTime();
-  return sendTargetMs - bufferMinutes * 60 * 1000;
+  const parsed = parseBeijingTargetTime(dateStr, sendAt);
+  if (parsed.error) return 0;
+  return parsed.targetMs - bufferMinutes * 60 * 1000;
 }
 
 /**
