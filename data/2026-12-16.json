@@ -1,0 +1,221 @@
+{
+  "overview": [
+    "OpenAI 最新 Astra 模型（报道称 GPT-6.3 Astra）开局强劲并催化人形机器人/具身智能行情，成为今日最热模型事件。",
+    "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能，支持多任务并行和后台持续工作，AI Agent 竞争升级。",
+    "DeepSeek 新模型 V4.1-Flash-1214 采用英伟达与华为芯片，或推动中国 AI 实验室更多采用国产算力。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            9,
+            35
+          ],
+          "title": "谷歌免费开放 Gemini Live 高级 AI 智能体功能",
+          "summary": "谷歌面向全球 Android/iOS 免费用户开放 Gemini Live 高级智能体，支持多任务并行，结束对话后仍可在后台持续工作，直接对标 OpenAI。",
+          "hotness": 98,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": [
+            2,
+            14
+          ],
+          "title": "Anthropic 因锁定期担忧与 OpenAI 新模型竞争股价承压",
+          "summary": "市场担忧锁定期解禁压力，同时 OpenAI 新模型表现强劲，Anthropic 股价承压。",
+          "hotness": 80,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": 36,
+          "title": "甲骨文提前交付 OpenAI 得州超级数据中心",
+          "summary": "甲骨文称位于得州的 OpenAI 超级数据中心提前交付，并预计 2028 财年下半年现金流转正。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/042/490.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": [
+            24,
+            32
+          ],
+          "title": "OpenAI：企业 AI 使用量翻倍，2027 年将迎智能体企业元年",
+          "summary": "OpenAI 称企业 AI 使用在 2026 年翻倍以上、Agent 扩散至多行业，并判断 2027 年企业将围绕人与 AI 智能体重设工作流。",
+          "hotness": 82,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": 30,
+          "title": "谷歌发布《AI 与经济图谱 2.0》：分析 6000 万次 AI 交互",
+          "summary": "报告称年轻人引领全球 AI 普及，AI 已渗透多数职业。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/042/513.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": [
+            49,
+            50,
+            51,
+            53,
+            59,
+            61,
+            64
+          ],
+          "title": "国产高端算力密集上新：海光“深算四号”、超节点与 GPU 旗舰亮相",
+          "summary": "海光发布“深算四号”并强调训练能力、生态与安全缺一不可；超节点全系列和国产 GPU 旗舰密集发布，瞄准 2027 算力窗口。",
+          "hotness": 85,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": 16,
+          "title": "马斯克 Terafab 考虑 400 亿美元 ASML 订单，Intel 待命",
+          "summary": "Terafab 权衡巨额 ASML 设备订单，Intel 可能作为备选，反映 AI 芯片制造产能竞赛。",
+          "hotness": 78,
+          "link": "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/",
+          "source": "Wccftech"
+        },
+        {
+          "id": 17,
+          "title": "Google Cloud 与 Salesforce 推出 Geminiforce 销售 AI 工具",
+          "summary": "双方推出 Geminiforce，让销售人员在单一应用内完成准备、推介与跟进。",
+          "hotness": 75,
+          "link": "https://cxotoday.com/media-coverage/google-cloud-and-salesforce-launch-geminiforce-so-sellers-can-prep-pitch-and-follow-up-without-switching-apps/",
+          "source": "CXOToday.com"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            15,
+            62
+          ],
+          "title": "OpenAI 最新 Astra 模型开局强劲，并催化具身智能行情",
+          "summary": "OpenAI 最新 Astra 模型（报道称 GPT-6.3 Astra）获得强劲开局，并带动人形机器人/具身智能板块关注升温。",
+          "hotness": 98,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": [
+            1,
+            5
+          ],
+          "title": "DeepSeek 新模型 V4.1-Flash-1214 采用英伟达与华为芯片",
+          "summary": "DeepSeek 新模型同时使用英伟达与华为芯片，报道称这可能鼓励中国 AI 实验室更多采用国产算力。",
+          "hotness": 96,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": 6,
+          "title": "OpenAI 发布模型生成的比尔猜想证明",
+          "summary": "OpenAI 发布由模型生成的比尔猜想证明，展示 AI 在数学推理与自动定理证明上的突破。",
+          "hotness": 94,
+          "link": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+          "source": "Unite.AI"
+        },
+        {
+          "id": 8,
+          "title": "谷歌筹备 Lyria 4 音乐模型与 Gemini Decision 2",
+          "summary": "谷歌正在准备 Lyria 4 音乐生成模型和 Gemini Decision 2，继续扩展多模态与决策模型产品线。",
+          "hotness": 92,
+          "link": "https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2/",
+          "source": "TestingCatalog AI News"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 26,
+          "title": "OpenAI 发布 Skydive：ChatGPT 可实时查看并操作 Mac",
+          "summary": "Skydive 支持文字或语音指令，让 ChatGPT 实时查看并操作 Mac，强化桌面端 AI Agent 能力。",
+          "hotness": 96,
+          "link": "https://openai.com/index/meet-skydive",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": [
+            11,
+            13,
+            23
+          ],
+          "title": "Anthropic 为 Claude 推出自动模型路由、工作流指导与后台任务",
+          "summary": "Claude Auto Router 可按任务自动选择 Haiku/Sonnet/Opus，Claude connections 同步新增工作流指导与后台任务，提升企业 Agent 使用体验。",
+          "hotness": 88,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            7,
+            21
+          ],
+          "title": "Anthropic CEO：当前没有模型危险到不能发布，Model 7 对齐风险引讨论",
+          "summary": "Anthropic CEO 称现有模型均未达到不可发布危险级别；同时业内围绕 Model 7 的对齐风险与安全边界展开讨论。",
+          "hotness": 78,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": [
+            27,
+            28
+          ],
+          "title": "OpenAI 连发 AI 治理文章：人类监督与风险保险定价",
+          "summary": "OpenAI 阐述如何让 AI 研究处于人类方向，并探讨保险公司用独立评估为 AI 风险定价。",
+          "hotness": 78,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "id": 33,
+          "title": "《我爱我家》AI 续集因侵权下架，作者致歉并删除",
+          "summary": "网友用 AI 制作经典情景喜剧续集，著作权方介入后内容下架，作者称出于喜爱与怀念并已第一时间删除。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/042/494.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 52,
+          "title": "联合国呼吁建立包容性人工智能治理机制",
+          "summary": "全球互联网论坛在内罗毕召开，联合国强调应建立包容性 AI 治理机制，避免治理鸿沟。",
+          "hotness": 72,
+          "link": "https://news.un.org/zh/story/2026/12/1143362",
+          "source": "UN News"
+        },
+        {
+          "id": 55,
+          "title": "市场监管总局：围绕 AI、具身智能、量子科技研究评价体系",
+          "summary": "市场监管总局提出在 AI、具身智能、量子科技等领域研究评价体系，为产业规范发展提供标准支撑。",
+          "hotness": 70,
+          "link": "https://m.21jingji.com/article/20261215/herald/099d1f35c66d371d90cbb0292b32e88e.html",
+          "source": "21财经"
+        },
+        {
+          "id": 63,
+          "title": "中央经济工作会议首谈“AI 与就业”：AI 应赋能人而非替代人",
+          "summary": "会议首次讨论人工智能与就业关系，明确 AI 应赋能人而不是替代人，政策取向受关注。",
+          "hotness": 80,
+          "link": "https://news.sina.com.cn/sx/2026-12-15/detail-inkefhin7367651.shtml",
+          "source": "新浪新闻_手机新浪网"
+        },
+        {
+          "id": 0,
+          "title": "Anthropic 发布经济指数报告《Undercurrents》",
+          "summary": "报告追踪 AI 使用与经济影响的最新变化，为评估 AI 对劳动和产业结构的冲击提供数据。",
+          "hotness": 68,
+          "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source": "Anthropic"
+        }
+      ]
+    }
+  }
+}
