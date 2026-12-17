@@ -1,0 +1,285 @@
+{
+  "overview": [
+    "OpenAI发布Skydive电脑操作AI工具，可实时看屏幕、听指令并操控电脑与机器人，社区已出现开源逆向版本，实测与微信Mac版存在兼容性问题。",
+    "Google推出首个专用前沿网络安全模型Gemini Titanium，仅限受审核防御者使用，同时面临FTC 10亿美元和解与多州AI安全诉讼。",
+    "腾讯混元发布Hy Image 3.5专业图像生成模型，MiniMax新模型引发估值重估、股价大涨130%，国内多模态模型竞争升温。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 38,
+          "title": "OpenAI发布Skydive电脑操作AI工具，可实时操控电脑与机器人",
+          "summary": "OpenAI推出电脑交互AI工具Skydive，能实时看屏幕、听指令并操作电脑及宇树机器人；社区已出现开源逆向版本，实测与微信Mac版存在强制登出等兼容性问题。",
+          "hotness": 95,
+          "link": "https://www.ithome.com/1/043/240.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 47,
+          "title": "Anthropic联合Arm开发模型硬件标准，让AI智能体操控物理设备",
+          "summary": "双方合作制定软件标准，旨在让Claude等AI智能体安全操控物理设备。",
+          "hotness": 88,
+          "link": "https://www.ithome.com/1/043/217.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 4,
+          "title": "Google同意10亿美元FTC和解，为学校提供无AI搜索",
+          "summary": "Google与FTC达成10亿美元和解，承诺为学校提供无AI搜索选项，以解决儿童隐私与AI搜索争议。",
+          "hotness": 82,
+          "link": "https://newscord.org/article/google-agrees-to-1-billion-ftc-settlement-lets-schools-disable-search-ai--Story_20261216_Googlewillletschoolsfdd8f768",
+          "source": "NewsCord"
+        },
+        {
+          "id": 32,
+          "title": "DeepSeek投资具身智能公司理格万物，创始人俞涛为95后",
+          "summary": "理格万物发生工商变更，新增DeepSeek、红杉中国等投资，专注具身智能方向。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/043/295.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 64,
+          "title": "字节大模型ARR超500亿，视频生成仅占1.4%推理量",
+          "summary": "字节大模型年度经常性收入超500亿元，但视频生成推理量占比仅1.4%，文本仍为主力。",
+          "hotness": 80,
+          "link": "http://news.10jqka.com.cn/20261217/c682965831.shtml",
+          "source": "同花顺财经"
+        },
+        {
+          "id": 37,
+          "title": "前思科CEO钱伯斯警告：未来五年内半数AI企业恐倒下",
+          "summary": "钱伯斯认为AI热潮将淘汰大量企业，投资者需警惕行业泡沫。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/043/246.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 44,
+          "title": "Meta拟限制员工AI Token月用量，控制内部开支",
+          "summary": "The Information报道Meta计划从明年1月起限制全员AI Token月用量，以控制烧钱。",
+          "hotness": 76,
+          "link": "https://www.ithome.com/1/043/228.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 34,
+          "title": "传SpaceX与博通合作开发自研AI芯片，马斯克否认",
+          "summary": "路透社称SpaceX与博通合作开发AI芯片，马斯克在X上否认该报道。",
+          "hotness": 74,
+          "link": "https://www.ithome.com/1/043/290.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 26,
+          "title": "Deutsche Telekom用OpenAI模型和Codex构建实时AI",
+          "summary": "德国电信利用OpenAI模型与Codex打造实时AI客服与连接体验。",
+          "hotness": 75,
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 27,
+          "title": "Brex测试OpenAI Daybreak加速安全审查",
+          "summary": "Brex在应用安全中使用Daybreak，提升安全审查效率。",
+          "hotness": 72,
+          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "source": "OpenAI Blog"
+        },
+        {
+          "id": 25,
+          "title": "NetBox Labs完成8500万美元C轮融资",
+          "summary": "网络基础设施自动化公司NetBox Labs获C轮融资，加速AI时代网络管理。",
+          "hotness": 70,
+          "link": "https://digg.com/tech/m6t4boy1",
+          "source": "Digg"
+        },
+        {
+          "id": 35,
+          "title": "谷歌为Gemini Notebook推出沉浸式音频概览，可添加音乐音效",
+          "summary": "Gemini Notebook新增沉浸式音频概览，支持自定义讲述者与背景音乐音效。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/043/276.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 50,
+          "title": "广州着力完善“基础层—技术层—应用层”人工智能产业链",
+          "summary": "广州市政府推动AI全产业链布局，覆盖基础层、技术层与应用层。",
+          "hotness": 68,
+          "link": "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11157247.html",
+          "source": "广州市人民政府"
+        },
+        {
+          "id": 51,
+          "title": "产业共探重构终端底层计算架构，推动智能体规模化落地",
+          "summary": "新华网报道行业探索终端底层架构重构，以支撑AI智能体规模落地。",
+          "hotness": 66,
+          "link": "http://www.news.cn/tech/20260729/a96f6153046d4466a3299c87f8bd67eb/c.html",
+          "source": "新华网"
+        },
+        {
+          "id": 58,
+          "title": "圆桌讨论：2030年全国算力将“吃”掉8个三峡大坝电量",
+          "summary": "专家探讨算力爆发下的电力供给与成本核算问题。",
+          "hotness": 72,
+          "link": "https://www.thepaper.cn/newsDetail_forward_34715063",
+          "source": "ThePaper.cn"
+        },
+        {
+          "id": 63,
+          "title": "群核科技董事长黄晓煌：具身智能大脑冷是技术路线之争，行业没有寒冬",
+          "summary": "黄晓煌认为具身智能遇冷是技术路线争论，并非行业寒冬。",
+          "hotness": 64,
+          "link": "http://stock.stockstar.com/IG2026121700006145.shtml",
+          "source": "证券之星"
+        },
+        {
+          "id": 55,
+          "title": "2026具身智能黑客松挑战赛闭幕，前沿项目有望转化落地",
+          "summary": "赛事推动具身智能前沿项目从比赛走向产业落地。",
+          "hotness": 65,
+          "link": "https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkeieyp1902295.shtml",
+          "source": "新浪财经"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 3,
+          "title": "Google发布Gemini Titanium网络安全前沿模型，仅限受审核防御者使用",
+          "summary": "谷歌推出首个专用前沿网络安全模型Gemini Titanium，帮助防御者发现漏洞，但访问权限严格限定于受审核合作伙伴。",
+          "hotness": 94,
+          "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+          "source": "CNBC"
+        },
+        {
+          "id": 31,
+          "title": "腾讯混元发布Hy Image 3.5，定位支持Agentic创作的专业图像生成模型",
+          "summary": "混元图像3.5支持Agentic创作，提升专业图像生成与编辑能力。",
+          "hotness": 93,
+          "link": "https://www.ithome.com/1/043/296.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 8,
+          "title": "MiniMax新模型引发估值重估，股价大涨130%",
+          "summary": "MiniMax新模型发布后市场重新评估其价值，股价飙升130%。",
+          "hotness": 92,
+          "link": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally",
+          "source": "Bloomberg.com"
+        },
+        {
+          "id": 19,
+          "title": "Google推出Gemini Live Duplex 1和Gemini Live 1",
+          "summary": "谷歌发布新一代实时语音交互模型Gemini Live Duplex 1与Gemini Live 1。",
+          "hotness": 86,
+          "link": "https://meteoraweb.com/en/news/gemini-live-duplex-1-and-gemini-live-1-google-launches-full-duplex-voice-models",
+          "source": "Meteora Web"
+        },
+        {
+          "id": 24,
+          "title": "Google发布Lyria 4音乐模型，支持分轨编辑与5分钟歌曲生成",
+          "summary": "Lyria 4可生成最长5分钟歌曲，并支持分轨编辑。",
+          "hotness": 84,
+          "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+          "source": "MarkTechPost"
+        },
+        {
+          "id": 28,
+          "title": "OpenAI用GPT-6 Cyber和动态怪异机器编程评估NGINX",
+          "summary": "OpenAI展示利用GPT-6 Cyber进行NGINX安全漏洞评估的新方法。",
+          "hotness": 80,
+          "link": "https://openai.com/index/dynamic-weird-machine-programming",
+          "source": "OpenAI Blog"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 48,
+          "title": "浙大博士JEPA尚未发布，开源社区已出现2个复现版本",
+          "summary": "JEPA原版还未公开，民间已开源两个复现版本，引发社区热议。",
+          "hotness": 79,
+          "link": "https://www.ithome.com/1/043/216.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 10,
+          "title": "Gemini API预览聊天中规则变更且不烧缓存",
+          "summary": "Gemini API新增预览功能，允许在对话中动态调整规则而不清除缓存。",
+          "hotness": 78,
+          "link": "https://digg.com/ai/wth8jhyc",
+          "source": "Digg"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 13,
+          "title": "美国4州起诉AI公司，要求高风险模型发布前采取安全措施",
+          "summary": "四州联合起诉AI企业，要求发布“高风险”模型前实施安全评估与防护措施。",
+          "hotness": 85,
+          "link": "https://wtop.com/national/2026/12/four-states-sue-ai-companies-as-they-seek-additional-safety-measures-before-the-release-of-high-risk-technology/",
+          "source": "WTOP News"
+        },
+        {
+          "id": 33,
+          "title": "Anthropic联合创始人预警：明年AI进化速度将暴涨10倍，马斯克点赞",
+          "summary": "Anthropic联合创始人称AI进化速度将加速10倍，马斯克转发表示认同。",
+          "hotness": 85,
+          "link": "https://www.ithome.com/1/043/294.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 52,
+          "title": "联合国人权高专：必须加强AI监管，确保人权和人类控制",
+          "summary": "联合国人权事务高级专员呼吁全球加强AI监管，保障人权与人类控制权。",
+          "hotness": 75,
+          "link": "https://news.un.org/zh/story/2026/12/1143372",
+          "source": "UN News"
+        },
+        {
+          "id": 61,
+          "title": "世界经济论坛提出维护人工智能伦理的五项核心原则",
+          "summary": "WEF发布五项AI伦理核心原则，强调责任、透明与人类监督。",
+          "hotness": 70,
+          "link": "https://cn.weforum.org/stories/emerging-technologies/keep-calm-and-make-ai-ethical",
+          "source": "World Economic Forum"
+        },
+        {
+          "id": 41,
+          "title": "全球最大开放数字图书馆搜索引擎安娜档案馆或永久关闭",
+          "summary": "安娜档案馆宣布可能因执法行动永久关闭，引发版权与开放获取争议。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/043/234.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": 12,
+          "title": "METR发布前沿风险报告（2026年2-3月）",
+          "summary": "报告评估前沿AI模型的风险与安全趋势，为政策讨论提供参考。",
+          "hotness": 75,
+          "link": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+          "source": "METR"
+        },
+        {
+          "id": 53,
+          "title": "丁晓东：明晰软件及人工智能系统侵权责任认定规则",
+          "summary": "学者呼吁明确AI系统侵权责任认定规则，完善法律框架。",
+          "hotness": 65,
+          "link": "https://news.ruc.edu.cn/2133366128554274817.html",
+          "source": "人大新闻网"
+        }
+      ]
+    }
+  }
+}
