@@ -1,0 +1,272 @@
+{
+  "overview": [
+    "Google 发布 Gemini Titanium 网络安全专用模型，瞄准 AI 攻防与自动化渗透测试，模型能力竞争向垂直安全场景延伸。",
+    "国内核心模型密集更新：DeepSeek 语音聊天功能上线、智谱 GLM-5.2 代码大模型发布，多模态与代码能力继续加速。",
+    "Meta 推出 Muse Realtime Voice 实时语音对语音模型，支持中文且定价低至每小时 1.41 美元，实时语音交互进入价格与体验竞争。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            0,
+            11,
+            40,
+            48
+          ],
+          "title": "OpenAI 智能音箱等硬件产品推迟至明年 3 月后，或依赖中国供应链",
+          "summary": "因开发延期和供应链问题，OpenAI 智能音箱发布推迟至明年 3 月后；新细节显示其硬件计划涉及更多软件与供应链安排。",
+          "hotness": 90,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            17
+          ],
+          "title": "英伟达据报暂停向中国出货已获出口许可的 AI 芯片",
+          "summary": "多方报道称英伟达暂停部分已获出口许可的 AI 芯片对华发货，政策与供应链不确定性加剧。",
+          "hotness": 90,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            36,
+            64
+          ],
+          "title": "英伟达提出 GPU 每小时约 5 美元分成新商业模式，功率半导体先涨价",
+          "summary": "英伟达向云服务商提出按每块 GPU 每小时约 5 美元收取租金的新方案；同时功率半导体已先涨价。",
+          "hotness": 88,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            42
+          ],
+          "title": "英伟达近 130 亿美元收购 Hugging Face，承诺维持中立",
+          "summary": "面对外界疑虑，英伟达承诺收购后维持 Hugging Face 中立性，开源生态格局受关注。",
+          "hotness": 93,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            2,
+            13
+          ],
+          "title": "Anthropic 与 Arm 共同推进 AI Agent 模型硬件标准",
+          "summary": "Anthropic 将 Arm 列为其 Model Hardware Standard 的主要共同开发者，面向 AI Agent 定义硬件标准。",
+          "hotness": 85,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            14
+          ],
+          "title": "Meta 计划 2027 年推出 Muse AI 助手企业版",
+          "summary": "Meta 计划在 2027 年推出面向企业的 Muse 商业版本，加速 AI 助手商业化。",
+          "hotness": 80,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            33
+          ],
+          "title": "工信部等九部门印发人形机器人产业标准体系建设指南",
+          "summary": "指南提出到 2028 年建成系统的人形机器人产业标准体系，推动产业规范化。",
+          "hotness": 78,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            46,
+            47,
+            62
+          ],
+          "title": "国产算力政策与产业讨论升温：绿色算力、超节点与 HBM 瓶颈受关注",
+          "summary": "人民日报等聚焦国产算力支撑 AI 下一程，业内讨论超节点竞速及训练订单兑现受 HBM 限制。",
+          "hotness": 75,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            52
+          ],
+          "title": "寒武纪回应 AI 算力话题：推进智能芯片优化与先进封装布局",
+          "summary": "寒武纪称将围绕大模型优化智能芯片并布局先进封装，回应国产算力需求。",
+          "hotness": 72,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            4,
+            5,
+            7,
+            22,
+            23
+          ],
+          "title": "Google 发布 Gemini Titanium 网络安全专用模型",
+          "summary": "Google 推出面向高级网络安全运营与渗透测试的 Gemini Titanium 模型，可应对 AI 驱动的网络攻击，同时引发攻防能力双刃剑讨论。",
+          "hotness": 96,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            1,
+            15,
+            21
+          ],
+          "title": "Mistral AI 发布 Mistral 5 Nano 与 Flash 模型",
+          "summary": "Mistral 推出 Nano/Flash 两款轻量模型，主打端侧与低延迟推理；社区已开始与 Gemma 4、LFM2.5 等做对比。",
+          "hotness": 92,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            10,
+            16,
+            26
+          ],
+          "title": "Meta 发布 Muse Realtime Voice 实时语音对语音模型",
+          "summary": "Meta 推出 Muse Realtime Voice，支持中文、实时语音交互，定价每小时 1.41 美元，向开发者开放。",
+          "hotness": 95,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            44
+          ],
+          "title": "DeepSeek 语音聊天功能上线",
+          "summary": "DeepSeek 上线语音聊天功能，核心大模型产品向语音多模态交互扩展。",
+          "hotness": 97,
+          "link": "https://www.ithome.com/1/043/803.htm",
+          "source": "IT之家"
+        },
+        {
+          "id": [
+            57
+          ],
+          "title": "智谱 GLM-5.2 代码大模型发布",
+          "summary": "智谱发布 GLM-5.2 代码大模型，官方称在代码生成与工程任务上具备核心优势，并给出技术解析。",
+          "hotness": 96,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            20
+          ],
+          "title": "谷歌新语音模型支持“边听边说”",
+          "summary": "谷歌展示新一代语音模型，可在输出语音的同时持续监听，提升实时对话打断与自然度。",
+          "hotness": 88,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            38
+          ],
+          "title": "OpenAI Skydive 安卓端演示：0.1 秒响应并视觉识别菜单",
+          "summary": "开发者展示 OpenAI Skydive 安卓端能力，约 0.1 秒理解语音指令，并可看菜单找最便宜拉面。",
+          "hotness": 86,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            9
+          ],
+          "title": "Perplexity 推出面向工程师的多模型编码 Agent",
+          "summary": "Perplexity 发布多模型编码 Agent，可调用多个模型辅助工程开发，加入 AI 编程工具竞争。",
+          "hotness": 90,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            3
+          ],
+          "title": "马斯克与 SpaceX 因 Grok 建议被诉",
+          "summary": "诉讼称 Grok 的不当建议使一名男子陷入赌博债务并自杀，AI 建议责任与平台义务再受审视。",
+          "hotness": 80,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            18,
+            19
+          ],
+          "title": "OpenAI 新模型展示侧信道与密码分析能力，安全界担忧滥用",
+          "summary": "报道称该模型可通过拇指动作推断手机密码，另有研究者用其发现加密裂缝，凸显能力滥用风险。",
+          "hotness": 87,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            39,
+            43
+          ],
+          "title": "谷歌儿童隐私与 Gemini 推广争议：10 亿美元和解、允许关闭学生 AI 搜索",
+          "summary": "内部文件显示谷歌曾激进向儿童推广 Gemini；同时因儿童隐私违规支付 10 亿美元和解，并允许学校和家长关闭学生 AI 搜索。",
+          "hotness": 84,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            12
+          ],
+          "title": "Anthropic AI 监管议程被批威胁竞争与言论",
+          "summary": "评论批评 Anthropic 推动的监管议程可能抬高竞争门槛并限制言论。",
+          "hotness": 72,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            51
+          ],
+          "title": "联合国聚焦 AI 安全，三大科技巨头发声",
+          "summary": "三大科技巨头在联合国讨论 AI 安全治理，呼吁加强国际协调。",
+          "hotness": 78,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            29
+          ],
+          "title": "教育部强调考研严防利用 AI 大模型作弊",
+          "summary": "2027 考研首日前，教育部要求诚信考试并严防 AI 大模型作弊。",
+          "hotness": 76,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            27
+          ],
+          "title": "工信部部署 AI 赋能反诈治理",
+          "summary": "工信部要求加强电话卡入网风控、终端反诈防护，并加快推进 AI 赋能反诈治理。",
+          "hotness": 74,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        },
+        {
+          "id": [
+            58
+          ],
+          "title": "具身智能安全挑战：物理世界没有撤回键",
+          "summary": "文章讨论具身智能在物理操作中的不可逆风险，安全对齐与应急机制成前沿挑战。",
+          "hotness": 72,
+          "link": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/"
+        }
+      ]
+    }
+  }
+}
