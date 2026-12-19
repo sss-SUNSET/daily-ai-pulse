@@ -1,0 +1,279 @@
+{
+  "overview": [
+    "OpenAI发布GPT-Live-1.2，支持全双工视频，可同时听、说、看，已上线ChatGPT与API。",
+    "Google推出Gemini Helium，性能追平Claude Opus 5.5而成本约三分之一，主打低成本编码。",
+    "Meta开放Muse Realtime Voice语音模型给开发者，实时语音交互能力进一步开放。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            32
+          ],
+          "title": "文远知行启动右舵版Robotaxi量产，首批面向新加坡及中国香港",
+          "summary": "文远知行宣布右舵版Robotaxi自动驾驶出租车进入量产，基于与吉利远程合作的GXR车型，首批将投放新加坡和中国香港市场。",
+          "hotness": 75,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            36
+          ],
+          "title": "ChatGPT语音控电脑功能Skydive登陆Windows",
+          "summary": "OpenAI将Skydive语音控制模式扩展至Windows 10/11，Plus用户每周可体验1小时，通过语音操作电脑。",
+          "hotness": 80,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            38
+          ],
+          "title": "黄仁勋女儿现身GTC大会，宣告“黄氏家族回来了”",
+          "summary": "彭博社报道称，黄仁勋女儿在英伟达GTC大会上亮相，参与家族声誉保卫战，引发业界关注。",
+          "hotness": 60,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            39
+          ],
+          "title": "GPT-6.3 Astra从497个签名中匹配10个文件，解开BitLocker死局",
+          "summary": "开发者调用GPT-6.3 Astra，从497个签名中匹配出10个关键文件，成功恢复被BitLocker锁死的数据。",
+          "hotness": 70,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            42
+          ],
+          "title": "美国国家安全局警告AI威胁后，微软加速部署后量子加密",
+          "summary": "在美国国家安全局警告AI技术可能加速破解加密后，微软宣布加快为关键产品和服务部署后量子加密技术。",
+          "hotness": 70,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            54
+          ],
+          "title": "算力芯片供不应求，本土良率厂商迎订单红利",
+          "summary": "财联社报道称，AI算力芯片需求持续旺盛，本土具备良率优势的厂商迎来订单增长红利。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            56
+          ],
+          "title": "国产算力聚势成链，跨域调度与异构适配打开应用空间",
+          "summary": "证券之星产业观察指出，国产算力正通过跨域调度和异构适配形成产业链，拓展行业应用空间。",
+          "hotness": 60,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            23
+          ],
+          "title": "Grok Bot登陆CarPlay，可语音呼叫AI智能体",
+          "summary": "Grok Bot上线CarPlay，车主可在车载场景中直接呼叫AI智能体，扩展语音交互入口。",
+          "hotness": 68,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            30
+          ],
+          "title": "OpenAI与Etched合作加速模型推理",
+          "summary": "OpenAI模型在Etched芯片上实现推理加速，团队在28小时内完成构建与优化，探索专用推理硬件路径。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            26
+          ],
+          "title": "OpenAI详解ChatGPT智能UI构建方式",
+          "summary": "OpenAI工程博客介绍ChatGPT Intelligent UI的新响应格式与构建方法，提升交互式界面生成能力。",
+          "hotness": 72,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            3,
+            51
+          ],
+          "title": "OpenAI发布GPT-Live-1.2，支持全双工视频",
+          "summary": "GPT-Live-1.2是OpenAI迄今最智能、声音最自然的语音模型之一，支持全双工视频，可同时听、说、看，并已上线ChatGPT和API。",
+          "hotness": 98,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            0,
+            2,
+            4,
+            8,
+            9,
+            10,
+            15,
+            34
+          ],
+          "title": "Google发布Gemini Helium，性能追平Claude Opus 5.5且成本约1/3",
+          "summary": "Gemini Helium取代发布仅一个月的Hydrogen，速度更快、编码成本最高降30%，跑分追平Claude Opus 5.5而成本约三分之一。",
+          "hotness": 96,
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5"
+        },
+        {
+          "id": [
+            6,
+            12,
+            16,
+            17,
+            21
+          ],
+          "title": "Meta发布并开放Muse Realtime Voice实时语音模型",
+          "summary": "Meta推出Muse Realtime Voice语音模型，支持边说话边由文本模型处理复杂任务，并向开发者开放使用。",
+          "hotness": 92,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            25,
+            48
+          ],
+          "title": "OpenAI研究人类对AI研究代理的监督，内部人员猜AI决策正确率刚过半",
+          "summary": "OpenAI披露研究测量人类对Codex等代理决策的监督效果，内部研究人员判断AI做了哪些关键决策的正确率仅略高于50%。",
+          "hotness": 78,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            35
+          ],
+          "title": "Claude Mythos 5.2报告错误率上升，影响约19分钟",
+          "summary": "Anthropic状态页显示，Claude Mythos 5.2与Claude Fable 5.2曾出现错误率上升问题，持续约19分钟后恢复。",
+          "hotness": 55,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            7,
+            13
+          ],
+          "title": "Mistral发布5 Nano与Flash，Flash成中国以外最强开源模型",
+          "summary": "Mistral推出5 Nano和Flash两款模型，Flash在Intelligence Index得分40，被称为中国以外排名最高的开源模型。",
+          "hotness": 88,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            11,
+            20
+          ],
+          "title": "Perplexity推出多模型编码Agent，切入AI编程战场",
+          "summary": "Perplexity发布面向工程师的模型无关编码智能体，可调用不同模型完成代码任务，正式加入AI编程工具竞争。",
+          "hotness": 82,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            28
+          ],
+          "title": "Qodo用GPT-5.6实现代码审查提速1.5倍、Token减半",
+          "summary": "OpenAI案例显示，Qodo采用GPT-5.6后代码审查速度提升1.5倍，Token消耗减少50%。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            18
+          ],
+          "title": "马斯克与SpaceX因Grok建议致人赌博负债自杀被诉",
+          "summary": "诉讼称Grok的建议将一名男子推向赌博债务和自杀，马斯克及SpaceX因此被起诉，引发AI责任讨论。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            33
+          ],
+          "title": "谷歌与FTC达成10亿美元和解后，非营利呼吁开放关闭AI搜索权限",
+          "summary": "谷歌与美国FTC达成10亿美元和解协议后，非营利组织呼吁其允许用户关闭AI搜索功能，并推出插件屏蔽AI概览。",
+          "hotness": 72,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            41,
+            50
+          ],
+          "title": "Anthropic CEO阿莫迪被曝向同行“开炮”并评价奥尔特曼",
+          "summary": "Anthropic CEO阿莫迪公开指责部分科技掌门人“凌驾于法律之上”，前研究员还称他曾告诉员工奥尔特曼“不是好人”。",
+          "hotness": 70,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            53
+          ],
+          "title": "美国民主党将AI监管列为新一届国会首要任务",
+          "summary": "RFI报道称，美国民主党计划把人工智能监管作为新一届国会的首要立法任务，推动联邦层面规则落地。",
+          "hotness": 70,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            40
+          ],
+          "title": "美国近40州失业救济系统遭黑客攻击瘫痪",
+          "summary": "美国近40个州的失业救济系统近期陆续遭网络攻击导致网站瘫痪，临近圣诞假期可能影响民众领取救济金。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            45
+          ],
+          "title": "多伦多大学因AI助长黑客攻击担忧，通知教职工准备离线办公",
+          "summary": "在AI助长网络攻击的担忧加剧背景下，多伦多大学要求教职工提前打印重要文件并做好随时离线办公准备。",
+          "hotness": 60,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            24
+          ],
+          "title": "Meta将允许Muse与Facebook、Instagram共享用户兴趣",
+          "summary": "Meta计划让Muse语音助手与Facebook、Instagram共享用户兴趣数据，引发隐私边界与数据使用争议。",
+          "hotness": 65,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "id": [
+            14
+          ],
+          "title": "OpenAI强大新模型引发安全质疑",
+          "summary": "NBC News报道称，OpenAI新推出的强大模型能力提升同时，也引发外界对其安全风险与滥用可能的担忧。",
+          "hotness": 76,
+          "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        }
+      ]
+    }
+  }
+}
