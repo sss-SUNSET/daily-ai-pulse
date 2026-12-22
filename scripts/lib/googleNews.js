@@ -155,23 +155,63 @@ function cleanVideoTitle(title) {
 }
 
 export function isVideoNews(title, link) {
-  const urlLower = (link || '').toLowerCase();
   const titleLower = (title || '').toLowerCase();
-
-  const videoKeywords = [
-    'video', '视频', 'tv', 'youtube.com', 'bilibili.com', 'v.news.cn',
-    'v.xinhuanet.com', 'v.qq.com', 'youku.com', 'iqiyi.com', '/video/', '/v/'
-  ];
-  if (videoKeywords.some(kw => urlLower.includes(kw))) {
+  const videoPatterns = ['（视频）', '[视频]', '【视频】', '(视频)', '(video)', '[video]', '视频：', '视频|'];
+  if (videoPatterns.some(p => titleLower.includes(p))) {
     return true;
   }
 
-  const videoPatterns = ['（视频）', '[视频]', '【视频】', '(视频)', '(video)', '[video]', '视频：'];
-  return videoPatterns.some(p => titleLower.includes(p));
+  // Google News RSS redirect URLs are random base64 tokens; never substring-match them.
+  if (!link || isGoogleRedirectLink(link)) {
+    return false;
+  }
+
+  const urlLower = link.toLowerCase();
+  const videoHosts = [
+    'youtube.com', 'youtu.be', 'bilibili.com', 'v.news.cn',
+    'v.xinhuanet.com', 'v.qq.com', 'youku.com', 'iqiyi.com', 'vimeo.com'
+  ];
+  if (videoHosts.some(host => urlLower.includes(host))) {
+    return true;
+  }
+
+  return /\/(videos?|v)\//i.test(urlLower);
+}
+
+/**
+ * Check whether a candidate replacement title actually refers to the same story.
+ */
+export function isTitleSimilar(originalTitle, candidateTitle) {
+  const stripSource = (t) => (t || '').replace(/\s*[-–—|]\s*[^-–—|]+$/, '').trim().toLowerCase();
+  const a = stripSource(originalTitle);
+  const b = stripSource(candidateTitle);
+  if (!a || !b) return false;
+
+  const tokenize = (s) => {
+    const words = s.match(/[a-z0-9]{3,}/g) || [];
+    const cjkChars = s.match(/[\u4e00-\u9fff]/g) || [];
+    const cjkBigrams = [];
+    for (let i = 0; i < cjkChars.length - 1; i++) {
+      cjkBigrams.push(cjkChars[i] + cjkChars[i + 1]);
+    }
+    return new Set([...words, ...cjkBigrams]);
+  };
+
+  const setA = tokenize(a);
+  const setB = tokenize(b);
+  if (setA.size === 0 || setB.size === 0) return false;
+
+  let overlap = 0;
+  for (const tok of setA) {
+    if (setB.has(tok)) overlap++;
+  }
+  const minSize = Math.min(setA.size, setB.size);
+  return overlap >= 2 && overlap / minSize >= 0.35;
 }
 
 export async function findTextAlternativeForVideo(title, lang = 'zh-CN') {
   const query = cleanVideoTitle(title);
+  if (!query) return null;
   const ceid = lang === 'zh-CN' ? 'CN:zh-Hans' : 'US:en';
   const gl = lang === 'zh-CN' ? 'CN' : 'US';
   const hl = lang === 'zh-CN' ? 'zh-CN' : 'en-US';
@@ -184,19 +224,19 @@ export async function findTextAlternativeForVideo(title, lang = 'zh-CN') {
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' }
     });
     const result = await parseStringPromise(response.data);
-    const items = result.rss.channel[0].item || [];
+    const items = result?.rss?.channel?.[0]?.item || [];
 
     for (const item of items) {
-      const itemTitle = item.title[0];
-      const itemLink = item.link[0];
+      const itemTitle = item.title?.[0];
+      const itemLink = item.link?.[0];
+      if (!itemTitle || !itemLink) continue;
 
-      if (!isVideoNews(itemTitle, itemLink)) {
-        const decoded = await decodeGoogleNewsUrl(itemLink);
+      if (!isVideoNews(itemTitle, itemLink) && isTitleSimilar(query, itemTitle)) {
         return {
           title: itemTitle,
-          link: decoded,
-          pubDate: item.pubDate[0],
-          source: item.source[0]._ || item.source[0],
+          link: itemLink,
+          pubDate: item.pubDate?.[0],
+          source: item.source?.[0]?._ || item.source?.[0] || 'Google News',
           description: item.description ? item.description[0].replace(/<[^>]*>/g, '') : '',
           origin: 'Google News',
           type: 'news'

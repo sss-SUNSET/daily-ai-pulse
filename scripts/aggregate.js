@@ -37,29 +37,147 @@ async function hasValidDailyData(dateStr) {
   return { exists: false, filePath, data: null, itemCount: 0 };
 }
 
+const EVENT_STOPWORDS = new Set([
+  'the', 'and', 'for', 'with', 'from', 'that', 'this', 'into', 'over', 'about', 'after', 'amid',
+  'new', 'model', 'models', 'release', 'releases', 'released', 'launch', 'launches', 'launched',
+  'announce', 'announces', 'announced', 'says', 'said', 'report', 'reports', 'news', 'update', 'updates',
+  '人工智能', '大模型', '发布', '宣布', '推出', '最新', '更新', '报道', '消息', '称其', '今日'
+]);
+
+function extractEventTokens(title) {
+  const withoutSource = (title || '').replace(/\s*[-–—|]\s*[^-–—|]+$/, '').trim().toLowerCase();
+  const words = (withoutSource.match(/[a-z0-9]{2,}/g) || []).filter(w => w !== 'ai' && !EVENT_STOPWORDS.has(w));
+  const cjkChars = withoutSource.match(/[\u4e00-\u9fff]/g) || [];
+  const bigrams = [];
+  for (let i = 0; i < cjkChars.length - 1; i++) {
+    const bg = cjkChars[i] + cjkChars[i + 1];
+    if (!EVENT_STOPWORDS.has(bg)) bigrams.push(bg);
+  }
+  return new Set([...words, ...bigrams]);
+}
+
+function areSameEvent(normA, tokensA, normB, tokensB) {
+  if (normA && normB && normA === normB) return true;
+  if (tokensA.size < 2 || tokensB.size < 2) return false;
+
+  let overlap = 0;
+  for (const tok of tokensA) {
+    if (tokensB.has(tok)) overlap++;
+  }
+  const union = tokensA.size + tokensB.size - overlap;
+  const minSize = Math.min(tokensA.size, tokensB.size);
+  return (overlap >= 3 && union > 0 && overlap / union >= 0.42) || (overlap >= 4 && overlap / minSize >= 0.65);
+}
+
+function shouldReplaceRepresentative(existing, candidate) {
+  const existingIsRedirect = isGoogleRedirectLink(existing.link);
+  const candidateIsRedirect = isGoogleRedirectLink(candidate.link);
+  if (existingIsRedirect && !candidateIsRedirect) return true;
+  if (!existingIsRedirect && candidateIsRedirect) return false;
+  if (!existing.isFocusedLab && candidate.isFocusedLab) return true;
+  if (existing.isFocusedLab && !candidate.isFocusedLab) return false;
+  return (candidate.description || '').length > (existing.description || '').length;
+}
+
 /**
- * Deduplicate raw items by normalized title similarity, preferring direct links over Google redirects
+ * Deduplicate and cluster similar news items, counting distinct sources covering each event.
+ * Keeps the highest-quality representative link/metadata per cluster.
  */
 function deduplicateRawNews(allRaw) {
-  const seenTitleIndexMap = new Map();
-  const rawData = [];
+  const clusters = [];
 
   for (const item of allRaw) {
     if (!item || !item.title) continue;
     const norm = item.title.toLowerCase().replace(/[\s\-_—|]+/g, '').slice(0, 35);
-    if (!seenTitleIndexMap.has(norm)) {
-      seenTitleIndexMap.set(norm, rawData.length);
-      rawData.push(item);
+    const tokens = extractEventTokens(item.title);
+    const sourceKey = (item.source || item.origin || '').toLowerCase().trim() || 'unknown';
+
+    let matched = null;
+    for (const cluster of clusters) {
+      if (areSameEvent(cluster.norm, cluster.tokens, norm, tokens)) {
+        matched = cluster;
+        break;
+      }
+    }
+
+    if (!matched) {
+      clusters.push({
+        norm,
+        tokens,
+        item: { ...item },
+        sources: new Set([sourceKey])
+      });
     } else {
-      const existingIdx = seenTitleIndexMap.get(norm);
-      const existingItem = rawData[existingIdx];
-      if (isGoogleRedirectLink(existingItem.link) && !isGoogleRedirectLink(item.link)) {
-        rawData[existingIdx] = item;
+      matched.sources.add(sourceKey);
+      if (shouldReplaceRepresentative(matched.item, item)) {
+        matched.item = { ...item };
+        matched.norm = norm;
+        matched.tokens = tokens;
       }
     }
   }
 
-  return rawData;
+  return clusters.map(cluster => ({
+    ...cluster.item,
+    mentionCount: Math.max(1, cluster.sources.size)
+  }));
+}
+
+const CHANNEL_QUOTAS = [
+  ['focused_zh', 14],
+  ['focused_en', 14],
+  ['openai', 5],
+  ['ithome', 8],
+  ['general_zh', 6],
+  ['general_en', 6],
+  ['hacker_news', 6],
+  ['github', 6]
+];
+
+/**
+ * Select up to maxTotal deduplicated items using per-channel quotas with backfill,
+ * so high-volume early channels do not starve HN / GitHub / English general feeds.
+ */
+function selectBalancedNews(uniqueItems, maxTotal = 65) {
+  const buckets = new Map();
+  for (const item of uniqueItems) {
+    const key = item.channel || item.type || 'other';
+    if (!buckets.has(key)) buckets.set(key, []);
+    buckets.get(key).push(item);
+  }
+
+  const selected = [];
+  const leftovers = [];
+  const selectedCounts = new Map();
+
+  for (const [key, quota] of CHANNEL_QUOTAS) {
+    const items = buckets.get(key) || [];
+    const take = items.slice(0, quota);
+    selected.push(...take);
+    selectedCounts.set(key, `${take.length}/${items.length}`);
+    if (items.length > quota) {
+      leftovers.push(...items.slice(quota));
+    }
+    buckets.delete(key);
+  }
+
+  for (const [key, items] of buckets.entries()) {
+    leftovers.push(...items);
+    selectedCounts.set(key, `0/${items.length}`);
+  }
+
+  if (selected.length < maxTotal && leftovers.length > 0) {
+    const backfill = leftovers.slice(0, maxTotal - selected.length);
+    selected.push(...backfill);
+    for (const item of backfill) {
+      const key = item.channel || item.type || 'other';
+      const total = uniqueItems.filter(x => (x.channel || x.type || 'other') === key).length;
+      const cur = selected.filter(x => (x.channel || x.type || 'other') === key).length;
+      selectedCounts.set(key, `${cur}/${total}`);
+    }
+  }
+
+  return { selected: selected.slice(0, maxTotal), selectedCounts };
 }
 
 /**
@@ -73,10 +191,19 @@ async function runOnce(options = {}) {
   console.log(`========================================`);
 
   try {
-    // 1. Gather and deduplicate news across all channels
+    // 1. Gather, deduplicate, and balance news across all channels
     const allRaw = await gatherAllNews();
-    const cappedRawData = deduplicateRawNews(allRaw).slice(0, 65);
-    console.log(`[Scraper] Aggregated ${cappedRawData.length} unique raw items (from ${allRaw.length} total fetched across all channels).`);
+    const uniqueRaw = deduplicateRawNews(allRaw);
+    const { selected: cappedRawData, selectedCounts } = selectBalancedNews(uniqueRaw, 65);
+    const quotaSummary = Array.from(selectedCounts.entries()).map(([k, v]) => `${k}:${v}`).join(', ');
+    console.log(`[Scraper] Aggregated ${cappedRawData.length} balanced unique items (from ${uniqueRaw.length} unique / ${allRaw.length} total). Quotas -> ${quotaSummary}`);
+    const multiSource = cappedRawData
+      .filter(x => (x.mentionCount || 1) >= 2)
+      .sort((a, b) => b.mentionCount - a.mentionCount)
+      .slice(0, 5);
+    if (multiSource.length > 0) {
+      console.log(`[Scraper] Multi-source clusters: ${multiSource.map(x => `[${x.mentionCount} sources] ${x.title.slice(0, 45)}`).join(' | ')}`);
+    }
 
     if (cappedRawData.length === 0) {
       console.warn('[Warning] No raw news fetched in this attempt.');
@@ -263,4 +390,4 @@ if (process.argv[1] && process.argv[1].endsWith('aggregate.js')) {
   });
 }
 
-export { run, runOnce, decodeGoogleNewsUrl, hasValidDailyData, waitUntilBeijingTime };
+export { run, runOnce, deduplicateRawNews, selectBalancedNews, decodeGoogleNewsUrl, hasValidDailyData, waitUntilBeijingTime };

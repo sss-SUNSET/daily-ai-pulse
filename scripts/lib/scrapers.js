@@ -18,7 +18,7 @@ export function isRecentNews(dateStr, maxHours = 36) {
   }
 }
 
-async function fetchGoogleNewsQuery(queryStr, lang = 'zh-CN', maxItems = 25, channelLabel = 'Google News') {
+async function fetchGoogleNewsQuery(queryStr, lang = 'zh-CN', maxItems = 25, channelLabel = 'Google News', channelKey = 'general_zh') {
   const query = encodeURIComponent(queryStr);
   const ceid = lang === 'zh-CN' ? 'CN:zh-Hans' : 'US:en';
   const gl = lang === 'zh-CN' ? 'CN' : 'US';
@@ -58,7 +58,7 @@ async function fetchGoogleNewsQuery(queryStr, lang = 'zh-CN', maxItems = 25, cha
         const textAlt = await findTextAlternativeForVideo(originalTitle, lang);
         if (textAlt) {
           console.log(`[Scraper] Successfully replaced video news with text alternative: "${textAlt.title}"`);
-          mappedItems.push({ ...textAlt, isFocusedLab: channelLabel.includes('Focused') });
+          mappedItems.push({ ...textAlt, isFocusedLab: channelLabel.includes('Focused'), channel: channelKey });
           continue;
         }
       }
@@ -71,7 +71,8 @@ async function fetchGoogleNewsQuery(queryStr, lang = 'zh-CN', maxItems = 25, cha
         description: item.description ? item.description[0].replace(/<[^>]*>/g, '') : '',
         origin: 'Google News',
         type: 'news',
-        isFocusedLab: channelLabel.includes('Focused')
+        isFocusedLab: channelLabel.includes('Focused'),
+        channel: channelKey
       });
     }
     return mappedItems;
@@ -84,19 +85,19 @@ async function fetchGoogleNewsQuery(queryStr, lang = 'zh-CN', maxItems = 25, cha
 async function fetchFocusedLabsNews(lang = 'zh-CN') {
   if (lang === 'zh-CN') {
     const queryZh = '("DeepSeek" OR "深度求索" OR "Kimi" OR "月之暗面" OR "智谱" OR "GLM" OR "通义千问" OR "Qwen" OR "MiniMax" OR "Mimo" OR "混元" OR "豆包" OR "阶跃星辰" OR "百川" OR "文心" OR "OpenAI" OR "Anthropic" OR "Claude" OR "Gemini" OR "Meta Llama" OR "Grok" OR "xAI" OR "Mistral") AND ("发布" OR "多模态" OR "API" OR "上线" OR "大模型" OR "开源" OR "Agent" OR "智能体" OR "推理" OR "新版本" OR "权重" OR "更新")';
-    return fetchGoogleNewsQuery(queryZh, 'zh-CN', 25, 'Google News [Focused Labs]');
+    return fetchGoogleNewsQuery(queryZh, 'zh-CN', 25, 'Google News [Focused Labs]', 'focused_zh');
   }
   const queryEn = '(DeepSeek OR OpenAI OR Anthropic OR Claude OR Google OR Gemini OR Meta OR Llama OR Grok OR xAI OR Mistral OR Qwen OR MiniMax OR Kimi OR Perplexity OR Cursor) AND ("release" OR "launch" OR "model" OR "API" OR "multimodal" OR "Agent" OR "weights" OR "open source" OR "announces" OR "reasoning")';
-  return fetchGoogleNewsQuery(queryEn, 'en-US', 25, 'Google News [Focused Labs]');
+  return fetchGoogleNewsQuery(queryEn, 'en-US', 25, 'Google News [Focused Labs]', 'focused_en');
 }
 
 async function fetchGeneralAINews(lang = 'zh-CN') {
   if (lang === 'zh-CN') {
     const queryZh = '("人工智能" OR "大模型" OR "AI Agent" OR "具身智能" OR "算力") -展会 -大赛 -嘉年华 -选拔赛';
-    return fetchGoogleNewsQuery(queryZh, 'zh-CN', 20, 'Google News [General AI]');
+    return fetchGoogleNewsQuery(queryZh, 'zh-CN', 20, 'Google News [General AI]', 'general_zh');
   }
   const queryEn = '("Artificial Intelligence" OR "Generative AI" OR "Large Language Model" OR "AI Agent" OR "AI infrastructure" OR "AI Safety")';
-  return fetchGoogleNewsQuery(queryEn, 'en-US', 20, 'Google News [General AI]');
+  return fetchGoogleNewsQuery(queryEn, 'en-US', 20, 'Google News [General AI]', 'general_en');
 }
 
 async function fetchOpenAINews() {
@@ -122,7 +123,8 @@ async function fetchOpenAINews() {
       source: 'OpenAI Blog',
       description: item.description ? item.description[0].replace(/<[^>]*>/g, '').trim() : '',
       origin: 'OpenAI Official',
-      type: 'news'
+      type: 'news',
+      channel: 'openai'
     }));
   } catch (error) {
     console.warn('[Scraper] Error fetching OpenAI official news:', error.message);
@@ -132,7 +134,7 @@ async function fetchOpenAINews() {
 
 async function fetchHackerNews() {
   const oneDayAgo = Math.floor(Date.now() / 1000) - 86400;
-  const url = `https://hn.algolia.com/api/v1/search?query=AI%20OR%20LLM%20OR%20GPT%20OR%20Claude%20OR%20"Artificial%20Intelligence"&tags=story&numericFilters=created_at_i>${oneDayAgo}&hitsPerPage=15`;
+  const url = `https://hn.algolia.com/api/v1/search?query=AI&tags=story&numericFilters=created_at_i>${oneDayAgo}&hitsPerPage=15`;
 
   try {
     console.log('[Scraper] Fetching Hacker News AI stories...');
@@ -147,11 +149,12 @@ async function fetchHackerNews() {
       link: hit.url || `https://news.ycombinator.com/item?id=${hit.objectID}`,
       pubDate: new Date(hit.created_at_i * 1000).toUTCString(),
       source: hit.author,
-      description: `HN Upvotes: ${hit.points} | Comments: ${hit.num_comments}`,
+      description: `${hit.points || 0} pts / ${hit.num_comments || 0} comments`,
       points: hit.points || 0,
       comments: hit.num_comments || 0,
       origin: 'Hacker News',
-      type: 'hacker_news'
+      type: 'hacker_news',
+      channel: 'hacker_news'
     }));
   } catch (error) {
     console.error('[Scraper] Error fetching Hacker News:', error.message);
@@ -161,7 +164,7 @@ async function fetchHackerNews() {
 
 async function fetchGithubTrends() {
   const oneDayAgo = new Date(Date.now() - 86400000).toISOString().split('T')[0];
-  const url = `https://api.github.com/search/repositories?q=(topic:llm+OR+topic:artificial-intelligence)+pushed:>${oneDayAgo}&sort=stars&order=desc&per_page=10`;
+  const url = `https://api.github.com/search/repositories?q=topic:llm+pushed:>${oneDayAgo}&sort=stars&order=desc&per_page=10`;
 
   try {
     console.log('[Scraper] Fetching Github trending AI repositories...');
@@ -179,11 +182,12 @@ async function fetchGithubTrends() {
       link: repo.html_url,
       pubDate: repo.updated_at,
       source: repo.owner.login,
-      description: `Stars: ${repo.stargazers_count} | Forks: ${repo.forks_count} | Description: ${repo.description || 'No description'}`,
+      description: `★${repo.stargazers_count} | ${repo.description || 'No description'}`,
       stars: repo.stargazers_count,
       forks: repo.forks_count,
       origin: 'GitHub',
-      type: 'github'
+      type: 'github',
+      channel: 'github'
     }));
   } catch (error) {
     console.error('[Scraper] Error fetching Github Trends:', error.message);
@@ -224,7 +228,8 @@ async function fetchITHomeNews() {
       source: 'IT之家',
       description: item.description ? item.description[0].replace(/<[^>]*>/g, '').trim() : '',
       origin: 'IT之家',
-      type: 'news'
+      type: 'news',
+      channel: 'ithome'
     }));
   } catch (error) {
     console.warn('[Scraper] Error fetching ITHome news:', error.message);

@@ -11,8 +11,8 @@ const SYSTEM_PROMPT = `你是一个专业的 AI 领域资深科技分析师和�
    - \`opensource\` (开源生态 & 开发工具)：GitHub 热门 AI 项目，开源权重与代码，开发框架，Agent 工具链。
    - \`ethics\` (社会伦理 & 热点讨论)：AI 安全性，伦理争议，版权与政策监管，社区深度话题。
 3. **翻译与摘要**：全部输出为中文。为每个条目编写 1-2 句极其精炼、易懂、突出核心要点的中文摘要。
-4. **热度评估 (1-100)**：综合考量曝光度与突破性，给出一个 1-100 的热度指数。
-5. **最高优先级跟踪偏好（国内外核心大模型与前沿实验室）**：
+4. **热度评估 (1-100)**：综合考量曝光度、多源印证与突破性，给出一个 1-100 的热度指数。若候选条目带有 \`"mentions": N\`（N >= 2），表示已预合并了 N 家不同媒体的同事件报道，应明显提高其热度；Hacker News 条目的 \`pts/comments\` 与 GitHub 的 \`★stars\` 也应作为客观热度参考。
+5. **最高优先级跟踪偏好（国内外核心大模型与前沿实验室，候选 JSON 中带 \`"focus": true\` 的条目已由重点实验室渠道预筛选）**：
    - **国外核心阵营**：OpenAI (GPT/Sora/o1/Canvas)、Google (Gemini/Gemma)、Anthropic (Claude/Artifacts)、Meta (Llama)、xAI (Grok)、Mistral、Cursor、Perplexity 等；
    - **国内核心阵营**：DeepSeek (深度求索/Janus)、月之暗面 (Kimi)、MiniMax (Mimo/稀宇科技)、智谱 AI (GLM/CogVideo)、阿里 (通义千问/Qwen)、腾讯 (混元)、字节跳动 (豆包)、百度 (文心)、阶跃星辰 (StepFun)、百川智能等；
    - **核心重点事件**：只要出现上述国内外重点厂商/实验室的**新模型发布、多模态（视觉/语音/视频/端到端）API/功能上线、推理模型突破、开源模型权重、AI Agent（智能体）重磅更新**，必须**优先保留并大幅提升热度值（90-100）**，且确保在 \`overview\` (今日速览) 中第一条或置顶呈现！
@@ -47,10 +47,44 @@ const SYSTEM_PROMPT = `你是一个专业的 AI 领域资深科技分析师和�
 }`;
 
 /**
- * Restore original links and metadata into AI summary results using ID mapping or fuzzy title match.
- * Prioritizes direct non-Google links when multiple sources cover the same story.
+ * Calibrate LLM-assigned hotness using objective cross-source mentions and community metrics.
  */
-function hydrateParsedSummary(parsedData, rawData) {
+export function calibrateHotness(llmScore, original) {
+  let score = Number(llmScore);
+  if (!Number.isFinite(score)) score = 60;
+  score = Math.round(Math.max(1, Math.min(100, score)));
+
+  if (!original) return score;
+
+  const mentions = Math.max(1, Number(original.mentionCount) || 1);
+  if (mentions >= 2) {
+    score += Math.min(8, (mentions - 1) * 2);
+  }
+
+  if (original.type === 'hacker_news' && typeof original.points === 'number') {
+    if (original.points >= 500) score += 8;
+    else if (original.points >= 200) score += 5;
+    else if (original.points >= 100) score += 3;
+    else if (original.points < 20) score -= 5;
+  } else if (original.type === 'github' && typeof original.stars === 'number') {
+    if (original.stars >= 50000) score += 6;
+    else if (original.stars >= 10000) score += 4;
+    else if (original.stars >= 2000) score += 2;
+  }
+
+  const isOfficial = original.channel === 'openai' || original.origin === 'OpenAI Official';
+  if (original.type === 'news' && mentions === 1 && !original.isFocusedLab && !isOfficial && score > 85) {
+    score -= 4;
+  }
+
+  return Math.max(1, Math.min(100, Math.round(score)));
+}
+
+/**
+ * Restore original links and metadata into AI summary results using ID mapping or fuzzy title match.
+ * Prioritizes direct non-Google links when multiple sources cover the same story, and calibrates hotness.
+ */
+export function hydrateParsedSummary(parsedData, rawData) {
   if (!parsedData || !parsedData.categories) return parsedData;
 
   const titleMap = new Map();
@@ -102,8 +136,13 @@ function hydrateParsedSummary(parsedData, rawData) {
           if (!item.source) {
             item.source = original.source || original.origin || 'AI News';
           }
-        } else if (!item.link || item.link.startsWith('#')) {
-          item.link = rawData[0]?.link || 'https://news.google.com';
+          item.mentionCount = Math.max(1, Number(original.mentionCount) || 1);
+          item.hotness = calibrateHotness(item.hotness, original);
+        } else {
+          if (!item.link || item.link.startsWith('#')) {
+            item.link = rawData[0]?.link || 'https://news.google.com';
+          }
+          item.hotness = calibrateHotness(item.hotness, null);
         }
       });
     }
@@ -152,6 +191,9 @@ function generateFallbackSummary(rawData) {
     } else {
       hotness = Math.floor(60 + Math.random() * 30);
     }
+    if ((item.mentionCount || 1) >= 2) {
+      hotness = Math.min(100, hotness + Math.min(12, (item.mentionCount - 1) * 4));
+    }
 
     let summaryText = item.description || '无详细描述。';
     if (summaryText.length > 150) {
@@ -175,19 +217,46 @@ function generateFallbackSummary(rawData) {
 }
 
 /**
+ * Prune raw scraped items to compact LLM payloads while preserving key ranking signals.
+ */
+export function pruneItemsForLLM(rawData) {
+  const norm = (s) => (s || '').toLowerCase().replace(/[\s\-_—|.,:：]+/g, '');
+
+  return rawData.map((item, idx) => {
+    const title = item.title || '';
+    const source = item.source || item.origin || '';
+    const cleanDesc = (item.description || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+
+    const entry = { id: idx, title, source };
+
+    // Drop snippet when empty or merely repeating the title + source (common in Google News RSS)
+    const normDesc = norm(cleanDesc);
+    const normTitle = norm(title);
+    const isRedundant = !normDesc || (normTitle && (normDesc === normTitle || (normDesc.startsWith(normTitle) && normDesc.length <= normTitle.length + norm(source).length + 6)));
+    if (!isRedundant) {
+      entry.snippet = cleanDesc.slice(0, 120);
+    }
+
+    if (item.isFocusedLab) {
+      entry.focus = true;
+    }
+
+    if ((item.mentionCount || 1) >= 2) {
+      entry.mentions = item.mentionCount;
+    }
+
+    return entry;
+  });
+}
+
+/**
  * Run the summary through LLM (OpenAI-compatible or Gemini) with Prefix Caching & ID Pruning
  */
 export async function summarizeWithAI(rawData, options = {}) {
   const provider = (process.env.LLM_PROVIDER || '').toLowerCase();
   const requireLLM = Boolean(options.requireLLM);
 
-  // Prune input fields to save tokens (strip raw long URLs, timestamps, HTML blobs)
-  const prunedData = rawData.map((item, idx) => ({
-    id: idx,
-    title: item.title,
-    source: item.source || item.origin || '',
-    snippet: (item.description || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim().slice(0, 80)
-  }));
+  const prunedData = pruneItemsForLLM(rawData);
 
   const userPrompt = `请对以下新闻候选集进行去重、归类和提炼，必须严格输出纯 JSON：
 
