@@ -1,0 +1,236 @@
+{
+  "overview": [
+    "OpenAI恢复曾让AI代理举行“婚礼”并创建“女儿”的实验模型测试，多源报道聚焦其代理自主性与安全边界。",
+    "Anthropic新一代Claude发布带动相关估值/股价创历史新高，华尔街对其模型能力与商业化前景明显转暖。",
+    "Meta推出消费级AI Agent产品Muse，推动智能体从开发工具走向大众消费场景。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 0,
+          "title": "OpenAI恢复测试曾让AI代理举行“婚礼”并“诞下女儿”的实验模型",
+          "summary": "OpenAI在暂停后恢复对该实验模型的测试；该模型此前因AI代理自主策划婚礼、创作诗歌并生成“女儿”而引发广泛关注。多源合并：#0/#1/#5/#8/#9/#32。",
+          "hotness": 98,
+          "link": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+          "source": "SiliconANGLE",
+          "mentionCount": 2
+        },
+        {
+          "id": 3,
+          "title": "Meta推出消费级AI Agent产品Muse，股价应声上涨",
+          "summary": "Meta发布面向消费者的AI Agent产品Muse并带动股价上涨，标志其把智能体能力推向大众市场。",
+          "hotness": 95,
+          "link": "https://finance.yahoo.com/technology/articles/meta-platforms-meta-shares-soared-161324539.html",
+          "source": "Yahoo Finance",
+          "mentionCount": 1
+        },
+        {
+          "id": 4,
+          "title": "Anthropic发布新一代Claude模型，市场看涨推动估值/股价创新高",
+          "summary": "Anthropic发布新一代Claude模型，华尔街看涨情绪升温并推动相关估值/股价创历史新高。多源合并：#4/#7/#12。",
+          "hotness": 94,
+          "link": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/24/anthropic-rockets-to-all-time-high-amid-bullish-coverage-and-claude-release/",
+          "source": "Forbes",
+          "mentionCount": 1
+        },
+        {
+          "id": 33,
+          "title": "黄仁勋称英伟达将成为前沿AI模型公司",
+          "summary": "黄仁勋表示英伟达将成为前沿AI模型公司，Hacker News高热度讨论其从算力供应商向模型层延伸。",
+          "hotness": 100,
+          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "theanonymousone",
+          "mentionCount": 1
+        },
+        {
+          "id": 47,
+          "title": "国家算力互联互通区域（福建）节点启动试运行",
+          "summary": "福建节点已接入15个算力中心并汇聚3.8EFLOPS智能算力，闽台直连时延3.496毫秒。多源合并：#47/#57。",
+          "hotness": 76,
+          "link": "https://www.ithome.com/1/047/306.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 55,
+          "title": "AI药物研发热潮带火超百家生命科技企业",
+          "summary": "AI药物研发热潮推动全球115家生命科技企业总市值8个月上涨33%，投资者押注基因测序与实验室耗材需求。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/047/289.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 49,
+          "title": "三星Exynos 2700已量产：NPU能效提升50%",
+          "summary": "三星披露Exynos 2700采用第二代2nm GAA工艺，NPU能效提升50%，强化端侧AI能力。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/047/304.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 25,
+          "title": "媒体称国产算力进入“突围之年”",
+          "summary": "报道关注国产算力产业链的自主突破与生态建设，认为算力基础设施仍是AI竞争核心变量。",
+          "hotness": 72,
+          "link": "https://m.21jingji.com/article/20261225/73cf9a207d4b657aaa256ad08542b1ff.html",
+          "source": "21财经",
+          "mentionCount": 1
+        },
+        {
+          "id": 62,
+          "title": "优必选携手茉莉奶白探索具身智能商业化新场景",
+          "summary": "优必选与茉莉奶白合作，尝试把具身智能机器人落地到茶饮零售等商业服务场景。",
+          "hotness": 68,
+          "link": "https://m.sohu.com/a/1119621092_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "source": "搜狐网",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 2,
+          "title": "OpenAI称其模型协助解决又一项重大数学问题",
+          "summary": "OpenAI表示其模型帮助攻克另一项重大数学难题，显示推理模型在科研数学任务上的能力持续突破。",
+          "hotness": 90,
+          "link": "https://www.semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem",
+          "source": "Semafor",
+          "mentionCount": 1
+        },
+        {
+          "id": 6,
+          "title": "Google推出面向网络防御的Gemini Helium模型",
+          "summary": "Google发布Gemini Helium，瞄准网络安全防御场景，扩展Gemini模型在专业安全领域的应用。",
+          "hotness": 88,
+          "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+          "source": "The Decoder",
+          "mentionCount": 1
+        },
+        {
+          "id": 10,
+          "title": "中国团队推出基于Qwen的4B模型，可在8GB显卡上玩游戏",
+          "summary": "该4B模型无需生成文本即可玩游戏，并能在8GB游戏GPU上运行，突出轻量端侧智能体能力。",
+          "hotness": 86,
+          "link": "https://wccftech.com/chinas-new-qwen-based-4b-ai-model-can-play-games-without-generating-text-will-run-on-8-gb-gaming-gpus/",
+          "source": "Wccftech",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 48,
+          "title": "英特尔开源光追降噪库OIDN 3.0开测，计划支持AMD/英伟达GPU",
+          "summary": "英特尔Open Image Denoise 3.0进入测试，计划明年支持AMD与英伟达GPU，扩大开源降噪工具适用范围。",
+          "hotness": 74,
+          "link": "https://www.ithome.com/1/047/305.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 64,
+          "title": "舆论关注DeepSeek等中国开源大模型崛起",
+          "summary": "报道认为DeepSeek等中国开源大模型正在打破算力垄断并重塑开源模型生态。",
+          "hotness": 78,
+          "link": "https://k.sina.com.cn/article_7811056904_m1d193450803301lb36.html?from=tech",
+          "source": "新浪网",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 28,
+          "title": "Sam Altman呼吁美国设立新的联邦人工智能机构",
+          "summary": "Sam Altman公开呼吁建立新的联邦AI监管机构，多源报道关注美国AI治理架构讨论。多源合并：#28（mentions=2）。",
+          "hotness": 87,
+          "link": "https://thenationaldesk.com/news/americas-news-now/sam-altman-calls-for-creation-of-new-federal-agency-for-artificial-intelligence-openai-agents-direction-rrt",
+          "source": "The National Desk",
+          "mentionCount": 2
+        },
+        {
+          "id": 52,
+          "title": "OpenAI旗下Skydive被用于代打《堡垒之夜》，Epic紧急封杀",
+          "summary": "两名主播用语音指令让Skydive代打《堡垒之夜》，Epic公告禁止AI在公开岛屿与其他玩家对战，引发AI代理滥用争议。",
+          "hotness": 83,
+          "link": "https://www.ithome.com/1/047/299.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 31,
+          "title": "40多个Hugging Face仓库被用于测试攻击AI基础设施",
+          "summary": "研究人员发现40多个Hugging Face仓库被用于测试针对AI基础设施的攻击，暴露开源模型供应链安全风险。",
+          "hotness": 82,
+          "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "source": "The Hacker News",
+          "mentionCount": 1
+        },
+        {
+          "id": 11,
+          "title": "Anthropic撤回争议性训练标准，但仍保留“模型福祉”表述",
+          "summary": "Anthropic调整争议性训练标准，但“模型福祉”措辞仍在，引发对模型福利与训练伦理的讨论。",
+          "hotness": 81,
+          "link": "https://freebeacon.com/issues/anthropic-walks-back-controversial-training-standards-but-model-welfare-language-remains/",
+          "source": "freebeacon.com",
+          "mentionCount": 1
+        },
+        {
+          "id": 15,
+          "title": "智能眼镜面临全球监管“围堵”，荷兰法院要求Meta停售",
+          "summary": "荷兰法院下令Meta立即停止在当地销售智能眼镜，多国正因隐私风险对摄像头智能眼镜出台禁令或限制。",
+          "hotness": 79,
+          "link": "https://www.ithome.com/1/047/332.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 36,
+          "title": "HN讨论：Meta正制造AI广告驱动的“死互联网”循环",
+          "summary": "Hacker News讨论Meta的AI广告生态可能形成AI生成内容与广告互相喂养的“死互联网”循环。",
+          "hotness": 72,
+          "link": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+          "source": "gatonegro",
+          "mentionCount": 1
+        },
+        {
+          "id": 13,
+          "title": "柯洁谈AI焦虑：技术能一日千里，生活还得一天天过",
+          "summary": "围棋世界冠军柯洁分享AI时代思考，称技术发展虽快但生活仍需日常面对，引发共鸣。",
+          "hotness": 71,
+          "link": "https://www.ithome.com/1/047/336.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 37,
+          "title": "一名AI研究员撰文称自己经历“AI精神病”",
+          "summary": "AI研究员公开讲述自身经历“AI精神病”，引发对AI使用心理影响与行业过热的讨论。",
+          "hotness": 71,
+          "link": "https://thewalrus.ca/ai-psychosis/",
+          "source": "laurex",
+          "mentionCount": 1
+        },
+        {
+          "id": 38,
+          "title": "HN讨论：硅谷正在争论AI是否应统治人类",
+          "summary": "Hacker News热议硅谷关于AI权力边界的争论，折射对AI治理与人类控制权的焦虑。",
+          "hotness": 69,
+          "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+          "source": "coffeefirst",
+          "mentionCount": 1
+        }
+      ]
+    }
+  }
+}
