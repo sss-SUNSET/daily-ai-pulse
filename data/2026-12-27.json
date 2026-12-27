@@ -1,0 +1,281 @@
+{
+  "overview": [
+    "xAI Grok 4.8 搭载 1.8T 参数循环模型推进，OpenAI Sol 与 Anthropic 内部 Model 7 同步曝光，前沿推理模型竞赛升温。",
+    "阿里 Qwen 模型在去除 97% MoE 神经元后推理核心仍存活，指向模型压缩、稀疏化与可解释性新突破。",
+    "AI 安全与治理成为焦点：黑客借 AI 攻击国内支付机构、伊朗威胁美国 AI 基础设施、索尼隐私政策可用玩家数据训练 AI。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 62,
+          "title": "Meta Muse 用户十天冲上70万，算力不足引发故障",
+          "summary": "Meta Muse 上线十天用户规模达70万，但已因算力不足出现服务故障，显示巨头 AI 应用需求与基础设施压力。",
+          "hotness": 84,
+          "link": "https://www.cls.cn/detail/2493017",
+          "source": "财联社",
+          "mentionCount": 1
+        },
+        {
+          "id": 21,
+          "title": "SpaceX 太空数据中心获批，拟部署至多100万颗卫星承载算力",
+          "summary": "SpaceX 获批将数据中心搬上太空，计划发射至多100万颗卫星提供算力，探索轨道计算基础设施。",
+          "hotness": 82,
+          "link": "https://www.cls.cn/detail/2544713",
+          "source": "财联社",
+          "mentionCount": 1
+        },
+        {
+          "id": 44,
+          "title": "SK 海力士完成 HBM4E 研发并进入量产",
+          "summary": "SK 海力士率先量产8层堆叠 HBM4E，单颗32Gb，面向下一代 AI 超高性能 DRAM 需求。",
+          "hotness": 84,
+          "link": "https://www.ithome.com/1/048/009.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 17,
+          "title": "百洋医药与华为云发布医疗垂直大模型创新平台",
+          "summary": "（综合17/18）双方联合发布医疗垂直大模型创新平台，并启动“中国心谷”推进药械研发智能化。",
+          "hotness": 78,
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636706.html",
+          "source": "中国科技网",
+          "mentionCount": 1
+        },
+        {
+          "id": 48,
+          "title": "多家中国企业反制 Anthropic，限制 Claude 爬取或使用相关资源",
+          "summary": "声湃、蚂蚁 inclusionAI、原点星辉等接连出手，限制 Claude 爬取或使用相关资源，反映数据与模型生态竞争升温。",
+          "hotness": 84,
+          "link": "https://www.ithome.com/1/048/001.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 1,
+          "title": "xAI 推进 Grok 4.8：搭载1.8T参数循环模型，Beta权限仍不明",
+          "summary": "（综合1/5/7）马斯克更新 Grok 4.8 计划，采用1.8万亿参数循环模型，号称大幅超越1.7T版本；Beta开放与 Grok 4.9 前景仍待明确。",
+          "hotness": 97,
+          "link": "https://www.latintimes.com/elon-musk-grok-4-8-1-8-trillion-model-603465",
+          "source": "Latin Times",
+          "mentionCount": 1
+        },
+        {
+          "id": 2,
+          "title": "OpenAI 据称向部分合作伙伴测试新模型 Sol",
+          "summary": "OpenAI 据报正与选定合作伙伴测试新模型 Sol，具体能力与发布时间尚未公开。",
+          "hotness": 94,
+          "link": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+          "source": "TestingCatalog AI News",
+          "mentionCount": 1
+        },
+        {
+          "id": 0,
+          "title": "Anthropic 内部 Model 7 可解复杂问题但不展示推理过程",
+          "summary": "Anthropic 内部 Model 7 被曝能直接求解复杂问题而不展示推理步骤，引发对隐式推理与可解释性的关注。",
+          "hotness": 95,
+          "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "source": "The Decoder",
+          "mentionCount": 1
+        },
+        {
+          "id": 6,
+          "title": "研究去除阿里 Qwen 模型97% MoE神经元，推理核心仍存活",
+          "summary": "（综合6/8）Project Cale 剥离 Qwen 模型97%的 MoE 神经元后推理能力仍保留，显示推理核心高度稀疏且鲁棒。",
+          "hotness": 98,
+          "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+          "source": "The Decoder",
+          "mentionCount": 2
+        },
+        {
+          "id": 45,
+          "title": "研究人员用 GPT-6.3 Astra 从 TESS 数据中发现潜在宜居带系外行星",
+          "summary": "研究者借助 GPT-6.3 Astra 分析 NASA TESS 多年数据，揪出一颗位于恒星宜居带、表面或存在液态水的系外行星。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/048/008.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 29,
+          "title": "HN热议：前沿AI约11个月后进入笔记本级开源模型",
+          "summary": "Hacker News 高票讨论指出，前沿 AI 能力约11个月后即可进入可在笔记本运行的开源模型，开源追赶速度引发关注。",
+          "hotness": 100,
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "ksec",
+          "mentionCount": 1
+        },
+        {
+          "id": 35,
+          "title": "开源Agent项目 hermes-agent 登热榜，GitHub星标超27.6万",
+          "summary": "NousResearch 的 hermes-agent 定位“随你成长的 Agent”，GitHub 星标约27.6万，成为开源 Agent 生态焦点。",
+          "hotness": 100,
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "source": "NousResearch",
+          "mentionCount": 1
+        },
+        {
+          "id": 39,
+          "title": "paperclip：开源Agent工作管理应用，GitHub星标12.4万",
+          "summary": "paperclip 主打团队在工作中管理 Agent 的开源应用，GitHub 星标约12.4万。",
+          "hotness": 98,
+          "link": "https://github.com/paperclipai/paperclip",
+          "source": "paperclipai",
+          "mentionCount": 1
+        },
+        {
+          "id": 40,
+          "title": "archify：把想法和代码库转成交互图表的开源工具，星标11.4万",
+          "summary": "archify 支持10种图表类型，可将想法、计划或代码库转成交互图或单页答案，GitHub 星标约11.4万。",
+          "hotness": 96,
+          "link": "https://github.com/tt-a1i/archify",
+          "source": "tt-a1i",
+          "mentionCount": 1
+        },
+        {
+          "id": 38,
+          "title": "MoneyPrinterTurbo：一键生成高清短视频的开源项目，星标15万",
+          "summary": "该项目利用 AI 大模型与自动化工作流，根据主题或关键词一键生成高清短视频，GitHub 星标约15.1万。",
+          "hotness": 97,
+          "link": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "source": "harry0703",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 9,
+          "title": "黑客借AI攻击国内支付机构结算账户，有企业被盗划数百万元",
+          "summary": "50多家第三方支付机构银企直连端口遭 AI 工具辅助入侵，个别企业账户资金被盗划数百万元，最近攻击发生在12月24日夜。",
+          "hotness": 88,
+          "link": "https://www.ithome.com/1/048/031.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 12,
+          "title": "博主用AI生成万字帖文造谣上市公司，法院判赔1万元并道歉",
+          "summary": "广州互联网法院认定博主刻意隐瞒 AI 生成内容并造谣上市公司，判赔1万元、赔礼道歉。",
+          "hotness": 75,
+          "link": "https://www.ithome.com/1/048/027.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 13,
+          "title": "AI网络攻击恐慌带火传统打印，施乐股价一度大涨42.7%",
+          "summary": "企业为应对 AI 辅助网络攻击导致数字系统中断而提前打印文件，施乐股价一度大涨42.7%，但难改长期颓势。",
+          "hotness": 74,
+          "link": "https://www.ithome.com/1/048/023.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 15,
+          "title": "索尼 PlayStation 隐私政策可用玩家个人信息训练AI，未提供退出选项",
+          "summary": "索尼更新隐私政策称可能使用玩家个人信息训练 AI/机器学习模型，且未提供退出选项，引发隐私争议。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/048/017.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 19,
+          "title": "德国数字化部长警告AI领域过度依赖美国和中国",
+          "summary": "德国数字化部长警告在人工智能领域依赖美国和中国，呼吁提升欧洲自主能力。",
+          "hotness": 78,
+          "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
+          "source": "RFI",
+          "mentionCount": 1
+        },
+        {
+          "id": 27,
+          "title": "伊朗威胁若再遭攻击将把美国AI基础设施“化为灰烬”",
+          "summary": "伊朗威胁称若更多攻击发生，将把美国 AI 基础设施“变成灰烬”，AI 算力设施成为地缘冲突新目标。",
+          "hotness": 82,
+          "link": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+          "source": "The Hill",
+          "mentionCount": 1
+        },
+        {
+          "id": 28,
+          "title": "教皇利奥在圣诞致辞中警告人工智能风险",
+          "summary": "（综合2源）教皇利奥在圣诞文告中就对人工智能发出警示，AI 伦理与人类价值议题再受关注。",
+          "hotness": 90,
+          "link": "https://www.13newsnow.com/video/news/nation-world/pope-leo-sounds-alarm-on-artificial-intelligence-during-christmas-message/291-aa251776-5a11-400c-9ec9-495c5cce4f81",
+          "source": "13newsnow.com",
+          "mentionCount": 2
+        },
+        {
+          "id": 31,
+          "title": "美国新法案拟要求下载某些AI模型前进行身份验证",
+          "summary": "美国法案提出下载特定 AI 模型需身份核验，可能重塑开源模型分发与访问监管。",
+          "hotness": 85,
+          "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "rasengan0",
+          "mentionCount": 1
+        },
+        {
+          "id": 34,
+          "title": "德国配音演员担忧被AI配音取代",
+          "summary": "德国配音演员担心 AI 配音技术让他们失去工作，反映生成式 AI 对创意职业的冲击。",
+          "hotness": 72,
+          "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Brotikset",
+          "mentionCount": 1
+        },
+        {
+          "id": 23,
+          "title": "纽约时报体验AI Agent代做节日购物：基本救了圣诞",
+          "summary": "NYT 记者让 AI Agent 完成节日购物，整体成功但仍有瑕疵，展示消费级 Agent 落地进展与局限。",
+          "hotness": 76,
+          "link": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+          "source": "The New York Times",
+          "mentionCount": 1
+        },
+        {
+          "id": 26,
+          "title": "37款B2B应用在ChatGPT/Claude中排前三，但AI Agent不推荐任何一款",
+          "summary": "有分析称37款 B2B 应用在 ChatGPT 或 Claude 答案中排名前三，但自建 AI Agent 筛选时无一入围，引发 AI 推荐可信度讨论。",
+          "hotness": 72,
+          "link": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+          "source": "saastr.com",
+          "mentionCount": 1
+        },
+        {
+          "id": 30,
+          "title": "HN讨论：AI时代你希望如何建立业务？",
+          "summary": "Hacker News 社区热议 AI 时代创业与业务构建路径，反映开发者对 AI 商业机会与不确定性的关注。",
+          "hotness": 73,
+          "link": "https://news.ycombinator.com/item?id=51063812",
+          "source": "shakermaker83",
+          "mentionCount": 1
+        },
+        {
+          "id": 61,
+          "title": "政策建议建立AI应用就业与劳动权益评价机制",
+          "summary": "相关方面提出建立人工智能应用就业与劳动权益评价机制，关注 AI 对劳动市场的结构性影响。",
+          "hotness": 72,
+          "link": "http://hunan.gov.cn/topic/jdz2027/jdzqnl2027/202612/t20261225_idea1110147018.html",
+          "source": "湖南省人民政府",
+          "mentionCount": 1
+        }
+      ]
+    }
+  }
+}
