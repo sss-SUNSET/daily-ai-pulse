@@ -1,0 +1,398 @@
+{
+  "overview": [
+    "前沿模型竞赛升温：OpenAI据报向精选伙伴测试新Sol，xAI披露Grok 4.8的1.8T循环模型与基准分数，Qwen4本地推理体验引发关注。",
+    "Anthropic内部Model 7曝光，可在不展示推理过程的情况下解决复杂问题，模型可解释性与Agent治理再受关注。",
+    "MiniMax用AI模型完成55nm AI加速器设计，宣称能效最高达NVIDIA RTX PRO 6000的7.86倍，AI for芯片进入验证阶段。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 1,
+          "title": "MiniMax AI模型设计55nm AI加速器：号称能效达NVIDIA RTX PRO 6000的7.86倍",
+          "summary": "该芯片使用中国芯片软件完成设计，宣称能效最高可达RTX PRO 6000的7.86倍，但目前仅在FPGA上验证。",
+          "hotness": 94,
+          "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+          "source": "Tom's Hardware",
+          "mentionCount": 1
+        },
+        {
+          "id": 58,
+          "title": "全球大模型周调用量榜：TOP5中国占四席，DeepSeek占半壁江山，腾讯Hy4.1 flash进前三",
+          "summary": "最新周调用量榜单显示国产大模型份额强势，DeepSeek占据约一半调用量，腾讯Hy4.1 flash冲入前三。",
+          "hotness": 89,
+          "link": "https://www.mrjjxw.com/articles/2026-12-28/4688824.html",
+          "source": "https://www.mrjjxw.com/",
+          "mentionCount": 1
+        },
+        {
+          "id": 29,
+          "title": "Nvidia AI芯片已占用全球6–9%的EUV产能，较2023年约1%大幅提升",
+          "summary": "HN热议数据显示AI芯片对先进制程与EUV产能的吞噬速度远超预期，反映算力扩张对半导体供应链的持续挤压。",
+          "hotness": 95,
+          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "acossta",
+          "mentionCount": 1
+        },
+        {
+          "id": 0,
+          "title": "Anthropic生产力模型测试：43,000个Agent为何仍需管理者",
+          "summary": "Josh Bersin分析称，大规模Agent部署并不等于无人化，管理、编排与责任分工正成为企业AI落地的新瓶颈。",
+          "hotness": 88,
+          "link": "https://joshbersin.com/2026/12/anthropics-productivity-model-tested-the-43000-agents-need-managers/",
+          "source": "Josh Bersin",
+          "mentionCount": 1
+        },
+        {
+          "id": 63,
+          "title": "Meta Muse用户十天冲上70万，但已出现算力不足导致的故障",
+          "summary": "Meta Muse快速增长的同时暴露出算力供给压力，部分服务因容量不足出现故障。",
+          "hotness": 83,
+          "link": "https://www.cls.cn/detail/2493017",
+          "source": "财联社",
+          "mentionCount": 1
+        },
+        {
+          "id": 30,
+          "title": "AI债务保险成本飙升至历史高位",
+          "summary": "HN热议的信用市场信号显示，围绕AI基础设施与相关债务的风险定价正在快速上升。",
+          "hotness": 87,
+          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "cs702",
+          "mentionCount": 1
+        },
+        {
+          "id": 54,
+          "title": "大模型走过2026年：国产份额破八成，使用成本持续下探",
+          "summary": "36Kr回顾称国产大模型市场份额已突破八成，价格战与推理优化共同压低使用成本。",
+          "hotness": 85,
+          "link": "http://www.36kr.com/p/4131135584790022",
+          "source": "36Kr",
+          "mentionCount": 1
+        },
+        {
+          "id": 45,
+          "title": "小鹏极睿智芯联手斯年智驾、均联智行，基于图灵AI芯片推L4级重载物理AI方案",
+          "summary": "三方将联合开发高算力域控制器，面向重载场景推出L4级物理AI解决方案。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/048/293.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 49,
+          "title": "北京移动千卡级“京芯”智算中心投运，摩尔线程MTT S5000提供算力底座",
+          "summary": "一期部署1500P AI算力，以摩尔线程训推一体GPU为底座，首月已实现满载运行。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/048/285.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 8,
+          "title": "微软用AI智能体重构Win11照片应用，前Win7项目经理质疑为何还要塞浏览器",
+          "summary": "微软称照片应用大部分前端代码已由AI智能体生成，但前Win7项目经理质疑其WebView2架构与浏览器化倾向。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/048/330.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 62,
+          "title": "大模型巨头竞逐物理AI：2026年全球人形机器人出货量或达7万台",
+          "summary": "机构预计2027年将迎来人形机器人“实际部署”元年，物理AI成为大模型厂商新战场。",
+          "hotness": 78,
+          "link": "https://wap.eastmoney.com/a/202612283965313154.html",
+          "source": "东方财富",
+          "mentionCount": 1
+        },
+        {
+          "id": 19,
+          "title": "国产高端算力迎来黄金发展期",
+          "summary": "多源报道关注国产高端算力产业链加速放量，AI需求与政策支持共同推动国内供给升级。",
+          "hotness": 78,
+          "link": "https://news.sina.com.cn/zx/gj/2026-12-28/doc-inkfrvsm4726984.shtml",
+          "source": "新浪新闻_手机新浪网",
+          "mentionCount": 2
+        },
+        {
+          "id": 52,
+          "title": "Amlogic端侧大模型方案上新：主打本地推理、低延迟与易部署",
+          "summary": "Amlogic推出新的端侧大模型方案，面向本地推理与低延迟部署场景。",
+          "hotness": 75,
+          "link": "https://www.cls.cn/detail/2573878",
+          "source": "财联社",
+          "mentionCount": 1
+        },
+        {
+          "id": 61,
+          "title": "杰富瑞：半导体设备火爆行情将持续至2028年，利空被过度放大",
+          "summary": "杰富瑞认为AI算力需求仍将支撑半导体设备高景气，当前市场对利空反应过度。",
+          "hotness": 74,
+          "link": "https://www.cls.cn/detail/2516070",
+          "source": "财联社",
+          "mentionCount": 1
+        },
+        {
+          "id": 33,
+          "title": "美国AI算力到2028年预计增长超过五倍",
+          "summary": "HN讨论引用的预测显示，美国AI算力规模将在未来数年继续快速扩张。",
+          "hotness": 72,
+          "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+          "source": "toomuchtodo",
+          "mentionCount": 1
+        },
+        {
+          "id": 40,
+          "title": "三星电机拟斥资8000亿韩元在釜山建新MLCC产线，目标2028年量产",
+          "summary": "新产线将应对AI与自动驾驶领域激增的高容量MLCC需求。",
+          "hotness": 72,
+          "link": "https://www.ithome.com/1/048/305.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 47,
+          "title": "三星电子将废除软件能力认证考试，员工评价转向AI应用能力",
+          "summary": "三星内部能力认定标准从编程能力转向AI应用能力，反映企业人才评价体系变化。",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/048/288.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 56,
+          "title": "科大讯飞入股华飞元创人工智能科技公司",
+          "summary": "科大讯飞通过入股加码人工智能科技布局，具体业务协同尚待披露。",
+          "hotness": 68,
+          "link": "http://stock.stockstar.com/IG2026122800009223.shtml",
+          "source": "证券之星",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 2,
+          "title": "Anthropic内部Model 7曝光：可隐式求解复杂问题，不展示推理过程",
+          "summary": "The Decoder报道称，Anthropic内部“Model 7”能在不展示工作过程的情况下解决复杂问题，引发对隐式推理与可解释性的关注。",
+          "hotness": 96,
+          "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "source": "The Decoder",
+          "mentionCount": 1
+        },
+        {
+          "id": 3,
+          "title": "xAI Grok 4.8基准分数曝光：马斯克称采用1.8T循环模型，性能大幅超越1.7T版本",
+          "summary": "TestingCatalog与TIKR报道显示，Grok 4.8发布前Artificial Analysis分数已流出，马斯克称1.8T Looped模型“远超”1.7T。",
+          "hotness": 96,
+          "link": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
+          "source": "TestingCatalog AI News",
+          "mentionCount": 1
+        },
+        {
+          "id": 6,
+          "title": "OpenAI据报向精选合作伙伴测试新模型Sol",
+          "summary": "TestingCatalog称OpenAI正在小范围合作伙伴中测试新Sol模型，更多能力与发布时间尚未公开。",
+          "hotness": 95,
+          "link": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+          "source": "TestingCatalog AI News",
+          "mentionCount": 1
+        },
+        {
+          "id": 4,
+          "title": "Qwen4本地模型走红：旧RTX 3070也能获得接近付费AI订阅的体验",
+          "summary": "XDA称Qwen4是首个让老款RTX 3070本地运行体验接近付费AI订阅的模型，凸显端侧推理进步。",
+          "hotness": 94,
+          "link": "https://www.xda-developers.com/qwen4-is-the-first-local-model-that-makes-my-old-rtx-3070-feel-like-a-paid-ai-subscription/",
+          "source": "XDA",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 34,
+          "title": "hermes-agent：GitHub热门“会随你成长”的Agent项目",
+          "summary": "NousResearch的hermes-agent以约27.6万星成为热门Agent项目，主打可扩展、持续成长的智能体能力。",
+          "hotness": 94,
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "source": "NousResearch",
+          "mentionCount": 1
+        },
+        {
+          "id": 35,
+          "title": "firecrawl：为Agent提供网页知识基础设施",
+          "summary": "firecrawl以约22.4万星成为Agent工具链热门项目，帮助智能体连接网页并增强知识获取。",
+          "hotness": 92,
+          "link": "https://github.com/firecrawl/firecrawl",
+          "source": "firecrawl",
+          "mentionCount": 1
+        },
+        {
+          "id": 36,
+          "title": "ollama：本地运行Inkling、Kimi、GLM、MiniMax、DeepSeek、Qwen等模型",
+          "summary": "ollama以约19.1万星持续位居本地大模型运行工具前列，支持多种国内外开源模型。",
+          "hotness": 90,
+          "link": "https://github.com/ollama/ollama",
+          "source": "ollama",
+          "mentionCount": 1
+        },
+        {
+          "id": 5,
+          "title": "蚂蚁inclusionAI给RefineICL-2加上“No Claude”许可",
+          "summary": "蚂蚁旗下inclusionAI为RefineICL-2设置禁止Claude使用的许可条款，引发开源模型许可边界与竞争策略讨论。",
+          "hotness": 82,
+          "link": "https://mlq.ai/news/ants-inclusionai-puts-a-no-claude-license-on-its-refineicl-2-model/",
+          "source": "MLQ.ai",
+          "mentionCount": 1
+        },
+        {
+          "id": 38,
+          "title": "Hugging Face Transformers：约17万星的核心模型定义框架",
+          "summary": "Transformers仍是文本、视觉与多模态模型定义和加载的核心开源框架。",
+          "hotness": 88,
+          "link": "https://github.com/huggingface/transformers",
+          "source": "huggingface",
+          "mentionCount": 1
+        },
+        {
+          "id": 39,
+          "title": "Dify：Agentic工作流与RAG管线一体化开发平台",
+          "summary": "Dify以约16.4万星成为热门Agent/RAG开发平台，支持多模型与工具协同编排。",
+          "hotness": 86,
+          "link": "https://github.com/langgenius/dify",
+          "source": "langgenius",
+          "mentionCount": 1
+        },
+        {
+          "id": 31,
+          "title": "Intel GPU D270：软件栈已为演进中的AI模型做好准备",
+          "summary": "HN讨论关注Intel GPU D270的软件成熟度，称其已能适配不断演进的AI模型需求。",
+          "hotness": 77,
+          "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "peter_d_sherman",
+          "mentionCount": 1
+        },
+        {
+          "id": 51,
+          "title": "Intel Linux显卡驱动提速：Mesa 26.3默认启用Jay编译器",
+          "summary": "Mesa 26.3默认启用Jay着色器编译器，有望同时提升游戏与Vulkan AI性能。",
+          "hotness": 68,
+          "link": "https://www.ithome.com/1/048/281.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 9,
+          "title": "《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议",
+          "summary": "人工智能法草案12月28日提请十四届全国人大常委会第二十六次会议初次审议，定位为基础性、综合性立法。",
+          "hotness": 97,
+          "link": "https://www.ithome.com/1/048/329.htm",
+          "source": "IT之家",
+          "mentionCount": 2
+        },
+        {
+          "id": 28,
+          "title": "日本2026年度词汇“ギュられる”登顶：意为被AI淘汰抢饭碗",
+          "summary": "三省堂年度词汇“ギュられる”形容因AI被取代或淘汰，HN与中文媒体均引发热议，反映AI对就业焦虑的冲击。",
+          "hotness": 100,
+          "link": "https://www.nippon.com/en/articles/-/58275",
+          "source": "DeepLogin",
+          "mentionCount": 1
+        },
+        {
+          "id": 11,
+          "title": "“AI教父”辛顿预警：2027年AI行业可能遇到切尔诺贝利式事故",
+          "summary": "辛顿称随着模型更智能高效，人类可能面临大规模危机，并警告2027年可能出现类似切尔诺贝利的事故。",
+          "hotness": 86,
+          "link": "https://www.ithome.com/1/048/321.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 53,
+          "title": "特朗普称不会签署人工智能芯片管制法案",
+          "summary": "特朗普明确表示不会签署AI芯片管制法案，美国AI芯片出口政策走向再添不确定性。",
+          "hotness": 82,
+          "link": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/",
+          "source": "纽约时报中文网",
+          "mentionCount": 1
+        },
+        {
+          "id": 64,
+          "title": "Jump漫画平台将连载奖授予生成式AI艺术“独立”系列，引发反弹",
+          "summary": "Jump漫画平台把连载机会给到生成式AI艺术系列，引发创作者与读者对版权和创作伦理的争议。",
+          "hotness": 82,
+          "link": "https://japantoday.com/category/tech/jump-manga-platform-awards-serialization-to-generative-ai-art-'indie'-series-prompting-backlash",
+          "source": "Japan Today",
+          "mentionCount": 1
+        },
+        {
+          "id": 23,
+          "title": "AI Agent安全与责任归属成监管焦点：多份报告呼吁明确代理权限问责",
+          "summary": "围绕AI Agent安全、权限边界与责任归属的多份报告和倡议集中出现，监管机构被要求建立问责机制。",
+          "hotness": 80,
+          "link": "https://www.digitaljournal.com/article/five-ways-ai-agent-security-could-change-in-2027/",
+          "source": "Digital Journal",
+          "mentionCount": 1
+        },
+        {
+          "id": 22,
+          "title": "华盛顿全年AI安全立法缺位，加州国会议员寻求改变",
+          "summary": "洛杉矶时报称美国联邦层面AI安全立法全年进展有限，加州议员正推动新的监管路径。",
+          "hotness": 78,
+          "link": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
+          "source": "Los Angeles Times",
+          "mentionCount": 1
+        },
+        {
+          "id": 20,
+          "title": "法治舆情：加快推动具身智能立法工作",
+          "summary": "法治网关注具身智能快速发展带来的安全、责任与监管空白，呼吁加快立法。",
+          "hotness": 76,
+          "link": "http://www.legaldaily.com.cn/index/content/2026-12/28/content_9515772.html",
+          "source": "法治网",
+          "mentionCount": 1
+        },
+        {
+          "id": 32,
+          "title": "HN热议：AI在2027年仍不会做的那些事",
+          "summary": "Hacker News社区讨论AI能力边界，聚焦哪些任务在2027年仍难以被自动化。",
+          "hotness": 81,
+          "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "jaynetics",
+          "mentionCount": 1
+        },
+        {
+          "id": 60,
+          "title": "世界人工智能合作组织投入实体化运行",
+          "summary": "世界人工智能合作组织进入实体化运行阶段，全球AI治理与合作机制继续推进。",
+          "hotness": 72,
+          "link": "http://www.legaldaily.com.cn/index/content/2026-12/28/content_9515697.html",
+          "source": "法治网",
+          "mentionCount": 1
+        },
+        {
+          "id": 26,
+          "title": "佛罗里达州最高法院以AI为由呼吁增加法官编制",
+          "summary": "佛州最高法院在预算或编制讨论中援引AI影响，认为需要更多法官应对新技术带来的案件变化。",
+          "hotness": 65,
+          "link": "https://www.chronicleonline.com/news/state/florida-supreme-court-cites-artificial-intelligence-in-need-for-new-judges/article_eac4cb8e-91c1-590b-b881-d1e5ab7abc16.html",
+          "source": "chronicleonline.com",
+          "mentionCount": 1
+        }
+      ]
+    }
+  }
+}
