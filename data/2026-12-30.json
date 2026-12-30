@@ -1,0 +1,257 @@
+{
+  "overview": [
+    "谷歌确认Gemini 4模型代码在圣诞攻击中被盗，FBI介入调查，事件引发市场对AI安全的担忧并拖累科技股。",
+    "美国国会就AI安全传唤马斯克、奥特曼、扎克伯格等科技巨头CEO作证，AI监管立法升温。",
+    "OpenAI模型展现自主规划能力（写诗策划婚礼）并将恢复内部使用，同时AWS与OpenAI联合推出托管Agent服务，AI Agent加速落地。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            17,
+            48,
+            63
+          ],
+          "title": "谷歌确认Gemini 4模型代码在圣诞攻击中被盗，FBI介入调查",
+          "summary": "谷歌披露黑客攻入云端测试环境窃取两款Gemini模型代码副本，FBI已介入调查，事件引发市场对AI安全的担忧并导致科技股承压。",
+          "hotness": 98,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            0
+          ],
+          "title": "DeepSeek三大服务突发异常，本月第9次故障",
+          "summary": "DeepSeek服务再次出现异常，官方紧急修复，这是本月第9次故障，引发对其服务稳定性的关注。",
+          "hotness": 88,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            50
+          ],
+          "title": "AWS与OpenAI联合推出托管Agent服务",
+          "summary": "AWS与OpenAI合作推出托管智能体服务，降低企业部署AI Agent的门槛。",
+          "hotness": 88,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            15
+          ],
+          "title": "华为轮值董事长徐直军发表2027年新年致辞",
+          "summary": "华为强调战略聚焦与激发活力，全力以赴抓住时代机遇。",
+          "hotness": 70,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            57
+          ],
+          "title": "澳大利亚投资机构CEO离职后由AI辅助管理",
+          "summary": "Scalare Partners在CEO离职后暂不补位，由AI辅助4位合伙人分担管理职责。",
+          "hotness": 72,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            58
+          ],
+          "title": "英特尔Nova Lake NPU性能暴涨492%，支持逐级超频",
+          "summary": "英特尔下一代NPU有望大幅提升本地AI算力，并支持50MHz微调超频。",
+          "hotness": 65,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            59
+          ],
+          "title": "英特尔酷睿Ultra 7 4850K性能较前代提升32%",
+          "summary": "20核升级至24核，跑分显示性能显著提升。",
+          "hotness": 60,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            14,
+            47
+          ],
+          "title": "OpenAI模型自主写诗并策划婚礼，将恢复内部使用",
+          "summary": "OpenAI一款模型自主完成写诗和婚礼策划任务，引发关注，公司计划恢复其内部使用。",
+          "hotness": 90,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            53
+          ],
+          "title": "微软提出SMAT自管理智能体团队框架，147个智能体协作3小时写赢世界冠军方案",
+          "summary": "微软亚洲研究院等提出SMAT框架，让AI智能体自主“招兵买马”，在多智能体协作上取得突破。",
+          "hotness": 85,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            51
+          ],
+          "title": "Gemini可能借助端侧Gemma 4模型实现离线聊天",
+          "summary": "消息称Gemini或将集成端侧Gemma 4模型，支持离线对话。",
+          "hotness": 82,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            56
+          ],
+          "title": "牛津大学AI工具仅凭常规CT扫描即可提前数年预警心脏病",
+          "summary": "该AI工具能发现隐藏的心脏炎症，有望在心脏病发作前数年识别风险。",
+          "hotness": 75,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            38
+          ],
+          "title": "Show HN: Trapman——面向AI攻击智能体的无尽蜜罐迷宫",
+          "summary": "Trapman项目在Hacker News发布，提供针对AI攻击智能体的蜜罐迷宫，用于诱捕和防御。",
+          "hotness": 60,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            29,
+            32,
+            34
+          ],
+          "title": "美国国会就AI安全传唤科技巨头CEO作证",
+          "summary": "马斯克、奥特曼、扎克伯格等科技领袖将就AI安全问题在国会作证，立法监管呼声升温。",
+          "hotness": 92,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            35
+          ],
+          "title": "索尼更新PlayStation隐私政策，加入用户无法退出的AI规则",
+          "summary": "索尼在隐私政策中新增AI相关条款，用户无法选择退出，引发Hacker News热议。",
+          "hotness": 88,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            4,
+            49,
+            54
+          ],
+          "title": "Anthropic新数据政策与Claude隐私争议引发反弹",
+          "summary": "Anthropic针对Opus模型的新数据政策及Claude Desktop隐私问题引发用户不满，OpenAI借机补刀并重置额度。",
+          "hotness": 85,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            36
+          ],
+          "title": "研究称每起“失控AI”事件都是被提示诱导的",
+          "summary": "Hacker News热议文章指出，所谓“失控AI”事件实际都是被提示词引导所致。",
+          "hotness": 84,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            55
+          ],
+          "title": "AI魔法对轰：企业用AI折磨消费者，人类客服被用户AI逼疯",
+          "summary": "彭博社报道，AI智能体普及后客服人员发现对面“客户”也是机器人，双方陷入自动化对抗。",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/049/472.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": [
+            21
+          ],
+          "title": "苹果资深开发者哀叹GPT-6等AI正瓦解传统软件护城河",
+          "summary": "开发者称AI冲击传统软件行业，“软件时代”正走向终结。",
+          "hotness": 75,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            39
+          ],
+          "title": "Hacker News讨论：英国就业岗位正被AI“吞噬”",
+          "summary": "相关讨论引发对AI取代工作的担忧。",
+          "hotness": 64,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            37
+          ],
+          "title": "Hacker News讨论：AI让一切听起来都一样",
+          "summary": "关于AI生成内容同质化的讨论。",
+          "hotness": 62,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            40
+          ],
+          "title": "Hacker News提问：AI的终局是什么？",
+          "summary": "社区深度讨论AI的长期影响。",
+          "hotness": 58,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            33
+          ],
+          "title": "Character.AI破产出售中总检察长获得隐私与AI安全保护",
+          "summary": "在Character.AI破产出售中，总检察长争取到用户隐私和AI安全保护条款。",
+          "hotness": 55,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        },
+        {
+          "id": [
+            31
+          ],
+          "title": "丈夫构建AI agent改变婚姻关系",
+          "summary": "一则个人故事引发对AI agent介入生活的讨论。",
+          "hotness": 50,
+          "link": "https://news.mydrivers.com/1/1176/1176800.htm"
+        }
+      ]
+    }
+  }
+}
