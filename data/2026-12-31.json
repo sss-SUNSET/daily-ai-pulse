@@ -1,0 +1,254 @@
+{
+  "overview": [
+    "Google确认Gemini AI模型代码在圣诞网络攻击中被窃，FBI介入调查；Anthropic同期击退模型入侵企图，AI模型安全与窃取风险升级。",
+    "国内模型与多模态加速：阿里通义千问发布Qwen-Image-3.5，支持100+轮图像编辑；DeepSeek新模型在黑客测试中19秒完成突破。",
+    "xAI宣布Grok 5部分测试超越所有公开前沿模型；SpaceX被曝秘密使用Anthropic Claude训练Grok，模型使用合规争议升温。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 56,
+          "title": "OpenAI硬件副总裁：模型推动算力基础设施进化，不排除自建晶圆厂",
+          "summary": "OpenAI硬件副总裁Richard Ho称AI模型正推动算力物理基础设施演进，未来不排除自建晶圆厂以优化芯片设计与供应。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/050/101.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 57,
+          "title": "微软Office掌门人称ChatGPT、Claude等AI办公软件只是“玩具”",
+          "summary": "微软Office负责人Sumit Chauhan表示，ChatGPT和Claude等AI原生办公工具尚属“玩具”，Office在企业和文档工作流中仍具优势。",
+          "hotness": 82,
+          "link": "https://www.ithome.com/1/050/099.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 20,
+          "title": "AI数据中心用电激增，美国下令老旧燃煤电厂延迟退役",
+          "summary": "AI数据中心用电需求上升，美国能源部动用紧急权力要求明尼苏达州谢尔科燃煤电厂机组延后退役至明年3月，凸显算力能源压力。",
+          "hotness": 76,
+          "link": "https://www.ithome.com/1/050/154.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 12,
+          "title": "Google再撤下Pixel AI功能，此前发布时曾大力宣传",
+          "summary": "Google确认撤下又一项曾在Pixel发布时重点宣传的AI功能，反映端侧AI功能落地与产品承诺之间的落差。",
+          "hotness": 72,
+          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "source": "The Verge",
+          "mentionCount": 1
+        },
+        {
+          "id": 59,
+          "title": "具身智能加速落地：北京石景山发布十大物理AI场景，吉利EvaBot拟明年进厂进店",
+          "summary": "北京石景山发布十大物理AI应用场景推动具身智能落地；吉利披露EvaBot明年拟在特定工厂与门店场景使用，车间“最后几米”成为产业化焦点。（综合 id: 22,23,59）",
+          "hotness": 68,
+          "link": "https://www.ithome.com/1/050/097.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 14,
+          "title": "总台联合9大高校发布2027年人工智能十大趋势",
+          "summary": "中央广播电视总台联合工信部研究院及北大、北航、复旦、上海交大等高校发布2027年AI十大趋势，覆盖技术、产业与治理方向。",
+          "hotness": 68,
+          "link": "https://www.ithome.com/1/050/180.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 31,
+          "title": "投资者将太空视为AI基础设施押注的延伸",
+          "summary": "路透报道称，投资者正把太空数据中心、通信等方向视为AI基础设施投资的新延伸，算力竞争向轨道与更广基础设施扩展。",
+          "hotness": 66,
+          "link": "https://www.reuters.com/legal/government/investors-eye-space-extension-ai-infrastructure-bets-2026-12-30/",
+          "source": "Reuters",
+          "mentionCount": 1
+        },
+        {
+          "id": 60,
+          "title": "Frore为博通3000W AI XPU开发定制3D冷板",
+          "summary": "Frore Systems与博通合作，为基于3.5D XDSiP平台的3000W AI XPU提供LiquidJet超短回路定制散热方案，面向高功率AI芯片。",
+          "hotness": 62,
+          "link": "https://www.ithome.com/1/050/094.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 5,
+          "title": "阿里通义千问发布Qwen-Image-3.5，支持100+轮图像编辑",
+          "summary": "Qwen-Image-3.5面向多轮图像编辑场景，支持超过100轮连续编辑，体现国内多模态模型在交互式创作上的新进展。",
+          "hotness": 96,
+          "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "source": "MarkTechPost",
+          "mentionCount": 1
+        },
+        {
+          "id": 55,
+          "title": "马斯克称Grok 5部分测试表现超越所有已公开发布前沿模型",
+          "summary": "马斯克表示xAI下一代模型Grok 5在部分基于特斯拉和SpaceX真实工程的基准测试中，已超越所有公开发布的前沿模型。",
+          "hotness": 92,
+          "link": "https://www.ithome.com/1/050/104.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 47,
+          "title": "DeepSeek新模型在黑客测试中击败对手，最快19秒完成突破",
+          "summary": "报道称DeepSeek新模型在黑客攻防基准测试中表现优于竞品，最快19秒即完成突破，引发对模型攻击与防御能力的关注。",
+          "hotness": 95,
+          "link": "https://mezha.ua/en/news/deepseek-new-model-is-the-best-in-the-world-at-cyberattacks-318747/",
+          "source": "Mezha",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 42,
+          "title": "Ollama支持Kimi、GLM、MiniMax、DeepSeek等模型本地运行",
+          "summary": "Ollama在GitHub星标约19.2万，支持Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma等模型，是开源模型本地部署的重要入口。",
+          "hotness": 91,
+          "link": "https://github.com/ollama/ollama",
+          "source": "ollama",
+          "mentionCount": 1
+        },
+        {
+          "id": 40,
+          "title": "NousResearch的hermes-agent成为GitHub热门Agent项目",
+          "summary": "hermes-agent在GitHub收获超27.8万星，定位为可随用户成长的Agent工具，反映开源智能体框架持续升温。",
+          "hotness": 88,
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "source": "NousResearch",
+          "mentionCount": 1
+        },
+        {
+          "id": 44,
+          "title": "Hugging Face Transformers继续领跑模型定义框架",
+          "summary": "Transformers在GitHub星标约17万，仍是文本、视觉和多模态模型定义与加载的核心开源框架。",
+          "hotness": 88,
+          "link": "https://github.com/huggingface/transformers",
+          "source": "huggingface",
+          "mentionCount": 1
+        },
+        {
+          "id": 41,
+          "title": "Firecrawl成为Agent网页知识基础设施热门项目",
+          "summary": "Firecrawl在GitHub星标约22.6万，定位为连接Agent与Web内容的知识基础设施，帮助智能体获取更干净的网页数据。",
+          "hotness": 84,
+          "link": "https://github.com/firecrawl/firecrawl",
+          "source": "firecrawl",
+          "mentionCount": 1
+        },
+        {
+          "id": 45,
+          "title": "Dify提供Agentic工作流与RAG流水线开源平台",
+          "summary": "Dify在GitHub星标约16.4万，支持Agentic工作流、RAG流水线及多模型与工具协同，是企业级AI应用开发热门选择。",
+          "hotness": 84,
+          "link": "https://github.com/langgenius/dify",
+          "source": "langgenius",
+          "mentionCount": 1
+        },
+        {
+          "id": 28,
+          "title": "Amazon SageMaker HyperPod新增生成式AI推理优化建议",
+          "summary": "AWS在SageMaker HyperPod集群上提供生成式AI推理优化建议，帮助用户针对推理负载调优资源配置与性能。",
+          "hotness": 58,
+          "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "source": "Amazon Web Services",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 7,
+          "title": "Google确认Gemini 4等两款AI模型代码在圣诞攻击中被窃，FBI介入调查",
+          "summary": "Google确认黑客在圣诞网络攻击中窃取两款Gemini AI模型代码，FBI已展开调查；同期Anthropic也披露击退针对其模型的入侵尝试，模型权重是否泄露仍受关注。（综合 id: 1,2,3,4,6,7,8,9,10,11,46,48,49,50,51）",
+          "hotness": 99,
+          "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "source": "The Hacker News",
+          "mentionCount": 1
+        },
+        {
+          "id": 34,
+          "title": "SpaceX被曝秘密使用Anthropic Claude模型训练Grok，引发合规争议",
+          "summary": "多份报道称SpaceX/xAI工程师秘密利用Anthropic的Claude模型训练Grok，Hacker News相关讨论达472分/393评论；事件涉及模型使用许可与数据合规。（综合 id: 0,26,34）",
+          "hotness": 100,
+          "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "mraniki",
+          "mentionCount": 2
+        },
+        {
+          "id": 52,
+          "title": "法庭文件披露前OpenAI与Anthropic研究员曾推动降低安全标准",
+          "summary": "法庭文件显示，前OpenAI和Anthropic研究人员曾详细讨论降低安全标准的努力，引发对前沿实验室安全治理的担忧。",
+          "hotness": 78,
+          "link": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
+          "source": "The Japan Times",
+          "mentionCount": 1
+        },
+        {
+          "id": 13,
+          "title": "Anthropic Opus模型新数据政策引发用户反弹",
+          "summary": "Anthropic针对Opus模型调整数据使用政策，被指扩大训练与数据留存范围，引发开发者和用户不满。",
+          "hotness": 76,
+          "link": "https://www.theinformation.com/newsletters/applied-ai/anthropics-new-data-policy-opus-model-sparks-backlash",
+          "source": "The Information",
+          "mentionCount": 1
+        },
+        {
+          "id": 38,
+          "title": "Meta AI负责人为辱骂言论道歉：曾称人类“愚蠢”并使用歧视词",
+          "summary": "Meta AI负责人就使用歧视性词汇及称人类“愚蠢”的言论公开道歉，事件在社区引发对AI高管言论与价值观的批评。",
+          "hotness": 70,
+          "link": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+          "source": "saikatsg",
+          "mentionCount": 1
+        },
+        {
+          "id": 35,
+          "title": "Hacker News热议“没人要求这样的AI未来”",
+          "summary": "Hacker News上关于AI未来走向的反思帖获181分/197评论，讨论集中在AI产品化、就业与社会接受度。",
+          "hotness": 73,
+          "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "7777777phil",
+          "mentionCount": 1
+        },
+        {
+          "id": 32,
+          "title": "澳大利亚获奖作家被指大量使用生成式AI创作",
+          "summary": "一名出道年即获多个文学奖的澳大利亚作家被指控大量使用生成式AI写作，版权与创作诚信争议再起。",
+          "hotness": 68,
+          "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+          "source": "The Guardian",
+          "mentionCount": 1
+        },
+        {
+          "id": 36,
+          "title": "西班牙逮捕涉嫌利用AI攻击交通管理机构的男子",
+          "summary": "西班牙警方逮捕一名嫌疑人，其涉嫌发动AI驱动的网络攻击入侵交通管理机构系统，凸显AI被用于自动化攻击的风险。",
+          "hotness": 65,
+          "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+          "source": "danirod",
+          "mentionCount": 1
+        }
+      ]
+    }
+  }
+}
