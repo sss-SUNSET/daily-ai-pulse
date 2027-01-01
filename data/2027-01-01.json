@@ -1,0 +1,331 @@
+{
+  "overview": [
+    "xAI 的 Grok 5 测试版上线，首批面向 Ultra 订阅用户与受邀测试者，Grok Bot 首次回复速度提升约 60%，但尚无公开释放时间。",
+    "AI 核心模型商业秘密风险升温：Google Gemini 代码被盗、Anthropic 同期遭入侵未遂；SpaceX 还被指长期使用 Anthropic Claude 改进 Grok。",
+    "OpenAI 跨年夜开源 55 篇由内部 AI 模型生成的数学研究手稿，覆盖广义相对论、流体力学等领域；同时阿里 Qwen-Audio-4 语音模型评测显示其 ASR 精度领先 GPT Transcribe。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": [
+            12
+          ],
+          "title": "美国批准第二座太空数据中心：英伟达押注 Starcloud，最多 8.8 万颗算力卫星",
+          "summary": "美国 FCC 批准英伟达投资的 Starcloud 建设太空数据中心，最多可运营 8.8 万颗 AI 算力卫星，算力基础设施加速向轨道延伸。",
+          "hotness": 85,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            17
+          ],
+          "title": "特斯拉首次公开第三代 Optimus：可 1v1 踢足球、配合抬三人座沙发",
+          "summary": "特斯拉发布第三代 Optimus 实际运行画面，演示其运动控制与多人协作能力，人形机器人能力再进化。",
+          "hotness": 86,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            52
+          ],
+          "title": "英伟达 2026 年股价大跌近 28%，市值蒸发 2.52 万亿美元",
+          "summary": "截至 2026 年最后交易日，英伟达年度股价下跌 27.69%，市值蒸发 2.52 万亿美元，创 2022 年以来最差年度表现。",
+          "hotness": 83,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            54
+          ],
+          "title": "微软承认 Excel Copilot 初期“不出色”，第三方测试称曾算错 22.7 万美元",
+          "summary": "微软 Office 负责人坦言 Excel Copilot 上线初期表现不佳，第三方测试还发现其曾出现高达 22.7 万美元的计算错误。",
+          "hotness": 76,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            22,
+            60,
+            61
+          ],
+          "title": "华为算力链热度升温：昇腾百万颗发货后，国产算力卡进入集群交付关键期",
+          "summary": "昇腾百万颗发货后，国产算力卡竞争焦点转向集群交付；中石科技称 TIM 产品送样验证正有序推进。",
+          "hotness": 79,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            20,
+            23,
+            25
+          ],
+          "title": "中国 AI 政策密集推进：国家标准周举办，深圳发布“人工智能+”攻关清单",
+          "summary": "2026 人工智能“标准周”在北京亦庄举办并发布重磅国家标准；深圳同期发布“人工智能+”场景联合攻关重点项目并启用模力营新主营。",
+          "hotness": 77,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            37
+          ],
+          "title": "微软 AI 负责人发布 2027 年 15 条预测",
+          "summary": "微软 AI 负责人给出 15 条 2027 年预测，涉及模型能力演进、智能体普及与企业 AI 落地趋势。",
+          "hotness": 68,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            59,
+            63
+          ],
+          "title": "具身智能竞争转向规模化交付，虹软科技加码端侧感知",
+          "summary": "业内预计具身智能竞争将转向规模化交付；虹软科技称视觉底座正延伸至具身智能场景，优势在端侧感知与多传感器融合。",
+          "hotness": 66,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            64
+          ],
+          "title": "16 家公募展望 2027：算力扩张或放缓，硬件端先承压",
+          "summary": "多家公募机构认为 2027 年算力扩张可能放缓，硬件端先承压，市场关注点或转向应用与效率。",
+          "hotness": 65,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            62
+          ],
+          "title": "开箱即用科研一体机：一台机器集成算力、科学大模型与科研智能体",
+          "summary": "面向科研场景的一体机方案将算力、科学大模型与科研智能体打包集成，主打开箱即用。",
+          "hotness": 62,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": [
+            2,
+            3,
+            4,
+            53
+          ],
+          "title": "Grok 5 测试版上线：首次回复提速约 60%，仅面向 Ultra 与受邀用户",
+          "summary": "SpaceXSI 推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放；Grok Bot 首次回复速度提升约 60%，暂无公开释放时间。",
+          "hotness": 98,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            0,
+            1
+          ],
+          "title": "Qwen-Audio-4 语音模型评测曝光：ASR 精度胜 GPT Transcribe，TTS 与 Ming 3.0 竞争",
+          "summary": "阿里 Qwen-Audio-4 的 ASR 精度超过 GPT Transcribe，但速度落后；TTS 版本则与 Ming 3.0 在 Elo 表现与 MIT 权重路线上形成竞争。",
+          "hotness": 94,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            13
+          ],
+          "title": "OpenAI 跨年夜开源 55 篇 AI 生成数学研究手稿，覆盖广义相对论与数论",
+          "summary": "OpenAI 更新 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论。",
+          "hotness": 90,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": [
+            38
+          ],
+          "title": "hermes-agent 约 27.8 万星标：定位“与你共同成长”的通用 Agent",
+          "summary": "NousResearch 的 hermes-agent 以约 27.8 万星标居前，定位可随用户成长的通用 Agent 工具。",
+          "hotness": 98,
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "source": "NousResearch",
+          "mentionCount": 1
+        },
+        {
+          "id": [
+            39
+          ],
+          "title": "ollama 约 19.2 万星标：本地运行 Kimi、GLM、DeepSeek、Qwen 等模型",
+          "summary": "ollama 支持 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等多种模型本地运行。",
+          "hotness": 96,
+          "link": "https://github.com/ollama/ollama",
+          "source": "ollama",
+          "mentionCount": 1
+        },
+        {
+          "id": [
+            43
+          ],
+          "title": "paperclip 约 12.6 万星标：团队级开源 Agent 工作管理应用",
+          "summary": "paperclip 定位开源 Agent 工作管理应用，反映企业 Agent 工具链持续升温。",
+          "hotness": 90,
+          "link": "https://github.com/paperclipai/paperclip",
+          "source": "paperclipai",
+          "mentionCount": 1
+        },
+        {
+          "id": [
+            44
+          ],
+          "title": "Blender 新开源渲染引擎 Tambora 登场：最高提速 58 倍，33 秒出 624 帧",
+          "summary": "独立开发者发布面向 Blender 的免费开源渲染引擎 Tambora，最高提速 58 倍，并支持实时渲染。",
+          "hotness": 72,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": [
+            6,
+            7,
+            8,
+            10,
+            11
+          ],
+          "title": "AI 模型窃密潮：Google Gemini 代码被盗，Anthropic 同期遭入侵未遂",
+          "summary": "多源报道称 Google Gemini AI 模型代码遭窃，Anthropic 同期挫败针对其模型的入侵尝试；Google 曾警告该模型可能造成“严重规模伤害”。",
+          "hotness": 95,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            5,
+            9
+          ],
+          "title": "SpaceX 被指用 Anthropic Claude 改进 Grok 超一年，引发训练来源争议",
+          "summary": "报道称 SpaceX 曾使用竞争对手 Anthropic 的 Claude 模型改进 Grok 超过一年，引发模型训练来源与商业合规争议。",
+          "hotness": 87,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            15
+          ],
+          "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉",
+          "summary": "Anthropic 工程负责人就 Claude 涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计并加大投入。",
+          "hotness": 80,
+          "link": "https://www.ithome.com/1/050/716.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": [
+            28
+          ],
+          "title": "纽约州 AI 安全法 1 月 1 日生效：重复违规最高罚 300 万美元",
+          "summary": "纽约州 AI 安全法正式生效，对重复违规者最高可处以 300 万美元罚款，监管重点覆盖模型安全与透明度。",
+          "hotness": 86,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            26,
+            30
+          ],
+          "title": "五名民主党州长联合发布 AI 安全监管政策蓝图",
+          "summary": "五名州长呼吁在州层面建立 AI 模型测试、风险披露与执法框架，马里兰州长公开说明相关监管诉求。",
+          "hotness": 82,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            32
+          ],
+          "title": "斯里兰卡“学院”被曝培训数百人用 AI 向英国投放仇恨内容",
+          "summary": "Hacker News 热议：斯里兰卡一所谓“学院”培训数百人，利用 AI 生成仇恨内容并向英国平台大量投放，显示生成式 AI 滥用产业化。",
+          "hotness": 88,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            33
+          ],
+          "title": "加州禁止不标注 AI 生成内容的免费 AI 图片工具",
+          "summary": "加州新规要求免费 AI 图片工具对生成内容进行标识，否则不得提供，引发合规成本与创作自由讨论。",
+          "hotness": 80,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            34
+          ],
+          "title": "AI 审计科学论文引发争议：是诚实错误还是学术欺诈？",
+          "summary": "AI 工具被用于审计科学论文，围绕其可靠性、误判风险与学术问责边界产生大量讨论。",
+          "hotness": 74,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            35
+          ],
+          "title": "Hacker News 热帖：AI 并未失控，失控的是其 CEO",
+          "summary": "热帖认为真正需要约束的是追逐利益的 AI 公司 CEO，讨论聚焦企业治理与责任边界。",
+          "hotness": 73,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            36
+          ],
+          "title": "评论称 Google 将用户同意视为 AI 竞赛中的“减速带”，代价约 10 亿美元",
+          "summary": "相关评论称 Google 在 AI 竞赛中把用户同意当作“减速带”，隐私争议被估算为约 10 亿美元代价。",
+          "hotness": 74,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            27
+          ],
+          "title": "AI 先驱主张：必须阻止 AI 系统自主赚取收入",
+          "summary": "有 AI 先驱呼吁禁止 AI 自主赚钱，防止经济目标脱离人类控制。",
+          "hotness": 68,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            29
+          ],
+          "title": "Salesforce 公布 Agentic AI 安全与测试计划",
+          "summary": "Salesforce 公布面向自主智能体的安全与测试框架，强调权限、行为与风险验证。",
+          "hotness": 67,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            56
+          ],
+          "title": "新版《银监法》通过：新增对信息、数字、人工智能技术开展业务的监管",
+          "summary": "全国人大通过新版《银监法》，新增对信息、数字与人工智能技术开展金融业务的监管条款。",
+          "hotness": 73,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        },
+        {
+          "id": [
+            58
+          ],
+          "title": "江苏公告生成式人工智能服务备案信息",
+          "summary": "江苏网信办公告 2026 年 12 月 31 日生成式人工智能服务已备案信息，地方合规备案持续推进。",
+          "hotness": 64,
+          "link": "https://www.orcarouter.ai/zh-CN/blog/qwen-audio-4-asr-vs-gpt-transcribe"
+        }
+      ]
+    }
+  }
+}
