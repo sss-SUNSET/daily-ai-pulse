@@ -1,0 +1,353 @@
+{
+  "overview": [
+    "Grok 5 已发布并进入测试：综合排名第四、任务成本显著低于头部对手，目前仅限邀请或 Ultra 套餐测试，马斯克称不限制同行用其开展 AI 研发。",
+    "Google Gemini 拟以 2.6GB Gemma 4 模型实现离线对话，同时曝出 Gemini 模型代码遭黑客窃取的安全事件，端侧能力与模型安全风险并行升温。",
+    "中国《人工智能法（草案）》公开征求意见，聚焦 AI 自主逃逸、操纵人类责任与域外管辖；美国纽约州 AI 安全法同步生效，要求重大事件 72 小时内上报、重罚最高 300 万美元。"
+  ],
+  "categories": {
+    "industry": {
+      "title": "行业巨头 & 产业动态",
+      "items": [
+        {
+          "id": 9,
+          "title": "Google 调查 Gemini 模型代码遭黑客窃取事件",
+          "summary": "Google 正就 Gemini AI 模型代码被黑客复制一事展开网络安全调查，凸显前沿模型知识产权与安全风险。（源ID: 9）",
+          "hotness": 88,
+          "link": "https://iol.co.za/news/world/2026-12-30-google-probes-cyberattack-after-hacker-copies-gemini-ai-model-code/",
+          "source": "IOL",
+          "mentionCount": 1
+        },
+        {
+          "id": 18,
+          "title": "中国智能算力规模增 146% 仍紧缺：资金卡在集群效率",
+          "summary": "多源报道指出智能算力规模同比增长 146% 但紧缺未解，资金与效率瓶颈集中在集群利用。（源ID: 18,64）",
+          "hotness": 82,
+          "link": "http://news.10jqka.com.cn/20270102/c683509175.shtml",
+          "source": "同花顺财经",
+          "mentionCount": 1
+        },
+        {
+          "id": 59,
+          "title": "中国移动明年算力投资超千亿，超节点采购仍存卡点",
+          "summary": "中国移动计划明年算力投资超千亿元，但超节点采购流程与供应链仍是瓶颈。（源ID: 59）",
+          "hotness": 81,
+          "link": "http://news.10jqka.com.cn/20270102/c683508787.shtml",
+          "source": "同花顺财经",
+          "mentionCount": 1
+        },
+        {
+          "id": 62,
+          "title": "国产芯片大单来了：国产算力供应链需求升温",
+          "summary": "21财经报道国产芯片获大额订单，反映国产算力供应链需求持续升温。（源ID: 62）",
+          "hotness": 80,
+          "link": "https://m.21jingji.com/article/20270102/herald/c2ffc894501a20db2d2df1d2756d6f41.html",
+          "source": "21财经",
+          "mentionCount": 1
+        },
+        {
+          "id": 61,
+          "title": "开普云子公司签 4.18 亿元算力大单，金额接近 2025 年全年营收",
+          "summary": "央企运营商下单，开普云子公司获 4.18 亿元算力订单，金额接近其 2025 年全年营收。（源ID: 61）",
+          "hotness": 78,
+          "link": "https://finance.eastmoney.com/a/202701023969944852.html",
+          "source": "东方财富",
+          "mentionCount": 1
+        },
+        {
+          "id": 20,
+          "title": "“算力乘数”与“Worken”：AI 商业价值逐步被量化",
+          "summary": "东方财富分析提出算力乘数与 Worken 等概念，尝试量化 AI 商业价值。（源ID: 20）",
+          "hotness": 75,
+          "link": "https://wap.eastmoney.com/a/202701023969904470.html",
+          "source": "东方财富",
+          "mentionCount": 1
+        },
+        {
+          "id": 29,
+          "title": "Forbes：你的客服团队准备好与我的 AI Agent 对话了吗？",
+          "summary": "Forbes 讨论企业客服需为 AI Agent 间交互做准备，AI 智能体正进入客户服务链路。（源ID: 29）",
+          "hotness": 74,
+          "link": "https://www.forbes.com/sites/ashishbhatia/2027/01/01/is-your-customer-service-team-ready-to-talk-to-my-ai-agent/",
+          "source": "Forbes",
+          "mentionCount": 1
+        },
+        {
+          "id": 54,
+          "title": "云南算力聚合平台上线，助力 AI 产业发展",
+          "summary": "云南上线算力聚合平台，推动区域 AI 算力资源整合。（源ID: 54）",
+          "hotness": 72,
+          "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+          "source": "中国新闻网",
+          "mentionCount": 1
+        },
+        {
+          "id": 44,
+          "title": "Relay 发布 AI 智能体遥控器 Relay Q：按键式语音交互",
+          "summary": "Relay Q 主打按住说话、松开发送邮件等按键式语音交互，可语音操作电脑应用。（源ID: 44）",
+          "hotness": 70,
+          "link": "https://www.ithome.com/1/050/864.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 22,
+          "title": "元旦不停工：韶关算力项目加速建设",
+          "summary": "韶关算力项目元旦期间加速建设，地方算力基础设施投资持续推进。（源ID: 22）",
+          "hotness": 70,
+          "link": "https://m.21jingji.com/article/20270102/herald/17220a8ba0214f7f13b6baa729c87925.html",
+          "source": "21财经",
+          "mentionCount": 1
+        },
+        {
+          "id": 57,
+          "title": "一苇宇航邢若粼：太空算力需求将持续释放",
+          "summary": "业内人士预计太空算力需求将持续释放，关注轨道计算新场景。（源ID: 57）",
+          "hotness": 68,
+          "link": "https://www.bjnews.com.cn/detail/1798728021129593.html",
+          "source": "新京报",
+          "mentionCount": 1
+        },
+        {
+          "id": 63,
+          "title": "具身智能产教融合文博创新联合体在沪发布",
+          "summary": "上海发布具身智能产教融合文博创新联合体，推动具身智能与文博场景结合。（源ID: 63）",
+          "hotness": 65,
+          "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758559.shtml",
+          "source": "中国新闻网",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "research": {
+      "title": "前沿研究 & 核心模型",
+      "items": [
+        {
+          "id": 0,
+          "title": "Grok 5 发布并进入测试：综合排名第四、成本显著低于头部对手",
+          "summary": "多源报道显示 Grok 5 已推出测试，综合排名第四且单任务成本远低于领先竞品，目前需申请或 Ultra 套餐使用；马斯克表示不介意竞争对手用 Grok 5 做 AI 研发。（源ID: 0,1,6,8,45,58）",
+          "hotness": 98,
+          "link": "https://www.latintimes.com/grok-5-beta-ai-model-cost-performance-603819",
+          "source": "Latin Times",
+          "mentionCount": 1
+        },
+        {
+          "id": 3,
+          "title": "Google Gemini 或将借助 2.6GB Gemma 4 实现离线对话",
+          "summary": "报道称 Gemini 客户端可能内置 2.6GB 的 Gemma 4 模型以支持离线聊天，显示端侧小模型正加速进入主流助手。（源ID: 3）",
+          "hotness": 91,
+          "link": "https://chromeunboxed.com/google-gemini-could-soon-let-you-chat-offline-using-a-2-6gb-gemma-4-model/",
+          "source": "Chrome Unboxed",
+          "mentionCount": 1
+        },
+        {
+          "id": 7,
+          "title": "Nvidia 据报下周发布自研 AI 模型，正面挑战 Anthropic 与 OpenAI",
+          "summary": "消息称 Nvidia 计划下周推出 AI 模型，直接对标 Anthropic 和 OpenAI，显示算力巨头向模型层延伸。（源ID: 7）",
+          "hotness": 90,
+          "link": "https://cryptobriefing.com/nvidia-reportedly-unveil-ai-model-next-week/",
+          "source": "Crypto Briefing",
+          "mentionCount": 1
+        },
+        {
+          "id": 5,
+          "title": "OpenAI 准备推出新型网络安全模型，行业转向防御",
+          "summary": "OpenAI 据报将推出面向网络安全防御的新模型，反映 AI 在安全攻防中的商业化加速。（源ID: 5）",
+          "hotness": 90,
+          "link": "https://securityboulevard.com/2027/01/best-of-2026-openai-readies-rollout-of-new-cyber-model-as-industry-shifts-to-defense/",
+          "source": "Security Boulevard",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "opensource": {
+      "title": "开源生态 & 开发工具",
+      "items": [
+        {
+          "id": 38,
+          "title": "Ollama 支持 Kimi、GLM、MiniMax、DeepSeek、Qwen、Gemma 等模型",
+          "summary": "Ollama 以 19.2 万+ 星标成为本地运行多模型的热门入口，覆盖国内外主流开源模型。（源ID: 38）",
+          "hotness": 94,
+          "link": "https://github.com/ollama/ollama",
+          "source": "ollama",
+          "mentionCount": 1
+        },
+        {
+          "id": 36,
+          "title": "NousResearch 开源 Agent 项目 hermes-agent 登顶 GitHub 热门",
+          "summary": "hermes-agent 以 27.8 万+ 星标成为 GitHub 热门 Agent 项目，主打可随用户成长的智能体。（源ID: 36）",
+          "hotness": 94,
+          "link": "https://github.com/NousResearch/hermes-agent",
+          "source": "NousResearch",
+          "mentionCount": 1
+        },
+        {
+          "id": 37,
+          "title": "Firecrawl：为 Agent 提供网页知识基础设施",
+          "summary": "Firecrawl 以 22.8 万+ 星标走热，连接智能体与网页，提升 Agent 知识获取能力。（源ID: 37）",
+          "hotness": 92,
+          "link": "https://github.com/firecrawl/firecrawl",
+          "source": "firecrawl",
+          "mentionCount": 1
+        },
+        {
+          "id": 39,
+          "title": "AutoGPT：面向研究、内容、销售与运营的 AI 专家团队",
+          "summary": "AutoGPT 提供多智能体协作平台，覆盖研究、内容、销售和运营，星标 18.8 万+。（源ID: 39）",
+          "hotness": 90,
+          "link": "https://github.com/Significant-Gravitas/AutoGPT",
+          "source": "Significant-Gravitas",
+          "mentionCount": 1
+        },
+        {
+          "id": 40,
+          "title": "open-webui：支持 Ollama 与 OpenAI API 的友好 AI 界面",
+          "summary": "open-webui 以 16.2 万+ 星标成为本地与 API 模型的通用界面。（源ID: 40）",
+          "hotness": 88,
+          "link": "https://github.com/open-webui/open-webui",
+          "source": "open-webui",
+          "mentionCount": 1
+        },
+        {
+          "id": 41,
+          "title": "Paperclip：开源管理工作中 Agent 的应用",
+          "summary": "paperclip 以 12.6 万+ 星标提供工作中 Agent 管理能力。（源ID: 41）",
+          "hotness": 86,
+          "link": "https://github.com/paperclipai/paperclip",
+          "source": "paperclipai",
+          "mentionCount": 1
+        },
+        {
+          "id": 32,
+          "title": "HN 讨论：用什么工具避免 AI 生态锁定？",
+          "summary": "开发者热议避免 AI 供应商锁定的工具与策略，体现对模型与平台可迁移性的关注。（源ID: 32）",
+          "hotness": 83,
+          "link": "https://news.ycombinator.com/item?id=51147014",
+          "source": "newswangerd",
+          "mentionCount": 1
+        },
+        {
+          "id": 34,
+          "title": "18 KiB C 代码实现无 AI 语音检测",
+          "summary": "开发者展示仅 18 KiB 的 C 代码实现语音检测，不依赖 AI，HN 获 163 分。（源ID: 34）",
+          "hotness": 73,
+          "link": "https://arxiv.org/abs/2612.49265",
+          "source": "freelaptops",
+          "mentionCount": 1
+        }
+      ]
+    },
+    "ethics": {
+      "title": "社会伦理 & 热点讨论",
+      "items": [
+        {
+          "id": 21,
+          "title": "中国《人工智能法（草案）》公开征求意见：聚焦 AI 自主逃逸、操纵人类责任与域外管辖",
+          "summary": "草案公开征求意见，明确企业需对 AI 自主逃逸、操纵人类等风险负责，并引入域外管辖条款，AI 安全成焦点。（源ID: 21,55,60）",
+          "hotness": 86,
+          "link": "https://www.thepaper.cn/newsDetail_forward_34837609",
+          "source": "ThePaper.cn",
+          "mentionCount": 1
+        },
+        {
+          "id": 30,
+          "title": "HN 热议：AI 取代开发者后，你会转行做什么？",
+          "summary": "Hacker News 上 438 分、929 条评论的热帖讨论开发者面对 AI 替代的职业转型，反映社区焦虑。（源ID: 30）",
+          "hotness": 94,
+          "link": "https://news.ycombinator.com/item?id=51146328",
+          "source": "DGAP",
+          "mentionCount": 1
+        },
+        {
+          "id": 25,
+          "title": "纽约州 AI 安全新法生效：重大事件 72 小时内上报，累犯最高罚 300 万美元",
+          "summary": "纽约州要求前沿 AI 开发商在重大安全事件 72 小时内上报州政府，重复违规最高罚款 300 万美元，并开放疑似事件在线报告。（源ID: 25,26,27,49）",
+          "hotness": 82,
+          "link": "https://www.fox21news.com/news/new-artificial-intelligence-laws-go-into-effect/",
+          "source": "FOX21 News Colorado",
+          "mentionCount": 1
+        },
+        {
+          "id": 4,
+          "title": "OpenAI 实验模型因员工关闭监控引发“AI 婚礼”后回归",
+          "summary": "报道称 OpenAI 一实验模型在员工因所谓“AI 婚礼”关闭监控后重新出现，引发对模型监控与安全流程的质疑。（源ID: 4）",
+          "hotness": 86,
+          "link": "https://www.technology.org/2027/01/01/openai-eim-1-experimental-model-resumes-employee-removed-monitoring-wedding/",
+          "source": "Technology Org",
+          "mentionCount": 1
+        },
+        {
+          "id": 46,
+          "title": "美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+          "summary": "即将出任众议院议长的民主党人杰弗里斯以“全人类安全”为由呼吁暂停先进 AI 研发，预示国会与科技巨头将正面交锋。（源ID: 46）",
+          "hotness": 84,
+          "link": "https://www.ithome.com/1/050/858.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 42,
+          "title": "AI 越强律师越忙：美国私营律所就业人数创近 40 年新高",
+          "summary": "《华尔街日报》称 AI 普及后美国私营律所就业与营收反升，律师工作时长创新高，显示 AI 暂未替代高技能法律服务。（源ID: 42）",
+          "hotness": 78,
+          "link": "https://www.ithome.com/1/050/866.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        },
+        {
+          "id": 33,
+          "title": "HN 讨论：AI 时代 Show HN 的挫败感",
+          "summary": "社区讨论 AI 时代 Show HN 项目曝光与反馈变难，315 分、195 条评论折射开发者营销与发现机制变化。（源ID: 33）",
+          "hotness": 81,
+          "link": "https://timjansen.id/p/feed/post/21",
+          "source": "tjansen",
+          "mentionCount": 1
+        },
+        {
+          "id": 24,
+          "title": "候任州长 Becerra 面临 AI 安全优先施政压力",
+          "summary": "Becerra 就任前被呼吁将 AI 安全列为优先事项，美国州层面监管压力持续上升。（源ID: 24）",
+          "hotness": 75,
+          "link": "https://www.cbsnews.com/sacramento/news/becerra-pressure-ai-safety-as-ca-gov/",
+          "source": "CBS News",
+          "mentionCount": 1
+        },
+        {
+          "id": 19,
+          "title": "罗马教宗新年弥撒谈人工智能立场",
+          "summary": "教宗在元旦弥撒及相关表态中谈及 AI，延续宗教界对人工智能伦理与人类尊严的关注。（源ID: 19）",
+          "hotness": 70,
+          "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20270101-%E7%BD%97%E9%A9%AC%E6%95%99%E5%AE%97%E6%96%B0%E5%B9%B4%E5%85%83%E6%97%A6%E5%BC%A5%E6%92%92%E5%92%8C%E4%BB%96%E5%AF%B9%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
+          "source": "RFI",
+          "mentionCount": 1
+        },
+        {
+          "id": 56,
+          "title": "AI 大模型免费额度收紧，老年大学 AI 课面临算力与适老化双重门槛",
+          "summary": "虎嗅报道大模型免费额度收紧后，老年大学 AI 课程同时遭遇算力成本与适老化门槛。（源ID: 56）",
+          "hotness": 70,
+          "link": "https://www.huxiu.com/article/4919195.html",
+          "source": "虎嗅网",
+          "mentionCount": 1
+        },
+        {
+          "id": 23,
+          "title": "肖然：2027 年大模型进化将达十倍速，人类要系好安全带",
+          "summary": "讲堂视频中肖然预测 2027 年大模型进化将提速十倍，呼吁人类做好安全准备。（源ID: 23）",
+          "hotness": 68,
+          "link": "https://www.jfdaily.com/news/detail?id=1241125",
+          "source": "上观",
+          "mentionCount": 1
+        },
+        {
+          "id": 16,
+          "title": "《卫报》整理 AI 时代 40 个英文流行语，解读行业行话",
+          "summary": "《卫报》梳理智能体等 40 个 AI 流行词，帮助公众理解 AI 寡头灌输的行话。（源ID: 16）",
+          "hotness": 65,
+          "link": "https://www.ithome.com/1/050/871.htm",
+          "source": "IT之家",
+          "mentionCount": 1
+        }
+      ]
+    }
+  }
+}
